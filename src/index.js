@@ -27,6 +27,8 @@ import ItemDetailsViewBranchwise from "./Screens/Master/ItemDetailsBranchwise/It
 import AddDetailsBranchwise from "./Screens/Master/ItemDetailsBranchwise/AddDetailsBranchwise";
 import BillwiseEstimate from "./Screens/OutletAdmin/Reports/BillwiseEstimate";
 import Customeraddreport from "./Screens/Reports/Customeraddreport";
+import PrivacyPolicy from "./Screens/Legal/PrivacyPolicy";
+import TermsAndConditions from "./Screens/Legal/TermsAndConditions";
 
 const CategorywiseItemsComp = lazy(() =>
   import("./Screens/SuperAdmin/CategorywiseItems/CategorywiseItemsComp")
@@ -910,6 +912,14 @@ const router = createBrowserRouter([
   {
     path: "bill/:id",
     element: <Bill />,
+  },
+  {
+    path: "privacy-policy",
+    element: <PrivacyPolicy />,
+  },
+  {
+    path: "terms-and-conditions",
+    element: <TermsAndConditions />,
   },
   {
     path: "noresult/:code/:msg",
