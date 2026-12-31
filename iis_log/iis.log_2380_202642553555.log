@@ -1,0 +1,38 @@
+INFO:     Started server process [4128]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:1166 (Press CTRL+C to quit)
+INFO:     85.11.167.155:47442:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:47384:0 - "GET /app.js HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:47444:0 - "GET /phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:47460:0 - "GET /info.php HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:47398:0 - "GET /server.js HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:47426:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:47414:0 - "GET /appsettings.json HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:47436:0 - "GET /config.php HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:17926:0 - "GET /.gitconfig HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:17884:0 - "GET /db.php HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:17924:0 - "GET /application.yml HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:17948:0 - "GET /docker-compose.yml HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:17938:0 - "GET /config.js HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:17956:0 - "GET /database.php HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:17946:0 - "GET /settings.php HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:17900:0 - "GET /.env.bak HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:17928:0 - "GET /composer.json HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:32170:0 - "GET /config/parameters.yml HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:32116:0 - "GET /.env-config.js HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:32156:0 - "GET /portal/phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:32148:0 - "GET /config/application.yml HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:32050:0 - "GET /index.php HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:32178:0 - "GET /.env.js HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:32132:0 - "GET /phpinfo/info.php HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:32094:0 - "GET /configuration.php HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:32144:0 - "GET /functions.php HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:32034:0 - "GET /app/config/parameters.yml HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:32066:0 - "GET /server_info.php HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:32190:0 - "GET /pinfo.php HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:32082:0 - "GET /settings.py HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:32104:0 - "GET /php_info.php HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:32134:0 - "GET /.aws/credentials HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:32202:0 - "GET /test.php HTTP/1.1" 404 Not Found
+INFO:     85.11.167.155:32074:0 - "GET /config.json HTTP/1.1" 404 Not Found

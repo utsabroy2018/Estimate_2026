@@ -1,0 +1,57 @@
+INFO:     Started server process [18736]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:6208 (Press CTRL+C to quit)
+INFO:     122.176.27.53:9622:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:9622:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     122.176.27.53:9622:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:9622:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:9622:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     122.176.27.53:9622:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     122.176.27.53:9622:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:9622:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+INFO:     122.176.27.53:9622:0 - "OPTIONS /v2/admin/user_login HTTP/1.1" 200 OK
+(trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\estimate\backend\web\env\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+I am in user login admin api v2---------------------------------------------
+hahaha SELECT a.id,a.user_name,a.user_type,a.user_id,a.phone_no,a.email_id,a.device_id,a.password,a.active_flag,a.login_flag,a.created_by,a.created_dt,a.modified_by,a.modified_dt,b.id br_id,b.branch_name,b.branch_address,b.location,b.contact_person, c.id comp_id, c.company_name,c.mode,c.address,c.web_portal,c.max_user FROM md_user a, md_branch b, md_company c WHERE a.user_id='admin' AND b.id=a.br_id AND c.id=a.comp_id AND a.active_flag='Y' AND a.user_type!='U' 
+{'suc': 1, 'msg': {'id': 2, 'user_name': 'Admin', 'user_type': 'A', 'user_id': 'admin', 'phone_no': 0, 'email_id': None, 'device_id': '0000000000', 'password': '$2b$12$Q4O7Xo9MUXVX4v7ham1xReNslsDdK5rmqSq/4xqHLJHPf9uwCHndC', 'active_flag': 'Y', 'login_flag': 'N', 'created_by': None, 'created_dt': None, 'modified_by': None, 'modified_dt': None, 'br_id': 1, 'branch_name': 'Estimate Super', 'branch_address': 'NA', 'location': 0, 'contact_person': '', 'comp_id': 1, 'company_name': 'Estimate', 'mode': 'N', 'address': 'Kolkata', 'web_portal': 'N', 'max_user': 1000}} Result USER--------
+INFO:     122.176.27.53:9622:0 - "POST /v2/admin/user_login HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:9622:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     122.176.27.53:9622:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:9622:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     185.19.40.36:59342:0 - "GET / HTTP/1.1" 200 OK
+INFO:     185.19.40.36:59342:0 - "GET / HTTP/1.1" 200 OK
+INFO:     185.19.40.36:59342:0 - "GET /wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     185.19.40.36:59342:0 - "GET /xmlrpc.php?rsd HTTP/1.1" 404 Not Found
+INFO:     185.19.40.36:59342:0 - "GET / HTTP/1.1" 200 OK
+INFO:     185.19.40.36:59342:0 - "GET /blog/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     185.19.40.36:59342:0 - "GET /web/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     185.19.40.36:59342:0 - "GET /wordpress/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     185.19.40.36:59342:0 - "GET /website/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     185.19.40.36:59342:0 - "GET /wp/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     185.19.40.36:59342:0 - "GET /news/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     185.19.40.36:59342:0 - "GET /2018/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     185.19.40.36:59342:0 - "GET /2019/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     185.19.40.36:59342:0 - "GET /shop/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     185.19.40.36:59342:0 - "GET /wp1/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     185.19.40.36:59342:0 - "GET /test/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     185.19.40.36:59342:0 - "GET /media/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     185.19.40.36:59342:0 - "GET /wp2/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     185.19.40.36:59342:0 - "GET /site/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     185.19.40.36:59342:0 - "GET /cms/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     185.19.40.36:59342:0 - "GET /sito/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found

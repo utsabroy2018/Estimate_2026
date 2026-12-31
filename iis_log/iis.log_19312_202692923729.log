@@ -1,0 +1,7 @@
+INFO:     Started server process [8420]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:5189 (Press CTRL+C to quit)
+INFO:     44.217.95.165:50842:0 - "GET / HTTP/1.1" 200 OK
+INFO:     44.217.95.165:50842:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     44.217.95.165:50842:0 - "GET /access/api/v1/system/ping HTTP/1.1" 404 Not Found

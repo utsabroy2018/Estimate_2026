@@ -1,0 +1,6 @@
+INFO:     Started server process [16288]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18622 (Press CTRL+C to quit)
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:37968:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK

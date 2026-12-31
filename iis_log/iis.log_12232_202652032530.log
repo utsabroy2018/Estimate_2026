@@ -1,0 +1,21 @@
+INFO:     Started server process [9596]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:16912 (Press CTRL+C to quit)
+INFO:     45.148.10.62:58116:0 - "GET / HTTP/1.1" 200 OK
+INFO:     45.148.10.62:58116:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     45.148.10.62:58116:0 - "GET /.env.bak HTTP/1.1" 404 Not Found
+INFO:     45.148.10.62:58116:0 - "GET /.env.save HTTP/1.1" 404 Not Found
+INFO:     45.148.10.62:58116:0 - "GET /.env.local HTTP/1.1" 404 Not Found
+INFO:     45.148.10.62:58116:0 - "GET /backend/.env HTTP/1.1" 404 Not Found
+INFO:     45.148.10.62:58116:0 - "GET /test.php HTTP/1.1" 404 Not Found
+INFO:     45.148.10.62:58116:0 - "GET /admin/.env HTTP/1.1" 404 Not Found
+INFO:     45.148.10.62:58116:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     45.148.10.62:58116:0 - "GET /wp-config.php HTTP/1.1" 404 Not Found
+INFO:     45.148.10.62:58116:0 - "GET /wp-config.php.old HTTP/1.1" 404 Not Found
+INFO:     45.148.10.62:58116:0 - "GET /config.php HTTP/1.1" 404 Not Found
+INFO:     45.148.10.62:58116:0 - "GET /config.php.bak HTTP/1.1" 404 Not Found
+INFO:     45.148.10.62:58116:0 - "GET /config.js HTTP/1.1" 404 Not Found
+INFO:     45.148.10.62:58116:0 - "GET /aws-config.js HTTP/1.1" 404 Not Found
+INFO:     45.148.10.62:58116:0 - "GET /aws.config.js HTTP/1.1" 404 Not Found
+INFO:     45.148.10.62:58116:0 - "GET /phpinfo.php HTTP/1.1" 404 Not Found

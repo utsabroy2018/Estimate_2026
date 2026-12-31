@@ -1,0 +1,6 @@
+INFO:     Started server process [10384]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:14097 (Press CTRL+C to quit)
+INFO:     3.89.252.179:59168:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     3.89.252.179:59168:0 - "GET / HTTP/1.1" 200 OK

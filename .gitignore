@@ -1,0 +1,22 @@
+
+__pycache__
+billing
+billing-env
+config
+env
+*.zip
+
+# Local Python virtual environment
+.venv/
+
+# Google Cloud credentials
+key.json
+**/key.json
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+/key.json
+

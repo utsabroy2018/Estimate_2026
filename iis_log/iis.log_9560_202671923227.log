@@ -1,0 +1,40 @@
+INFO:     Started server process [10428]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9701 (Press CTRL+C to quit)
+INFO:     80.82.65.226:35444:0 - "GET /wp-json/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:35444:0 - "GET /wp/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:35444:0 - "GET /wordpress/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:35444:0 - "GET /blog/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:35444:0 - "GET /cms/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:35444:0 - "GET /site/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:35444:0 - "GET /index.php?rest_route=/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:35444:0 - "GET /wp/index.php?rest_route=/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:35444:0 - "GET /wordpress/index.php?rest_route=/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:35444:0 - "GET /blog/index.php?rest_route=/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:35444:0 - "GET /cms/index.php?rest_route=/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:35444:0 - "GET /site/index.php?rest_route=/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:35444:0 - "GET / HTTP/1.1" 200 OK
+INFO:     80.82.65.226:35444:0 - "GET /wp/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:35444:0 - "GET /wordpress/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:35444:0 - "GET /blog/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:35444:0 - "GET /cms/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:35444:0 - "GET /site/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:59620:0 - "GET /wp-json/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:59620:0 - "GET /wp/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:59620:0 - "GET /wordpress/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:59620:0 - "GET /blog/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:59620:0 - "GET /cms/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:59620:0 - "GET /site/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:59620:0 - "GET /index.php?rest_route=/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:59620:0 - "GET /wp/index.php?rest_route=/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:59620:0 - "GET /wordpress/index.php?rest_route=/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:59620:0 - "GET /blog/index.php?rest_route=/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:59620:0 - "GET /cms/index.php?rest_route=/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:59620:0 - "GET /site/index.php?rest_route=/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:59620:0 - "GET / HTTP/1.1" 200 OK
+INFO:     80.82.65.226:59620:0 - "GET /wp/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:59620:0 - "GET /wordpress/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:59620:0 - "GET /blog/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:59620:0 - "GET /cms/ HTTP/1.1" 404 Not Found
+INFO:     80.82.65.226:59620:0 - "GET /site/ HTTP/1.1" 404 Not Found

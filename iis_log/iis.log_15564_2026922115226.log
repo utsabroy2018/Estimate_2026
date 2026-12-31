@@ -1,0 +1,131 @@
+INFO:     Started server process [14192]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:27821 (Press CTRL+C to quit)
+INFO:     34.6.134.48:63656:0 - "GET / HTTP/1.1" 200 OK
+INFO:     34.6.134.48:63656:0 - "GET /wp-includes/ID3/license.txt HTTP/1.1" 404 Not Found
+INFO:     34.6.134.48:63656:0 - "GET /feed/ HTTP/1.1" 404 Not Found
+INFO:     34.6.134.48:63656:0 - "GET /xmlrpc.php?rsd HTTP/1.1" 404 Not Found
+INFO:     34.6.134.48:63656:0 - "GET /blog/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     34.6.134.48:63656:0 - "GET /web/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     34.6.134.48:63656:0 - "GET /wordpress/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     34.6.134.48:63656:0 - "GET /wp/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     34.6.134.48:63656:0 - "GET /2020/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     34.6.134.48:63656:0 - "GET /2019/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     34.6.134.48:63656:0 - "GET /2021/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     34.6.134.48:63656:0 - "GET /shop/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     34.6.134.48:63656:0 - "GET /wp1/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     34.6.134.48:63656:0 - "GET /test/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     34.6.134.48:63656:0 - "GET /site/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     34.6.134.48:63656:0 - "GET /cms/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     42.105.142.140:7130:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7130:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7130:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7130:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7130:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7130:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7130:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7130:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7130:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7130:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7130:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7130:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7130:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7130:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     45.138.12.52:46382:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /backend/.env HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /ai/config.yaml HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /_profiler/phpinfo HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /app/.env HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.env.save HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /server/.env HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.git/HEAD HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.git/index HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /assets/env.js HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /ai/config.json HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /bedrock/config.json HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /config.js HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.env.ai HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.env.aws HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET / HTTP/1.1" 200 OK
+INFO:     45.138.12.52:46382:0 - "GET /.env.aws.local HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.env.backup HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.env.development HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.aws/config HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.env.example HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.git/logs/HEAD HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.aws/config.json HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /home/%2A/.aws/config HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /api/.env HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /laravel/.env HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /home/%2A/.aws/credentials HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.env.dev HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /wp-config.php.old HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /src/.env HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /backup.sql HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /backup.zip HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /config/application.yml HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /appsettings.json HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /ai/config.yml HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /public_html.zip HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.docker/laravel/app/.env HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.env-example HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.env.anthropic HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /api/secrets.yml HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /aws/credentials.env HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.env.debug HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.env.bak HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /ai/credentials HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.git/description HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.git/packed-refs HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.aws/config.bak HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.aws/credentials HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /config.php HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /config.php.bak HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /root/.aws/credentials HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /root/.aws/config HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /storage/logs/laravel.log HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /blog/wp-config.php HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /wordpress/wp-config.php HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /configuration.php HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /composer.lock HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /wp-config.php.save HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /application-dev.yml HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /wp-config.php.txt HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /application.yml HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /application-prod.yml HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /application.yaml HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /application.properties HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /backup.tar.gz HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /backup/db.sql HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /database.sql HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /dump.sql HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /html.zip HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /site.sql HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.aws/secret.json HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /site.zip HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.ssh/id_rsa HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /aws/secrets.env HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.aws/env HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /id_rsa HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /id_rsa.pub HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /aws/secrets.json HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /aws/secrets.txt HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /aws/secret.env HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /aws/secret.txt HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /.aws/env.bak HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /actuator HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /actuator/env HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /actuator/configprops HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /actuator/gateway/routes HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /actuator/health HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /actuator/beans HTTP/1.1" 404 Not Found
+INFO:     45.138.12.52:46382:0 - "GET /actuator/heapdump HTTP/1.1" 404 Not Found
+INFO:     42.105.142.140:7104:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7104:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7104:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7104:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7104:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     42.105.142.140:7104:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK

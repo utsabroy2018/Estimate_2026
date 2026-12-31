@@ -1,0 +1,33 @@
+INFO:     Started server process [712]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:19527 (Press CTRL+C to quit)
+INFO:     96.62.250.44:58548:0 - "GET / HTTP/1.1" 200 OK
+INFO:     96.62.250.44:58960:0 - "GET / HTTP/1.1" 200 OK
+INFO:     96.62.250.44:59434:0 - "GET / HTTP/1.1" 200 OK
+INFO:     96.62.250.44:59506:0 - "GET /swagger/v1/swagger.json HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59506:0 - "GET /swagger/swagger.json HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59506:0 - "GET /v1/swagger.json HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59506:0 - "GET /openapi/v1.json HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59506:0 - "GET /swagger/index.html HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59434:0 - "GET / HTTP/1.1" 200 OK
+INFO:     96.62.250.44:59434:0 - "GET /default.aspx HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59434:0 - "GET /login.aspx HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59434:0 - "GET /home.aspx HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59434:0 - "GET /index.aspx HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59434:0 - "GET / HTTP/1.1" 200 OK
+INFO:     96.62.250.44:59434:0 - "POST /api/values HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59434:0 - "POST /api/test HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59434:0 - "POST /api/ HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59434:0 - "POST /values HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59852:0 - "GET /Service.svc?wsdl HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59852:0 - "GET /Services/Service.svc?wsdl HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59852:0 - "GET /AdminService.svc?wsdl HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59852:0 - "GET /api/Service.svc?wsdl HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59852:0 - "GET /Service.svc/mex HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59852:0 - "GET /Services/Service.svc/mex HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59852:0 - "GET /signalr/negotiate HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59852:0 - "GET /signalr/hubs HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59852:0 - "GET /hubs/negotiate HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59852:0 - "GET /_framework/blazor.server.js HTTP/1.1" 404 Not Found
+INFO:     96.62.250.44:59852:0 - "POST /_blazor/negotiate HTTP/1.1" 404 Not Found

@@ -1,0 +1,14 @@
+INFO:     Started server process [10100]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:20664 (Press CTRL+C to quit)
+INFO:     195.178.110.247:4384:0 - "GET / HTTP/1.1" 200 OK
+INFO:     195.178.110.247:4384:0 - "GET /index.php?rest_route=/wp/v2/pages&per_page=100&_fields=id,slug,template HTTP/1.1" 404 Not Found
+INFO:     195.178.110.247:4384:0 - "GET /wp-json/wp/v2/pages?per_page=100&_fields=id,slug,template HTTP/1.1" 404 Not Found
+INFO:     195.178.110.247:4384:0 - "GET /wp-sitemap-posts-page-1.xml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.247:4384:0 - "POST /?page_id=902596 HTTP/1.1" 405 Method Not Allowed
+INFO:     195.178.110.247:9468:0 - "GET / HTTP/1.1" 200 OK
+INFO:     195.178.110.247:9468:0 - "GET /index.php?rest_route=/wp/v2/pages&per_page=100&_fields=id,slug,template HTTP/1.1" 404 Not Found
+INFO:     195.178.110.247:9468:0 - "GET /wp-json/wp/v2/pages?per_page=100&_fields=id,slug,template HTTP/1.1" 404 Not Found
+INFO:     195.178.110.247:9468:0 - "GET /wp-sitemap-posts-page-1.xml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.247:9468:0 - "POST /?page_id=900605 HTTP/1.1" 405 Method Not Allowed

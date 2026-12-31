@@ -1,0 +1,5 @@
+INFO:     Started server process [10920]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:10123 (Press CTRL+C to quit)
+INFO:     42.105.142.38:10186:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK

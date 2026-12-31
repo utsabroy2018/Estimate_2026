@@ -1,0 +1,77 @@
+INFO:     Started server process [13392]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:30413 (Press CTRL+C to quit)
+INFO:     42.110.174.60:12537:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.174.60:12537:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.174.60:12537:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.174.60:12537:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.174.60:12537:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.174.60:12537:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.174.60:12537:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.174.60:12537:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.174.60:12537:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:55136:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:55136:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:55136:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:55136:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:55136:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     20.48.250.41:15336:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /fsfrl.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /xrp.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /zwso.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /mar.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /3.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /css.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /samll.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /js.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /go.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /esp.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /ho.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /bhigtouj.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /cilus.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /.cache.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /UT6UJndefault.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /tvbxn.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /bn.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /aqotrjkg.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /curldect.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /w1px.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /xmini4.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /ccc.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /accesson.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /000.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /29.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /faiy.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /ho.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /e219b53abbindex.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /XrdbXydefault.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /82.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /20.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /a65.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /ilex.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /pqfpcelx.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /f35.update.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /zoo1.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /ot.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /edorxrr.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /zoo2.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /hywzd.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /simple.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /acf1ced8aec2.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /wp-trackback.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /coffe.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /goods.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /asax.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /cjhnp.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /jlex.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /kerang.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /local.php HTTP/1.1" 404 Not Found
+INFO:     20.48.250.41:15336:0 - "GET /kbqhb.php HTTP/1.1" 404 Not Found
+INFO:     42.110.174.60:12539:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.174.60:12539:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.174.60:12539:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     42.110.174.60:12539:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     42.110.174.60:12539:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     42.110.174.60:12539:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK

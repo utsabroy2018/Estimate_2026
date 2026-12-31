@@ -1,0 +1,9 @@
+INFO:     Started server process [19000]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:33297 (Press CTRL+C to quit)
+INFO:     45.138.12.45:63380:0 - "GET /login HTTP/1.1" 404 Not Found
+INFO:     45.138.12.45:63158:0 - "GET /livewire/update HTTP/1.1" 404 Not Found
+INFO:     45.138.12.45:63380:0 - "GET /login/livewire/update HTTP/1.1" 404 Not Found
+INFO:     45.138.12.45:63410:0 - "GET /admin/login HTTP/1.1" 404 Not Found
+INFO:     45.138.12.45:63410:0 - "GET /admin/login/livewire/update HTTP/1.1" 404 Not Found

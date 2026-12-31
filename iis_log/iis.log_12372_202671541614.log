@@ -1,0 +1,6 @@
+INFO:     Started server process [11608]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:32855 (Press CTRL+C to quit)
+INFO:     103.214.138.94:1184:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     103.214.138.94:1184:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK

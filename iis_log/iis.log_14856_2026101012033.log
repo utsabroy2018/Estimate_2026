@@ -1,0 +1,23 @@
+INFO:     Started server process [8080]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:1906 (Press CTRL+C to quit)
+INFO:     198.235.24.108:62954:0 - "GET /Telerik.Web.UI.DialogHandler.aspx HTTP/1.1" 404 Not Found
+INFO:     205.210.31.70:57878:0 - "GET /webshell.asp HTTP/1.1" 404 Not Found
+INFO:     93.123.109.101:41182:0 - "GET / HTTP/1.1" 200 OK
+INFO:     93.123.109.101:41198:0 - "GET /rest/api/1.0/application-properties HTTP/1.1" 404 Not Found
+INFO:     93.123.109.101:41208:0 - "GET /.git/HEAD HTTP/1.1" 404 Not Found
+INFO:     93.123.109.101:41182:0 - "GET /litellm.yml HTTP/1.1" 404 Not Found
+INFO:     93.123.109.101:41182:0 - "GET /api/config/ai HTTP/1.1" 404 Not Found
+INFO:     93.123.109.101:41182:0 - "GET /invoke HTTP/1.1" 404 Not Found
+INFO:     93.123.109.101:41182:0 - "GET /api/invoke HTTP/1.1" 404 Not Found
+INFO:     93.123.109.101:41182:0 - "GET /api/v1/invoke HTTP/1.1" 404 Not Found
+INFO:     93.123.109.101:41182:0 - "GET /api/model/invoke HTTP/1.1" 404 Not Found
+INFO:     93.123.109.101:41182:0 - "GET /v1/model/invoke HTTP/1.1" 404 Not Found
+INFO:     93.123.109.101:41182:0 - "GET /inference-profiles HTTP/1.1" 404 Not Found
+INFO:     93.123.109.101:41182:0 - "GET /api/inference-profiles HTTP/1.1" 404 Not Found
+INFO:     93.123.109.101:41182:0 - "GET /foundation-models.json HTTP/1.1" 404 Not Found
+INFO:     93.123.109.101:41182:0 - "GET /api/foundation-models HTTP/1.1" 404 Not Found
+INFO:     93.123.109.101:41182:0 - "GET /api/v1/foundation-models HTTP/1.1" 404 Not Found
+INFO:     93.123.109.101:41182:0 - "GET /main.tf HTTP/1.1" 404 Not Found
+INFO:     93.123.109.101:41182:0 - "GET /.aws/credentials.json HTTP/1.1" 404 Not Found

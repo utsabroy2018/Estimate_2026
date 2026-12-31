@@ -1,0 +1,466 @@
+INFO:     Started server process [7144]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:26145 (Press CTRL+C to quit)
+hahaha SELECT stock_flag FROM md_company  
+INFO:     47.30.30.236:56353:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+INFO:     47.30.30.236:56353:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'wdher' 
+INFO:     47.30.30.236:56353:0 - "GET /v2/admin/S_Admin/user_type?user_id=wdher HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     47.30.30.236:56353:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     47.30.30.236:56353:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     47.30.30.236:56353:0 - "OPTIONS /v2/admin/employeewise_report HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-11-27' and '2026-11-30' 
+    and a.br_id = 52
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 52
+    and a.trn_date BETWEEN '2026-11-27' and '2026-11-30' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     47.30.30.236:56353:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     152.58.182.82:52073:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'wdher' 
+INFO:     152.58.182.82:52073:0 - "GET /v2/admin/S_Admin/user_type?user_id=wdher HTTP/1.1" 200 OK
+INFO:     152.58.182.82:52073:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     152.58.182.82:52073:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     152.58.182.82:52073:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     152.58.182.82:52073:0 - "OPTIONS /v2/admin/employeewise_report HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-11-27' and '2026-11-27' 
+    and a.br_id = 52
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 52
+    and a.trn_date BETWEEN '2026-11-27' and '2026-11-27' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     152.58.182.82:52073:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     152.58.182.82:52073:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     152.58.182.82:52073:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-11-28' and '2026-11-28' 
+    and a.br_id = 52
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 52
+    and a.trn_date BETWEEN '2026-11-28' and '2026-11-28' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     152.58.182.82:52073:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     152.58.182.82:52111:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     152.58.182.82:52111:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-11-30' and '2026-11-30' 
+    and a.br_id = 52
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 52
+    and a.trn_date BETWEEN '2026-11-30' and '2026-11-30' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     152.58.182.82:52111:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+INFO:     152.58.182.82:52111:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     152.58.182.82:52111:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     152.58.182.82:52111:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     152.58.182.82:52111:0 - "OPTIONS /v2/admin/employeewise_report HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-11-27' and '2026-11-27' 
+    and a.br_id = 52
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 52
+    and a.trn_date BETWEEN '2026-11-27' and '2026-11-27' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     152.58.182.82:52111:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     152.58.182.82:52114:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     152.58.182.82:52114:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-11-28' and '2026-11-28' 
+    and a.br_id = 52
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 52
+    and a.trn_date BETWEEN '2026-11-28' and '2026-11-28' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     152.58.182.82:52114:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     152.58.182.82:52114:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     152.58.182.82:52114:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-11-30' and '2026-11-30' 
+    and a.br_id = 52
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 52
+    and a.trn_date BETWEEN '2026-11-30' and '2026-11-30' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     152.58.182.82:52114:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     152.58.182.82:52123:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     152.58.182.82:52123:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-11-28' and '2026-11-28' 
+    and a.br_id = 52
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 52
+    and a.trn_date BETWEEN '2026-11-28' and '2026-11-28' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     152.58.182.82:52123:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK

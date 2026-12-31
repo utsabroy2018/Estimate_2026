@@ -1,0 +1,10 @@
+INFO:     Started server process [5788]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:20870 (Press CTRL+C to quit)
+INFO:     94.154.43.135:40086:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     42.108.83.65:1029:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     42.108.83.65:1029:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.83.65:1061:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.83.65:1029:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.83.65:1029:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK

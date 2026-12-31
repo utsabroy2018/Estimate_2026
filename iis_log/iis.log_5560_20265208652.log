@@ -1,0 +1,10 @@
+INFO:     Started server process [13700]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:6505 (Press CTRL+C to quit)
+INFO:     176.65.139.235:58566:0 - "GET /.env HTTP/1.1" 404 Not Found
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     106.202.9.39:55091:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     106.202.9.39:55091:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.9.39:55091:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK

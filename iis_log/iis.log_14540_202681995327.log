@@ -1,0 +1,14 @@
+INFO:     Started server process [18284]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:12567 (Press CTRL+C to quit)
+INFO:     199.45.155.88:45608:0 - "GET / HTTP/1.1" 200 OK
+INFO:     199.45.155.88:42992:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     199.45.155.88:47244:0 - "POST /mcp HTTP/1.1" 404 Not Found
+INFO:     199.45.155.88:47270:0 - "POST /jsonrpc HTTP/1.1" 404 Not Found
+INFO:     199.45.155.88:47302:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     66.132.172.210:7426:0 - "GET / HTTP/1.1" 200 OK
+INFO:     66.132.172.210:7440:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     66.132.172.210:46002:0 - "POST /mcp HTTP/1.1" 404 Not Found
+INFO:     66.132.172.210:46024:0 - "POST /jsonrpc HTTP/1.1" 404 Not Found
+INFO:     66.132.172.210:24662:0 - "POST / HTTP/1.1" 405 Method Not Allowed

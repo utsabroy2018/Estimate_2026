@@ -1,0 +1,13 @@
+INFO:     Started server process [14520]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:14946 (Press CTRL+C to quit)
+INFO:     20.211.27.190:31424:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:31424:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:31424:0 - "GET /init-notica.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:31424:0 - "GET /api.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:31424:0 - "GET /xex.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:31424:0 - "GET /tpg-contato.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:31424:0 - "GET /fpwch.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:31424:0 - "GET /wp-filemannger4h.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:31424:0 - "GET /atomlib.php HTTP/1.1" 404 Not Found

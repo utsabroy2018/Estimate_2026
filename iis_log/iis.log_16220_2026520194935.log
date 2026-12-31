@@ -1,0 +1,19 @@
+INFO:     Started server process [9596]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:13120 (Press CTRL+C to quit)
+INFO:     38.87.117.22:51136:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     38.87.117.22:39958:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     38.87.117.22:51136:0 - "GET / HTTP/1.1" 200 OK
+INFO:     38.87.117.22:51136:0 - "GET /.git/HEAD HTTP/1.1" 404 Not Found
+INFO:     38.87.117.22:51136:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     38.87.117.22:51136:0 - "GET /env HTTP/1.1" 404 Not Found
+INFO:     38.87.117.22:51136:0 - "GET /.env.local HTTP/1.1" 404 Not Found
+INFO:     38.87.117.22:51138:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     38.87.117.22:51150:0 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     38.87.117.22:51160:0 - "GET /.env.development HTTP/1.1" 404 Not Found
+INFO:     38.87.117.22:51172:0 - "GET /js/config.js HTTP/1.1" 404 Not Found
+INFO:     38.87.117.22:51226:0 - "GET /.aws/credentials HTTP/1.1" 404 Not Found
+INFO:     38.87.117.22:51178:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     38.87.117.22:51204:0 - "GET /backend/.env HTTP/1.1" 404 Not Found
+INFO:     38.87.117.22:51190:0 - "GET /api/.env HTTP/1.1" 404 Not Found

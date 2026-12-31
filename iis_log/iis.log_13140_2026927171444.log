@@ -1,0 +1,35 @@
+INFO:     Started server process [20356]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:27141 (Press CTRL+C to quit)
+INFO:     93.152.221.156:65236:0 - "GET /phpinfo HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:64053:0 - "GET /phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:58157:0 - "GET /test.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:54854:0 - "GET /_profiler/phpinfo HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:51012:0 - "GET /info.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:53349:0 - "GET /php.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:50195:0 - "GET /php_info.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:55876:0 - "GET /i.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:60899:0 - "GET /pi.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:61186:0 - "GET / HTTP/1.1" 200 OK
+INFO:     93.152.221.156:61186:0 - "GET /admin/phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:54938:0 - "GET /pinfo.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:56593:0 - "GET /php_version.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:64069:0 - "GET /index.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:54047:0 - "GET /check.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:53655:0 - "GET /server-info.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:51959:0 - "GET /php/info.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:50520:0 - "GET /debug/phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:50369:0 - "GET /admin/info.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:59325:0 - "GET /backend/phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:65395:0 - "GET /backend/info.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:50913:0 - "GET /phpmyadmin/phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:58203:0 - "GET /cgi-bin/phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:49263:0 - "GET /site/phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:55995:0 - "GET /old/phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:50996:0 - "GET /.aws/credentials HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:55699:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:55699:0 - "GET /.env.example HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:55699:0 - "GET /.env.local HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:55699:0 - "GET /.env.backup HTTP/1.1" 404 Not Found
+INFO:     93.152.221.156:55699:0 - "GET /config/.env HTTP/1.1" 404 Not Found

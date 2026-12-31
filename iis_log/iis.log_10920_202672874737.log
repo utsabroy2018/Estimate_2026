@@ -1,0 +1,37 @@
+INFO:     Started server process [10288]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:6619 (Press CTRL+C to quit)
+INFO:     42.110.172.51:10586:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     42.110.172.51:10586:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     199.45.154.148:56220:0 - "GET / HTTP/1.1" 200 OK
+INFO:     199.45.154.148:56244:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     199.45.154.148:39464:0 - "POST /mcp HTTP/1.1" 404 Not Found
+INFO:     199.45.154.148:39470:0 - "POST /jsonrpc HTTP/1.1" 404 Not Found
+INFO:     199.45.154.148:39484:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     199.45.155.75:36630:0 - "GET / HTTP/1.1" 200 OK
+INFO:     199.45.155.75:36646:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     199.45.155.75:50670:0 - "POST /mcp HTTP/1.1" 404 Not Found
+INFO:     199.45.155.75:50686:0 - "POST /jsonrpc HTTP/1.1" 404 Not Found
+INFO:     199.45.155.75:50702:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     199.45.155.64:46760:0 - "GET / HTTP/1.1" 200 OK
+INFO:     94.154.43.187:26264:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     199.45.155.64:54558:0 - "POST /mcp HTTP/1.1" 404 Not Found

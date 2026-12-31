@@ -1,0 +1,377 @@
+INFO:     Started server process [17108]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:6355 (Press CTRL+C to quit)
+INFO:     223.191.22.238:26868:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:26868:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:26868:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:26868:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:26868:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:26868:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:26868:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:26868:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:26868:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:26868:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:26868:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:26868:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:26868:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:26868:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     42.108.81.67:18923:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31947:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31947:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31947:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31947:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31947:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31947:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     195.178.110.15:55484:0 - "GET / HTTP/1.1" 200 OK
+INFO:     195.178.110.15:55484:0 - "GET /kxs-1790142592719944016-nonexistent HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55484:0 - "GET /.env.live HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /admin/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /.env.preprod HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /src/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /.env.stage HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /server/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /core/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /.env.production.bak HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55484:0 - "GET /old/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /portal/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /staging/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /.env.example HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /.env.development HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /.env.bak HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /.env.preview HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /.env.save HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /api/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /api/.env.production HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55484:0 - "GET /.env.local HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /backend/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /.env.prod HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /.env.backup HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55484:0 - "GET /var/www/html/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /web/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /html/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /site/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /laravel/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /app/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /public_html/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /panel/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /public/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /var/www/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /htdocs/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /www/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55484:0 - "GET /dashboard/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /wordpress/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /shop/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /dev/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /demo/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /wp/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /storage/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /config/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /blog/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55484:0 - "GET /.env.test HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /.env.staging HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /.env.old HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /crm/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /test/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /.env.orig HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /.env.dist HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /.env.sample HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /.env.swp HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /symfony/.env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /.env.production.local HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /.env.dev HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /.env.testing HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /.env.txt HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /env.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /config.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /js/config.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /.env.development.local HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /env.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /js/settings.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /app/env.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /static/config.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55484:0 - "GET /settings.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /static/env.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /assets/env.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /config/config.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /assets/config.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55484:0 - "GET /.gitlab-ci.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /app/config.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /.drone.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /.circleci/config.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /js/env.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /.github/workflows/main.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /config/env.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /bitbucket-pipelines.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /.github/workflows/build.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /.github/workflows/production.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /.github/workflows/ci.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /.github/workflows/deploy.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /backup.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /web.tar.gz HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /html.tar.gz HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /htdocs.tar.gz HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /wp.tar.gz HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /.github/workflows/test.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /wp-content.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /wp-content.tar.gz HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /.github/workflows/node.js.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /files.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /uploads.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /.travis.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /website.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /website.tar.gz HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /data.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /export.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /public_html.tar.gz HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /wordpress.tar.gz HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /build.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /source.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /code.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /project.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /content.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /release.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /dist.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /api.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /backend.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /admin.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /src.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /test.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /new.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /backup.tar.bz2 HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /app.tar.gz HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /db.tar.bz2 HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /backups/site.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /backup.tgz HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /backup/db.sql HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /site.tar.bz2 HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /bak/backup.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /bak/site.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /old/backup.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /backups/backup.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /tmp/backup.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /demo.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /backups/db.sql HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /backup/backup.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /backup.tar HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /backup/site.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /backup.rar HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /old/site.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /dump/db.sql HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /backup.tar.gz HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /www.tar.gz HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /site.tar.gz HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /backup.tbz2 HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /public.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /backup.7z HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /www.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /html.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /htdocs.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /site.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /wordpress.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /wp.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /old.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /db.tar.gz HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /web.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /public_html.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /wwwroot.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /db.sql HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /archive.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /database.sql HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /backup.sql HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /db.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /data.sql HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /dump.sql HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /index.php.save HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /app.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /mysql.sql HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /site.sql HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /index.php.old HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /index.php.orig HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /.index.php.swp HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /config.php.old HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /index.php.bak HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /config.php.orig HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /wordpress.sql HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /config.php.txt HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /index.php.txt HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /functions.php.bak HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /db.php.bak HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /settings.php.bak HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /config.php.bak HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /config.php.save HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /wp-config.php~ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /.config.php.swp HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /database.php.bak HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /config.inc.php.bak HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /index.php~ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /config.php~ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /.composer/auth.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /.config/composer/auth.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /.config/gh/hosts.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /.gitconfig HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /configuration.php.bak HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /docker-compose.yaml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /compose.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /.s3cfg HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /compose.yaml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /auth.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /wp-config.php.bak HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /.aws/credentials HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /credentials HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /serverless.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /docker-compose.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /.aws/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /.boto HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /actuator/env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /docker-compose.prod.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /docker-compose.production.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /actuator/configprops HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /config/app.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /appsettings.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /.config/aws/credentials HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /appsettings.Production.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55538:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /database.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /api/appsettings.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /parameters.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /config/parameters.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /secrets.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /config/secrets.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /config/aws.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /app/config/parameters.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /appsettings.Staging.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /appsettings.Development.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /config/packages/mailer.yaml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /database.yaml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /estimateapi.opentech4u.co.in.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /secrets.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /estimateapi.opentech4u.co.in.tar HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /config/application.yml HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /estimateapi.opentech4u.co.in.7z HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /wp-json/gravitysmtp/v1/tests/mock-data?page=gravitysmtp-settings HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /estimateapi.tar.gz HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /estimateapi.opentech4u.co.in.tar.gz HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55498:0 - "GET /estimateapi.opentech4u.co.in.sql HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /estimateapi.opentech4u.co.in.rar HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /estimateapi.zip HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /estimateapi.sql HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /estimateapi.rar HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /estimateapi.7z HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /api/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /site/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /shop/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /estimateapi.tar HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /app/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /www/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /blog/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /dev/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /staging/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /wordpress/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /demo/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /public_html/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /backend/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /frontend/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /wp/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /public/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55516:0 - "GET /web/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /var/www/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /new/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55508:0 - "GET /.git/credentials HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /api/.git-credentials HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /app/.git-credentials HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /.git-credentials HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /.svn/entries HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46090:0 - "GET /admin/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /www/.svn/entries HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /app/.svn/entries HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /site/.svn/entries HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /dev/.svn/entries HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /beta/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55534:0 - "GET /api/.svn/entries HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:1300:0 - "GET /blog/.svn/entries HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55522:0 - "GET /old/.git/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:55518:0 - "GET /web/.svn/entries HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:46084:0 - "GET /staging/.svn/entries HTTP/1.1" 404 Not Found
+INFO:     195.178.110.15:1300:0 - "GET /old/.svn/entries HTTP/1.1" 404 Not Found
+INFO:     223.191.22.238:31949:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     223.191.22.238:31949:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK

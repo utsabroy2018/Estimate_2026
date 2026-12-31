@@ -1,0 +1,134 @@
+INFO:     Started server process [8080]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:10280 (Press CTRL+C to quit)
+INFO:     157.40.76.32:57142:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     157.40.76.32:57142:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     157.40.76.32:57142:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     157.40.76.32:57142:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     157.40.76.32:57142:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     47.30.25.102:52748:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.25.102:52748:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.25.102:52748:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.25.102:52748:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.25.102:52748:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.25.102:52748:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.25.102:52748:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.25.102:52748:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.25.102:52748:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     47.30.25.102:52748:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.28.29:35778:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     47.30.28.29:35778:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     47.30.28.29:35778:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     47.30.28.29:35778:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     47.30.28.29:35778:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     47.30.28.29:35778:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     47.30.27.144:58370:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     209.99.190.99:55640:0 - "GET /.travis.yml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /.travis.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /.circleci/config.yml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /.circleci/config.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /.gitlab-ci.yml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /.gitlab-ci.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /Jenkinsfile HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /jenkinsfile HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /.drone.yml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /.drone.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /bitbucket-pipelines.yml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /bitbucket-pipelines.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /.github/workflows/deploy.yml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /.github/workflows/ci.yml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /.github/workflows/release.yml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /.github/workflows/main.yml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /docker-compose.yml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /docker-compose.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /docker-compose.prod.yml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /docker-compose.production.yml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /docker-compose.override.yml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /Dockerfile HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /.buildkite/pipeline.yml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /.buildkite/pipeline.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /Makefile HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /Procfile HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /app.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /.azure-pipelines.yml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:55640:0 - "GET /azure-pipelines.yml HTTP/1.1" 404 Not Found
+INFO:     42.108.86.87:10974:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.86.87:10974:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK

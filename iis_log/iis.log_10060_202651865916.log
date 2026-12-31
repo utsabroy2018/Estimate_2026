@@ -1,0 +1,14 @@
+INFO:     Started server process [9716]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18792 (Press CTRL+C to quit)
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:8533:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:8533:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     122.176.27.53:8533:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:8533:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:12674:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK

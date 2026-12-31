@@ -1,0 +1,17 @@
+INFO:     Started server process [11452]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:33694 (Press CTRL+C to quit)
+INFO:     34.32.97.174:58212:0 - "GET /.env.save HTTP/1.1" 404 Not Found
+INFO:     34.32.97.174:58266:0 - "GET /.env.example HTTP/1.1" 404 Not Found
+INFO:     34.32.97.174:53514:0 - "GET /.env.save HTTP/1.1" 404 Not Found
+INFO:     34.32.97.174:53478:0 - "GET /.env.local HTTP/1.1" 404 Not Found
+INFO:     34.32.97.174:58200:0 - "GET /.env.old HTTP/1.1" 404 Not Found
+INFO:     34.32.97.174:53526:0 - "GET /.env.example HTTP/1.1" 404 Not Found
+INFO:     34.32.97.174:58198:0 - "GET /.env.local HTTP/1.1" 404 Not Found
+INFO:     34.32.97.174:58216:0 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     34.32.97.174:53524:0 - "GET /.env.dev HTTP/1.1" 404 Not Found
+INFO:     34.32.97.174:53486:0 - "GET /.env.prod HTTP/1.1" 404 Not Found
+INFO:     34.32.97.174:53510:0 - "GET /.env.old HTTP/1.1" 404 Not Found
+INFO:     34.32.97.174:53490:0 - "GET /.env.backup HTTP/1.1" 404 Not Found
+INFO:     34.32.97.174:53504:0 - "GET /.env.production HTTP/1.1" 404 Not Found

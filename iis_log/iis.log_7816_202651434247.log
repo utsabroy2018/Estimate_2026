@@ -1,0 +1,104 @@
+INFO:     Started server process [13244]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:31358 (Press CTRL+C to quit)
+INFO:     103.87.142.222:39408:0 - "OPTIONS /v2/admin/user_login HTTP/1.1" 200 OK
+(trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\estimate\backend\web\env\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+I am in user login admin api v2---------------------------------------------
+hahaha SELECT a.id,a.user_name,a.user_type,a.user_id,a.phone_no,a.email_id,a.device_id,a.password,a.active_flag,a.login_flag,a.created_by,a.created_dt,a.modified_by,a.modified_dt,b.id br_id,b.branch_name,b.branch_address,b.location,b.contact_person, c.id comp_id, c.company_name,c.mode,c.address,c.web_portal,c.max_user FROM md_user a, md_branch b, md_company c WHERE a.user_id='admin' AND b.id=a.br_id AND c.id=a.comp_id AND a.active_flag='Y' AND a.user_type!='U' 
+{'suc': 1, 'msg': {'id': 2, 'user_name': 'Admin', 'user_type': 'A', 'user_id': 'admin', 'phone_no': 0, 'email_id': None, 'device_id': '0000000000', 'password': '$2b$12$Q4O7Xo9MUXVX4v7ham1xReNslsDdK5rmqSq/4xqHLJHPf9uwCHndC', 'active_flag': 'Y', 'login_flag': 'N', 'created_by': None, 'created_dt': None, 'modified_by': None, 'modified_dt': None, 'br_id': 1, 'branch_name': 'Estimate Super', 'branch_address': 'NA', 'location': 0, 'contact_person': '', 'comp_id': 1, 'company_name': 'Estimate', 'mode': 'N', 'address': 'Kolkata', 'web_portal': 'N', 'max_user': 1000}} Result USER--------
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/user_login HTTP/1.1" 200 OK
+INFO:     103.87.142.222:39408:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     103.87.142.222:39408:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,comp_id,branch_name,branch_address,location,contact_person,phone_no,email_id,created_dt,modified_dt FROM md_branch WHERE comp_id=1 ORDER BY created_dt desc
+INFO:     103.87.142.222:39408:0 - "GET /v2/admin/S_Admin/select_outlet?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     103.87.142.222:39408:0 - "OPTIONS /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     103.87.142.222:39408:0 - "OPTIONS /v2/admin/unit_list HTTP/1.1" 200 OK
+INFO:     103.87.142.222:39408:0 - "OPTIONS /v2/admin/category_list HTTP/1.1" 200 OK
+INFO:     103.87.142.222:39408:0 - "OPTIONS /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     103.87.142.222:39408:0 - "OPTIONS /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+item_id=2
+ppppppp
+I am inside item_id>0
+UPDATE md_items SET item_name ='GF Super Star 60 ' , catg_id = 1, brand_id = 11, unit_id = 1, modified_by = 'admin', modified_dt = '2026-05-14 09:14:41' WHERE id = 2
+UPDATE md_item_rate SET price = 73.0, mrp = 73.0, modified_by = 'admin', modified_dt = '2026-05-14 09:14:41' WHERE item_id = 2
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 200 OK
+hahaha SELECT a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     103.87.142.222:39408:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     103.87.142.222:39408:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     42.110.174.91:4088:0 - "OPTIONS /v2/admin/user_login HTTP/1.1" 200 OK
+I am in user login admin api v2---------------------------------------------
+hahaha SELECT a.id,a.user_name,a.user_type,a.user_id,a.phone_no,a.email_id,a.device_id,a.password,a.active_flag,a.login_flag,a.created_by,a.created_dt,a.modified_by,a.modified_dt,b.id br_id,b.branch_name,b.branch_address,b.location,b.contact_person, c.id comp_id, c.company_name,c.mode,c.address,c.web_portal,c.max_user FROM md_user a, md_branch b, md_company c WHERE a.user_id='admin' AND b.id=a.br_id AND c.id=a.comp_id AND a.active_flag='Y' AND a.user_type!='U' 
+{'suc': 1, 'msg': {'id': 2, 'user_name': 'Admin', 'user_type': 'A', 'user_id': 'admin', 'phone_no': 0, 'email_id': None, 'device_id': '0000000000', 'password': '$2b$12$Q4O7Xo9MUXVX4v7ham1xReNslsDdK5rmqSq/4xqHLJHPf9uwCHndC', 'active_flag': 'Y', 'login_flag': 'N', 'created_by': None, 'created_dt': None, 'modified_by': None, 'modified_dt': None, 'br_id': 1, 'branch_name': 'Estimate Super', 'branch_address': 'NA', 'location': 0, 'contact_person': '', 'comp_id': 1, 'company_name': 'Estimate', 'mode': 'N', 'address': 'Kolkata', 'web_portal': 'N', 'max_user': 1000}} Result USER--------
+INFO:     42.110.174.91:4088:0 - "POST /v2/admin/user_login HTTP/1.1" 200 OK
+I am in user login admin api v2---------------------------------------------
+hahaha SELECT a.id,a.user_name,a.user_type,a.user_id,a.phone_no,a.email_id,a.device_id,a.password,a.active_flag,a.login_flag,a.created_by,a.created_dt,a.modified_by,a.modified_dt,b.id br_id,b.branch_name,b.branch_address,b.location,b.contact_person, c.id comp_id, c.company_name,c.mode,c.address,c.web_portal,c.max_user FROM md_user a, md_branch b, md_company c WHERE a.user_id='admin' AND b.id=a.br_id AND c.id=a.comp_id AND a.active_flag='Y' AND a.user_type!='U' 
+{'suc': 1, 'msg': {'id': 2, 'user_name': 'Admin', 'user_type': 'A', 'user_id': 'admin', 'phone_no': 0, 'email_id': None, 'device_id': '0000000000', 'password': '$2b$12$Q4O7Xo9MUXVX4v7ham1xReNslsDdK5rmqSq/4xqHLJHPf9uwCHndC', 'active_flag': 'Y', 'login_flag': 'N', 'created_by': None, 'created_dt': None, 'modified_by': None, 'modified_dt': None, 'br_id': 1, 'branch_name': 'Estimate Super', 'branch_address': 'NA', 'location': 0, 'contact_person': '', 'comp_id': 1, 'company_name': 'Estimate', 'mode': 'N', 'address': 'Kolkata', 'web_portal': 'N', 'max_user': 1000}} Result USER--------
+INFO:     42.110.174.91:4088:0 - "POST /v2/admin/user_login HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     42.110.174.91:4088:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     42.110.174.91:4088:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     42.110.174.91:4088:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     42.110.174.91:4088:0 - "OPTIONS /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     42.110.174.91:4088:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     42.110.174.91:4088:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     42.110.174.91:4088:0 - "OPTIONS /v2/admin/unit_list HTTP/1.1" 200 OK
+INFO:     42.110.174.91:4088:0 - "OPTIONS /v2/admin/category_list HTTP/1.1" 200 OK
+INFO:     42.110.174.91:4088:0 - "OPTIONS /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     42.110.174.91:4088:0 - "OPTIONS /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     42.110.174.91:4088:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     42.110.174.91:4088:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     42.110.174.91:4088:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     42.110.174.91:4088:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     42.110.174.91:4088:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK

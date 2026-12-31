@@ -1,0 +1,23 @@
+INFO:     Started server process [1568]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:6976 (Press CTRL+C to quit)
+INFO:     223.185.29.157:18183:0 - "OPTIONS /v2/admin/S_Admin/dashboard_data/ HTTP/1.1" 200 OK
+INFO:     223.185.29.157:18183:0 - "OPTIONS /v2/admin/user_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'super' 
+INFO:     223.185.29.157:18183:0 - "GET /v2/admin/S_Admin/user_type?user_id=super HTTP/1.1" 200 OK
+INFO:     223.185.29.157:18183:0 - "POST /v2/admin/S_Admin/dashboard_data/ HTTP/1.1" 404 Not Found
+hahaha SELECT a.*,b.branch_name FROM md_user a, md_branch b WHERE a.br_id=b.id and a.comp_id = 1  and a.user_type!='A' 
+INFO:     223.185.29.157:18183:0 - "POST /v2/admin/user_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'super' 
+INFO:     223.185.29.157:18183:0 - "GET /v2/admin/S_Admin/user_type?user_id=super HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     223.185.29.157:18183:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT id,comp_id,branch_name,branch_address,location,contact_person,phone_no,email_id,created_dt,modified_dt FROM md_branch WHERE comp_id=1 ORDER BY created_dt desc
+INFO:     223.185.29.157:18183:0 - "GET /v2/admin/S_Admin/select_outlet?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     223.185.29.157:18183:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT id,comp_id,branch_name,branch_address,location,contact_person,phone_no,email_id,created_dt,modified_dt FROM md_branch WHERE comp_id=1 ORDER BY created_dt desc
+INFO:     223.185.29.157:18183:0 - "GET /v2/admin/S_Admin/select_outlet?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT id,comp_id,br_id,user_name,user_type,user_id,phone_no,email_id,active_flag,login_flag,created_dt,modified_dt FROM md_user WHERE comp_id=1 and br_id=63 ORDER BY created_dt desc
+INFO:     223.185.29.157:18183:0 - "GET /v2/admin/S_Admin/select_user_by_shop?comp_id=1&br_id=63 HTTP/1.1" 200 OK

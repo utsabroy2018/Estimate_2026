@@ -1,0 +1,10 @@
+INFO:     Started server process [4544]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:1055 (Press CTRL+C to quit)
+INFO:     2.57.122.173:47148:0 - "GET /config/.env.production HTTP/1.1" 404 Not Found
+INFO:     2.57.122.173:47134:0 - "GET /docker/.env HTTP/1.1" 404 Not Found
+INFO:     2.57.122.173:47172:0 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     2.57.122.173:47096:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     2.57.122.173:47118:0 - "GET /kubernetes/secrets.env HTTP/1.1" 404 Not Found
+INFO:     2.57.122.173:47158:0 - "GET /production/.env HTTP/1.1" 404 Not Found

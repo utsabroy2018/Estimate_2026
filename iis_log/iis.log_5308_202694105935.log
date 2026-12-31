@@ -1,0 +1,25 @@
+INFO:     Started server process [6844]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:17877 (Press CTRL+C to quit)
+INFO:     195.178.110.62:33176:0 - "GET /api/session/properties HTTP/1.1" 404 Not Found
+INFO:     195.178.110.62:34804:0 - "GET /api/session/properties HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37300:0 - "GET /.env.old HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37168:0 - "GET /wp-config.php~ HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37242:0 - "GET /wp-config.php.swp HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37284:0 - "GET /.env.save HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37252:0 - "GET /.env.backup HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37272:0 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37134:0 - "GET /.env.bak HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37184:0 - "GET /storage/logs/laravel.log HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37192:0 - "GET /env HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37158:0 - "GET /_ignition/health-check HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37238:0 - "GET /actuator/env HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37264:0 - "GET /actuator/configprops HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37224:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37128:0 - "GET /wp-config.php.bak HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37116:0 - "GET /.env.dev HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37188:0 - "GET /.env.local HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37208:0 - "GET /crusader-404-probe HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37148:0 - "GET /.env.prod HTTP/1.1" 404 Not Found
+INFO:     34.141.16.187:37282:0 - "GET /.env.example HTTP/1.1" 404 Not Found

@@ -1,0 +1,18 @@
+INFO:     Started server process [12196]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:5383 (Press CTRL+C to quit)
+INFO:     91.239.78.39:40834:0 - "GET / HTTP/1.1" 200 OK
+INFO:     91.239.78.39:40834:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     91.239.78.39:40872:0 - "GET /firebase-messaging-sw.js HTTP/1.1" 404 Not Found
+INFO:     91.239.78.39:40932:0 - "GET /runtime-env.js HTTP/1.1" 404 Not Found
+INFO:     91.239.78.39:40896:0 - "GET /config.js HTTP/1.1" 404 Not Found
+INFO:     91.239.78.39:40860:0 - "GET /service-worker.js HTTP/1.1" 404 Not Found
+INFO:     91.239.78.39:40868:0 - "GET /ngsw-worker.js HTTP/1.1" 404 Not Found
+INFO:     91.239.78.39:40846:0 - "GET /environment.js HTTP/1.1" 404 Not Found
+INFO:     91.239.78.39:40920:0 - "GET /settings.js HTTP/1.1" 404 Not Found
+INFO:     91.239.78.39:40906:0 - "GET /env.js HTTP/1.1" 404 Not Found
+INFO:     91.239.78.39:40936:0 - "GET /app-config.js HTTP/1.1" 404 Not Found
+INFO:     91.239.78.39:40854:0 - "GET /sw.js HTTP/1.1" 404 Not Found
+INFO:     91.239.78.39:40888:0 - "GET /OneSignalSDKWorker.js HTTP/1.1" 404 Not Found
+INFO:     91.239.78.39:40942:0 - "GET /__ENV.js HTTP/1.1" 404 Not Found

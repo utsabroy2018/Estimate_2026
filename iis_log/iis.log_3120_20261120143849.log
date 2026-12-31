@@ -1,0 +1,11 @@
+INFO:     Started server process [15116]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:24534 (Press CTRL+C to quit)
+INFO:     34.34.238.57:19547:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     34.34.238.57:62642:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     34.34.238.57:56796:0 - "GET /owa/sdds/ HTTP/1.1" 404 Not Found
+INFO:     34.34.238.57:56796:0 - "GET /AUTODISCOVER/MICROSOFT.EXCHANGE.PROXYSERVICE/ HTTP/1.1" 404 Not Found
+INFO:     34.34.238.57:56796:0 - "GET /AUTODISCOVER/INTEGRATED/API/ HTTP/1.1" 404 Not Found
+INFO:     34.34.238.57:56796:0 - "GET /AUTODISCOVER/PROXYSERVICE/ HTTP/1.1" 404 Not Found
+INFO:     34.34.238.57:56796:0 - "GET /MICROSOFT-SERVER-ACTIVESYNC/INTEGRATED/API/ HTTP/1.1" 404 Not Found

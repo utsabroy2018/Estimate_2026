@@ -1,0 +1,140 @@
+INFO:     Started server process [1064]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:31583 (Press CTRL+C to quit)
+INFO:     122.176.27.53:65293:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:65293:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:65293:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:65293:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:65293:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:65293:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT 
+            a.item_id,
+            b.item_name,
+            b.sticks_per_packet,
+            a.prev_closing_packet,
+            a.prev_closing_total_sticks,
+            a.issued_packet,
+            a.issued_total_sticks,
+            a.billed_packet,
+            a.billed_total_sticks,
+            a.returned_packet,
+            a.returned_total_sticks,
+            a.opening_packet,
+            a.opening_total_sticks,
+            a.closing_packet,
+            a.closing_total_sticks,
+            u.user_name,
+            u.user_id
+         FROM 
+            td_ds_daily_inventory a
+            JOIN md_user u on u.user_id = a.user_id
+            JOIN md_items b ON a.item_id = b.id
+         WHERE 
+            u.br_id = '63'
+            AND a.date = '2026-06-04'
+         
+INFO:     122.176.27.53:65293:0 - "GET /v2/admin/stock/daily-summary?br_id=63&date=2026-06-04 HTTP/1.1" 200 OK
+hahaha SELECT 
+            a.item_id,
+            b.item_name,
+            b.sticks_per_packet,
+            a.prev_closing_packet,
+            a.prev_closing_total_sticks,
+            a.issued_packet,
+            a.issued_total_sticks,
+            a.billed_packet,
+            a.billed_total_sticks,
+            a.returned_packet,
+            a.returned_total_sticks,
+            a.opening_packet,
+            a.opening_total_sticks,
+            a.closing_packet,
+            a.closing_total_sticks,
+            u.user_name,
+            u.user_id
+         FROM 
+            td_ds_daily_inventory a
+            JOIN md_user u on u.user_id = a.user_id
+            JOIN md_items b ON a.item_id = b.id
+         WHERE 
+            u.br_id = '63'
+            AND a.date = '2026-06-04'
+         
+INFO:     122.176.27.53:65293:0 - "GET /v2/admin/stock/daily-summary?br_id=63&date=2026-06-04 HTTP/1.1" 200 OK
+hahaha SELECT 
+            a.item_id,
+            b.item_name,
+            b.sticks_per_packet,
+            a.prev_closing_packet,
+            a.prev_closing_total_sticks,
+            a.issued_packet,
+            a.issued_total_sticks,
+            a.billed_packet,
+            a.billed_total_sticks,
+            a.returned_packet,
+            a.returned_total_sticks,
+            a.opening_packet,
+            a.opening_total_sticks,
+            a.closing_packet,
+            a.closing_total_sticks,
+            u.user_name,
+            u.user_id
+         FROM 
+            td_ds_daily_inventory a
+            JOIN md_user u on u.user_id = a.user_id
+            JOIN md_items b ON a.item_id = b.id
+         WHERE 
+            u.br_id = '63'
+            AND a.date = '2026-05-27'
+         
+INFO:     122.176.27.53:65293:0 - "GET /v2/admin/stock/daily-summary?br_id=63&date=2026-05-27 HTTP/1.1" 200 OK
+INFO:     122.176.27.53:65293:0 - "OPTIONS /v2/admin/user_login HTTP/1.1" 200 OK
+(trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\estimate\backend\web\env\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+I am in user login admin api v2---------------------------------------------
+hahaha SELECT a.id,a.user_name,a.user_type,a.user_id,a.phone_no,a.email_id,a.device_id,a.password,a.active_flag,a.login_flag,a.created_by,a.created_dt,a.modified_by,a.modified_dt,b.id br_id,b.branch_name,b.branch_address,b.location,b.contact_person, c.id comp_id, c.company_name,c.mode,c.address,c.web_portal,c.max_user FROM md_user a, md_branch b, md_company c WHERE a.user_id='WDCIPL' AND b.id=a.br_id AND c.id=a.comp_id AND a.active_flag='Y' AND a.user_type!='U' 
+{'suc': 1, 'msg': {'id': 877, 'user_name': 'WD_CIPL', 'user_type': 'M', 'user_id': 'WDCIPL', 'phone_no': None, 'email_id': None, 'device_id': '0', 'password': '$2a$12$.RJasCrQKShqRZovfSrj4euIhtrzuXI7FL1./TdzeFpMzwq/KrSCS', 'active_flag': 'Y', 'login_flag': 'N', 'created_by': None, 'created_dt': None, 'modified_by': None, 'modified_dt': None, 'br_id': 63, 'branch_name': 'Calcutta Infotech Pvt Ltd', 'branch_address': 'Salt Lake', 'location': 49, 'contact_person': '', 'comp_id': 1, 'company_name': 'Estimate', 'mode': 'N', 'address': 'Kolkata', 'web_portal': 'N', 'max_user': 1000}} Result USER--------
+INFO:     122.176.27.53:65293:0 - "POST /v2/admin/user_login HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'WDCIPL' 
+INFO:     122.176.27.53:65293:0 - "GET /v2/admin/S_Admin/user_type?user_id=WDCIPL HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:65293:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:65293:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT 
+            a.item_id,
+            b.item_name,
+            b.sticks_per_packet,
+            a.prev_closing_packet,
+            a.prev_closing_total_sticks,
+            a.issued_packet,
+            a.issued_total_sticks,
+            a.billed_packet,
+            a.billed_total_sticks,
+            a.returned_packet,
+            a.returned_total_sticks,
+            a.opening_packet,
+            a.opening_total_sticks,
+            a.closing_packet,
+            a.closing_total_sticks,
+            u.user_name,
+            u.user_id
+         FROM 
+            td_ds_daily_inventory a
+            JOIN md_user u on u.user_id = a.user_id
+            JOIN md_items b ON a.item_id = b.id
+         WHERE 
+            u.br_id = '63'
+            AND a.date = '2026-06-04'
+         
+INFO:     122.176.27.53:65293:0 - "GET /v2/admin/stock/daily-summary?br_id=63&date=2026-06-04 HTTP/1.1" 200 OK

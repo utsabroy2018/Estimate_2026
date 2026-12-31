@@ -1,0 +1,87 @@
+INFO:     Started server process [12064]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:24018 (Press CTRL+C to quit)
+INFO:     200.162.145.220:53487:0 - "GET /.git/HEAD HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:17970:0 - "GET / HTTP/1.1" 200 OK
+INFO:     207.241.173.116:17970:0 - "GET /config/service-account.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30980:0 - "GET /sa-key.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30776:0 - "GET /api/.env HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30910:0 - "GET /gcp-credentials.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30988:0 - "GET /service-account-key.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30968:0 - "GET /keyfile.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30876:0 - "GET /api/client_secret.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30962:0 - "GET /key.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30982:0 - "GET /sa-private-key.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30884:0 - "GET /client_secrets.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30838:0 - "GET /firebase-service-account.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30994:0 - "GET /application_default_credentials.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30860:0 - "GET /secrets.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30784:0 - "GET /backend/.env HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30794:0 - "GET /.aws/credentials HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30814:0 - "GET /serviceAccountKey.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30746:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30770:0 - "GET /app/.env HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30896:0 - "GET /google-credentials.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30764:0 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30824:0 - "GET /google-service-account.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30946:0 - "GET /firebase-adminsdk.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30996:0 - "GET /app/credentials.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30850:0 - "GET /service-account.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31002:0 - "GET /config/credentials.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30924:0 - "GET /gcp-service-account.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30874:0 - "GET /client_secret.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30762:0 - "GET /.env.local HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30944:0 - "GET /firebase-credentials.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:17970:0 - "GET /firebase.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30804:0 - "GET /credentials.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30962:0 - "GET / HTTP/1.1" 200 OK
+INFO:     207.241.173.116:30962:0 - "GET /appsettings.Production.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30938:0 - "GET /appsettings.Development.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30884:0 - "GET /appsettings.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30884:0 - "GET /.env.production.copy HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30938:0 - "GET /.git/HEAD HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30962:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31036:0 - "GET /.env.local.swp HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31004:0 - "GET /.env.local.old HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31020:0 - "GET /.env.production.bak HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30938:0 - "GET /.git/FETCH_HEAD HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30962:0 - "GET /.git/refs/heads/main HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:30884:0 - "GET /.git/refs/heads/master HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31036:0 - "GET /.git/logs/HEAD HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31084:0 - "GET /.env.bak HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31064:0 - "GET /.env.local.bak HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31050:0 - "GET /.env.local.orig HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31078:0 - "GET /.env.swp HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31160:0 - "GET /.env.production.old HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31120:0 - "GET /.env.production.swp HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31092:0 - "GET /.env.production.save HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31190:0 - "GET /.env.local.copy HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31176:0 - "GET /.env.local~ HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31254:0 - "GET /.env.old HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31276:0 - "GET /.env.save HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31216:0 - "GET /.env.production.backup HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31274:0 - "GET /.env.orig HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31262:0 - "GET /.env.backup HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31204:0 - "GET /.env.local.backup HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31226:0 - "GET /.env~ HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31242:0 - "GET /.env.copy HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31214:0 - "GET /.env.local.save HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31104:0 - "GET /.env.production.orig HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31134:0 - "GET /.env.production~ HTTP/1.1" 404 Not Found
+INFO:     207.241.173.116:31150:0 - "GET / HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.168.90.78:14390:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     122.168.90.78:14390:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.168.90.78:14390:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     122.168.90.78:14390:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.168.90.78:14390:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT a.id, a.comp_id, a.br_id, a.quest_id, q.quest_name, q.quest_type, c.company_name, b.branch_name, a.created_by, a.created_dt FROM md_quest_assignment a LEFT JOIN md_ds_quest q ON a.quest_id = q.quest_id LEFT JOIN md_company c ON a.comp_id = c.id LEFT JOIN md_branch b ON a.br_id = b.id WHERE 1=1 ORDER BY a.id DESC
+INFO:     122.168.90.78:14390:0 - "GET /v2/admin/quest_assignment_list HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     122.168.90.78:14390:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     122.168.90.78:14390:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK

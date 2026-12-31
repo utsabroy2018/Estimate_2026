@@ -1,0 +1,29 @@
+INFO:     Started server process [8788]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:25571 (Press CTRL+C to quit)
+INFO:     20.169.16.7:3212:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /Capte.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /beetle.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /fin.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /kurtlar.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /m.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /anon.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /cmd.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /4rbvp7.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /0freg0a6xe.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /6zl637u8kl.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /ftde.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /special.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /fz.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /v2.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /cnsk.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /sc.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /xstelth.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /themes.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /coffe.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /ans.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /cns.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /like.php HTTP/1.1" 404 Not Found
+INFO:     20.169.16.7:3212:0 - "GET /xiugai.php HTTP/1.1" 404 Not Found

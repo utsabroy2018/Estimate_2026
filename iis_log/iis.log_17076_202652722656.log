@@ -1,0 +1,11 @@
+INFO:     Started server process [9948]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:16206 (Press CTRL+C to quit)
+INFO:     34.223.50.195:54868:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     34.223.50.195:54868:0 - "GET /enhancecp HTTP/1.1" 404 Not Found
+INFO:     66.132.172.141:38534:0 - "GET / HTTP/1.1" 200 OK
+INFO:     66.132.172.141:38560:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     66.132.172.141:25732:0 - "POST /mcp HTTP/1.1" 404 Not Found
+INFO:     66.132.172.141:25806:0 - "POST /jsonrpc HTTP/1.1" 404 Not Found
+INFO:     66.132.172.141:25832:0 - "POST / HTTP/1.1" 405 Method Not Allowed

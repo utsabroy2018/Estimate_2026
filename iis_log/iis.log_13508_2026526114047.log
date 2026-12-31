@@ -1,0 +1,253 @@
+INFO:     Started server process [14368]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:4591 (Press CTRL+C to quit)
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     110.224.98.86:48417:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     110.224.98.86:48417:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     110.224.98.86:48417:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     110.224.98.86:48417:0 - "OPTIONS /v2/admin/pio_report HTTP/1.1" 200 OK
+SELECT b.id as store_id,b.branch_name as store_name,t.trn_date,substring(t.created_dt,12) as time,t.cust_name as shop,t.created_by as user_id,n.user_name,rt.price,c.category_name,s.receipt_no,s.item_id,IF(t.pay_mode='C','Cash',IF(t.pay_mode='U','UPI',IF(t.pay_mode='D','Card','Credit'))) pay_mode,i.item_name,(s.qty * rt.price)net_amt,t.trn_date,s.qty from md_branch b,td_item_sale s,md_items i,md_item_rate rt,td_receipt t,md_category c,md_user n where s.br_id=b.id and s.item_id=i.id and s.receipt_no=t.receipt_no  and i.catg_id=c.sl_no  and n.user_id=t.created_by and rt.item_id=i.id and  t.comp_id = 1 and t.br_id = 63 and t.trn_date BETWEEN '2026-05-02' and '2026-05-26' and s.receipt_no In (select receipt_no from td_item_sale where cancel_flag = 0) order by t.trn_date,b.id
+INFO:     110.224.98.86:48417:0 - "POST /v2/admin/pio_report HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:59842:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     122.176.27.53:59842:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     122.176.27.53:59842:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     122.176.27.53:59842:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT a.id, a.comp_id, a.br_id, a.quest_id, q.quest_name, q.quest_type, c.company_name, b.branch_name, a.created_by, a.created_dt FROM md_quest_assignment a LEFT JOIN md_ds_quest q ON a.quest_id = q.quest_id LEFT JOIN md_company c ON a.comp_id = c.id LEFT JOIN md_branch b ON a.br_id = b.id WHERE 1=1 ORDER BY a.id DESC
+INFO:     122.176.27.53:59842:0 - "GET /v2/admin/quest_assignment_list HTTP/1.1" 200 OK
+hahaha SELECT id,comp_id,branch_name,branch_address,location,contact_person,phone_no,email_id,created_dt,modified_dt FROM md_branch WHERE comp_id=1 ORDER BY created_dt desc
+INFO:     122.176.27.53:59842:0 - "GET /v2/admin/S_Admin/select_outlet?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     122.176.27.53:63566:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT streak_day, reward_coins, created_by, created_dt FROM md_ds_streak_config WHERE 1=1 ORDER BY streak_day ASC
+INFO:     122.176.27.53:63566:0 - "GET /v2/admin/streak_config_list?t=1779796512071 HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     122.176.27.53:13898:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:13898:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     122.176.27.53:32487:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT id,comp_id,branch_name,branch_address,location,contact_person,phone_no,email_id,created_dt,modified_dt FROM md_branch WHERE comp_id=1 ORDER BY created_dt desc
+INFO:     122.176.27.53:32487:0 - "GET /v2/admin/S_Admin/select_outlet?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT weekday_no, is_working_day FROM md_ds_working_day WHERE comp_id = 1 AND br_id = 63 ORDER BY weekday_no ASC
+INFO:     122.176.27.53:32487:0 - "GET /v2/admin/working_day_list?comp_id=1&br_id=63 HTTP/1.1" 200 OK
+INFO:     122.176.27.53:32487:0 - "OPTIONS /v2/admin/add_working_day HTTP/1.1" 200 OK
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 0, 'N', 'admin', '2026-05-26 17:32:31')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 1, 'Y', 'admin', '2026-05-26 17:32:31')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 2, 'Y', 'admin', '2026-05-26 17:32:31')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 3, 'Y', 'admin', '2026-05-26 17:32:31')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 4, 'Y', 'admin', '2026-05-26 17:32:31')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 5, 'Y', 'admin', '2026-05-26 17:32:31')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 6, 'Y', 'admin', '2026-05-26 17:32:31')
+INFO:     122.176.27.53:32487:0 - "POST /v2/admin/add_working_day HTTP/1.1" 200 OK
+hahaha SELECT weekday_no, is_working_day FROM md_ds_working_day WHERE comp_id = 1 AND br_id = 63 ORDER BY weekday_no ASC
+INFO:     122.176.27.53:32487:0 - "GET /v2/admin/working_day_list?comp_id=1&br_id=63 HTTP/1.1" 200 OK
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 0, 'Y', 'admin', '2026-05-26 17:32:45')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 1, 'Y', 'admin', '2026-05-26 17:32:45')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 2, 'Y', 'admin', '2026-05-26 17:32:45')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 3, 'Y', 'admin', '2026-05-26 17:32:45')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 4, 'Y', 'admin', '2026-05-26 17:32:45')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 5, 'Y', 'admin', '2026-05-26 17:32:45')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 6, 'Y', 'admin', '2026-05-26 17:32:45')
+INFO:     122.176.27.53:32487:0 - "POST /v2/admin/add_working_day HTTP/1.1" 200 OK
+hahaha SELECT weekday_no, is_working_day FROM md_ds_working_day WHERE comp_id = 1 AND br_id = 63 ORDER BY weekday_no ASC
+INFO:     122.176.27.53:32487:0 - "GET /v2/admin/working_day_list?comp_id=1&br_id=63 HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     106.219.253.42:35554:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.82.232:6846:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.82.232:6846:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.105.142.42:20385:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     122.176.27.53:55351:0 - "OPTIONS /v2/admin/add_working_day HTTP/1.1" 200 OK
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 0, 'N', 'admin', '2026-05-26 18:07:38')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 1, 'Y', 'admin', '2026-05-26 18:07:38')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 2, 'Y', 'admin', '2026-05-26 18:07:38')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 3, 'Y', 'admin', '2026-05-26 18:07:38')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 4, 'Y', 'admin', '2026-05-26 18:07:38')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 5, 'Y', 'admin', '2026-05-26 18:07:38')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 6, 'Y', 'admin', '2026-05-26 18:07:38')
+INFO:     122.176.27.53:55351:0 - "POST /v2/admin/add_working_day HTTP/1.1" 200 OK
+hahaha SELECT weekday_no, is_working_day FROM md_ds_working_day WHERE comp_id = 1 AND br_id = 63 ORDER BY weekday_no ASC
+INFO:     122.176.27.53:55351:0 - "GET /v2/admin/working_day_list?comp_id=1&br_id=63 HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:43539:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     122.176.27.53:43539:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT id,comp_id,branch_name,branch_address,location,contact_person,phone_no,email_id,created_dt,modified_dt FROM md_branch WHERE comp_id=1 ORDER BY created_dt desc
+INFO:     122.176.27.53:43539:0 - "GET /v2/admin/S_Admin/select_outlet?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT streak_day, reward_coins, created_by, created_dt FROM md_ds_streak_config WHERE 1=1 ORDER BY streak_day ASC
+INFO:     122.176.27.53:43539:0 - "GET /v2/admin/streak_config_list?t=1779799115223 HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     122.176.27.53:43539:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT id,comp_id,branch_name,branch_address,location,contact_person,phone_no,email_id,created_dt,modified_dt FROM md_branch WHERE comp_id=1 ORDER BY created_dt desc
+INFO:     122.176.27.53:43539:0 - "GET /v2/admin/S_Admin/select_outlet?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT weekday_no, is_working_day FROM md_ds_working_day WHERE comp_id = 1 AND br_id = 63 ORDER BY weekday_no ASC
+INFO:     122.176.27.53:43539:0 - "GET /v2/admin/working_day_list?comp_id=1&br_id=63 HTTP/1.1" 200 OK
+INFO:     110.224.97.86:36141:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     110.224.97.86:36141:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.86.209:6647:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.81.4:13712:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.81.4:13712:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK

@@ -1,0 +1,26 @@
+INFO:     Started server process [15596]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:23288 (Press CTRL+C to quit)
+INFO:     62.60.130.137:51131:0 - "GET / HTTP/1.1" 200 OK
+INFO:     62.60.130.137:51131:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /wp-login.php HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /administrator/ HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /wp-json/ HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /administrator/manifests/files/joomla.xml HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /xmlrpc.php HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /media/system/js/core.js HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /wp-includes/js/jquery/jquery.min.js HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /index.php?format=feed&type=rss HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /feed/ HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /language/en-GB/langmetadata.xml HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /?rest_route=/ HTTP/1.1" 200 OK
+INFO:     62.60.130.137:51131:0 - "GET /language/en-GB/en-GB.xml HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /wp-sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /readme.html HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /README.txt HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /htaccess.txt HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /wp-admin/ HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /wp-admin/images/wordpress-logo.svg HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /templates/system/css/system.css HTTP/1.1" 404 Not Found
+INFO:     62.60.130.137:51131:0 - "GET /wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found

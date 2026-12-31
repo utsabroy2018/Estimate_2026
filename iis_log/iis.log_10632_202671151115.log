@@ -1,0 +1,5 @@
+INFO:     Started server process [13664]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:12239 (Press CTRL+C to quit)
+INFO:     147.185.132.69:64210:0 - "GET /metrics HTTP/1.1" 404 Not Found

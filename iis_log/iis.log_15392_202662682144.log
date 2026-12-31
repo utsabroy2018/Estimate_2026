@@ -1,0 +1,36 @@
+INFO:     Started server process [8620]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:28598 (Press CTRL+C to quit)
+INFO:     104.28.235.57:33819:0 - "GET /ms-themes.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /chosen.php?p= HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /file.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /flower.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /gifclass.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /bless.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /class-t.api.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /blurbs.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /akcc.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /abcd.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /shelp.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /cord.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /dex.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /wp-admin/admin-ajax.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /zwso.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /wp-content/plugins/hellopress/wp_mna.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /bolt.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /cjfuns.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /wp-admin/css/index.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /wp-content/plugins/index.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /wp-content/index.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /ioxi-o.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /insc.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /classwithtostring.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /txets.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /wp-content/themes/txets.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /wp-admin/txets.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /wp-includes/txets.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /goods.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /wp-editor.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /lufix.php HTTP/1.1" 404 Not Found
+INFO:     104.28.235.57:33819:0 - "GET /style.php HTTP/1.1" 404 Not Found

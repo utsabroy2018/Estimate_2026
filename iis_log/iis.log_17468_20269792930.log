@@ -1,0 +1,23 @@
+INFO:     Started server process [14408]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:27465 (Press CTRL+C to quit)
+INFO:     193.47.62.168:41642:0 - "GET / HTTP/1.1" 200 OK
+INFO:     193.47.62.168:41642:0 - "GET /pscan-97906653-nonexistent.txt HTTP/1.1" 404 Not Found
+INFO:     193.47.62.168:41642:0 - "GET / HTTP/1.1" 200 OK
+INFO:     193.47.62.168:41642:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     193.47.62.168:41642:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     193.47.62.168:41642:0 - "GET /phpinfo HTTP/1.1" 404 Not Found
+INFO:     193.47.62.168:41642:0 - "GET /api HTTP/1.1" 404 Not Found
+INFO:     193.47.62.168:41642:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     193.47.62.168:41642:0 - "GET /app HTTP/1.1" 404 Not Found
+INFO:     193.47.62.168:41642:0 - "GET /phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     193.47.62.168:41642:0 - "GET /.env.example HTTP/1.1" 404 Not Found
+INFO:     193.47.62.168:41642:0 - "GET /.git HTTP/1.1" 404 Not Found
+INFO:     193.47.62.168:41642:0 - "GET /user HTTP/1.1" 404 Not Found
+INFO:     193.47.62.168:41642:0 - "GET /sign-in?callbackUrl=%2Fadmin%2Fconfig%3Fcmd%3Dcat%2B%252Froot%252F.aws%252Fcredentials HTTP/1.1" 404 Not Found
+INFO:     193.47.62.168:41642:0 - "GET /backend HTTP/1.1" 404 Not Found
+INFO:     193.47.62.168:41642:0 - "GET /?pp=env&pp=env HTTP/1.1" 200 OK
+INFO:     193.47.62.168:41642:0 - "GET /?phpinfo=1 HTTP/1.1" 200 OK
+INFO:     193.47.62.168:41642:0 - "GET /.env.dist HTTP/1.1" 404 Not Found
+INFO:     193.47.62.168:41642:0 - "GET /src HTTP/1.1" 404 Not Found

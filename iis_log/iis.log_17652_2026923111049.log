@@ -1,0 +1,17 @@
+INFO:     Started server process [5424]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:6901 (Press CTRL+C to quit)
+INFO:     106.63.26.147:25898:0 - "GET / HTTP/1.1" 200 OK
+INFO:     106.63.26.139:56433:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     106.63.26.141:9072:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     106.63.26.13:46892:0 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     106.63.26.131:6757:0 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     106.63.26.15:63422:0 - "GET /mcp-sse HTTP/1.1" 404 Not Found
+INFO:     106.63.26.8:7094:0 - "GET / HTTP/1.1" 200 OK
+INFO:     42.110.168.240:11371:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.110.168.240:11371:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     42.110.168.240:11371:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.110.168.240:11371:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     42.110.168.240:11371:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     42.110.168.240:11371:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK

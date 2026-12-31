@@ -1,0 +1,20 @@
+INFO:     Started server process [20392]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:17970 (Press CTRL+C to quit)
+INFO:     13.140.181.132:39452:0 - "GET / HTTP/1.1" 200 OK
+INFO:     13.140.181.132:39452:0 - "GET /pathscan-0e364750da43-nope.env HTTP/1.1" 404 Not Found
+INFO:     13.140.181.132:39452:0 - "GET /.env.txt HTTP/1.1" 404 Not Found
+INFO:     13.140.181.132:39452:0 - "GET /.git/index HTTP/1.1" 404 Not Found
+INFO:     13.140.181.132:39452:0 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     13.140.181.132:39490:0 - "GET /.env.bak HTTP/1.1" 404 Not Found
+INFO:     13.140.181.132:39516:0 - "GET /.env.save HTTP/1.1" 404 Not Found
+INFO:     13.140.181.132:39546:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     13.140.181.132:39470:0 - "GET /.env.staging HTTP/1.1" 404 Not Found
+INFO:     13.140.181.132:39508:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     13.140.181.132:39500:0 - "GET /.env.old HTTP/1.1" 404 Not Found
+INFO:     13.140.181.132:39526:0 - "GET /.env.dev HTTP/1.1" 404 Not Found
+INFO:     13.140.181.132:39514:0 - "GET /.env.local HTTP/1.1" 404 Not Found
+INFO:     13.140.181.132:39456:0 - "GET /.git/HEAD HTTP/1.1" 404 Not Found
+INFO:     13.140.181.132:39542:0 - "GET /.env.swp HTTP/1.1" 404 Not Found
+INFO:     13.140.181.132:39482:0 - "GET /.env.backup HTTP/1.1" 404 Not Found

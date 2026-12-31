@@ -1,0 +1,13 @@
+INFO:     Started server process [14964]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:24408 (Press CTRL+C to quit)
+INFO:     34.96.32.79:25675:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     34.96.32.79:45331:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     34.96.32.79:22863:0 - "GET /_layouts/layout2sp.aspx HTTP/1.1" 404 Not Found
+INFO:     34.96.32.79:48715:0 - "GET /_layouts/14/layout2sp.aspx HTTP/1.1" 404 Not Found
+INFO:     34.96.32.79:64638:0 - "GET /_layouts/15/layout2sp.aspx HTTP/1.1" 404 Not Found
+INFO:     152.58.177.170:56620:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     152.58.177.170:56620:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.177.170:56620:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.177.170:56620:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK

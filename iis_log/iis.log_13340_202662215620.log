@@ -1,0 +1,8 @@
+INFO:     Started server process [5848]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:27865 (Press CTRL+C to quit)
+INFO:     45.148.10.67:46410:0 - "GET /.docker/.env HTTP/1.1" 404 Not Found
+INFO:     45.148.10.67:46410:0 - "GET /.docker/laravel/app/.env HTTP/1.1" 404 Not Found
+INFO:     45.148.10.67:46410:0 - "GET /.docker/config.json HTTP/1.1" 404 Not Found
+INFO:     45.148.10.67:46410:0 - "GET /.docker/secrets.json HTTP/1.1" 404 Not Found

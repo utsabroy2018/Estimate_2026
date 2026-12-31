@@ -1,0 +1,12 @@
+INFO:     Started server process [1100]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:12840 (Press CTRL+C to quit)
+INFO:     34.46.170.196:42802:0 - "GET / HTTP/1.1" 200 OK
+INFO:     34.46.170.196:42884:0 - "GET /sftp-config.json HTTP/1.1" 404 Not Found
+INFO:     34.46.170.196:42868:0 - "GET /sftp.json HTTP/1.1" 404 Not Found
+INFO:     34.46.170.196:42880:0 - "GET /prevlaravel/sftp-config.json HTTP/1.1" 404 Not Found
+INFO:     34.46.170.196:42870:0 - "GET /.vscode/sftp.json HTTP/1.1" 404 Not Found
+INFO:     74.7.230.33:50720:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     74.7.242.29:37522:0 - "GET / HTTP/1.1" 200 OK
+INFO:     34.172.47.100:64029:0 - "GET / HTTP/1.1" 200 OK

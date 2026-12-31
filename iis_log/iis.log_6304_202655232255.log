@@ -1,0 +1,5 @@
+INFO:     Started server process [6300]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:17033 (Press CTRL+C to quit)
+INFO:     205.169.39.177:52852:0 - "GET / HTTP/1.1" 200 OK

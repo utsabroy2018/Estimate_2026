@@ -1,0 +1,8 @@
+INFO:     Started server process [9040]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:32784 (Press CTRL+C to quit)
+INFO:     147.185.132.57:58248:0 - "GET /shell HTTP/1.1" 404 Not Found
+INFO:     205.210.31.90:61808:0 - "GET /shell.aspx HTTP/1.1" 404 Not Found
+INFO:     205.210.31.170:58118:0 - "GET /Telerik.Web.UI.DialogHandler.aspx HTTP/1.1" 404 Not Found
+INFO:     198.235.24.225:60320:0 - "GET /webshell.asp HTTP/1.1" 404 Not Found

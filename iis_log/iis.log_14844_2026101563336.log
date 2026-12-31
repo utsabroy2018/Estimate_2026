@@ -1,0 +1,150 @@
+INFO:     Started server process [5476]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:32182 (Press CTRL+C to quit)
+INFO:     157.40.165.27:55518:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     157.40.165.27:55518:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     157.40.165.27:55518:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     157.40.165.27:55518:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     157.40.165.27:55518:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     157.40.165.27:55518:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     195.178.110.223:30295:0 - "GET / HTTP/1.1" 200 OK
+INFO:     157.40.165.27:55518:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.165.27:55518:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.165.27:55518:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.165.27:55518:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.165.27:55518:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.165.27:55518:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.165.27:55518:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.165.27:55518:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.165.27:55518:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.165.27:55518:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     195.178.110.223:15636:0 - "GET /.git/HEAD HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:57374:0 - "GET /main.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:44666:0 - "GET /.git/HEAD HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:48959:0 - "GET /sw.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:31853:0 - "GET /_astro/hoisted.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:52072:0 - "GET /manifest.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:51936:0 - "GET /_app/immutable/entry/app.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:14298:0 - "GET /_nuxt/entry.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:2040:0 - "GET /polyfills.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:44340:0 - "GET /.bfrt-1792046072090006474-404 HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:51994:0 - "GET /runtime.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:57378:0 - "GET /service-worker.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:9696:0 - "GET /build/manifest-development.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:31853:0 - "GET /static/config.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:52072:0 - "GET /_app/immutable/entry/start.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:51936:0 - "GET /build/manifest-production.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:2043:0 - "GET /config/runtime.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:48959:0 - "GET /runtime-config.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:57374:0 - "GET /public/config.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:14298:0 - "GET /sw.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:57378:0 - "GET /service-worker.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:51994:0 - "GET /manifest.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:44340:0 - "GET /_astro/hoisted.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:2040:0 - "GET /_app/immutable/entry/app.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:44666:0 - "GET /build/manifest-production.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:57378:0 - "GET /main.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:44666:0 - "GET /manifest.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:9210:0 - "GET /.bfrt-1792046072090006474-404 HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:59449:0 - "GET /_astro/hoisted.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:2040:0 - "GET /build/manifest-development.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:14298:0 - "GET /env.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:48959:0 - "GET /static/config.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:57378:0 - "GET /config/runtime.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:51994:0 - "GET /_app/immutable/entry/start.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:31853:0 - "GET /environment.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:9696:0 - "GET /polyfills.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:44340:0 - "GET /_nuxt/entry.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:15007:0 - "GET /_app/immutable/entry/app.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:59449:0 - "GET /service-worker.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:57374:0 - "GET /runtime.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:14298:0 - "GET /public/config.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:48959:0 - "GET /sw.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:44666:0 - "GET /main.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:2040:0 - "GET /api/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:5977:0 - "GET /env.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:9210:0 - "GET /static/config.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:31853:0 - "GET /.git/hooks/pre-push HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:52072:0 - "GET /.hg/branch HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:51936:0 - "GET /.git/info/refs HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:2043:0 - "GET /.lfsconfig HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:1043:0 - "GET /build/manifest-development.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:20811:0 - "GET /_nuxt/entry.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:44340:0 - "GET /.git/hooks/post-receive HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:15007:0 - "GET /polyfills.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:57374:0 - "GET /runtime-config.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:2040:0 - "GET /api/settings HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:44666:0 - "GET /environment.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:4056:0 - "GET /_app/immutable/entry/start.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:52072:0 - "GET /api/env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:59449:0 - "GET /config/runtime.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:42555:0 - "GET /.git/hooks/pre-push HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:9210:0 - "GET /runtime.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:5977:0 - "GET /.lfsconfig HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:44666:0 - "GET /api/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:15007:0 - "GET /.hg/branch HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:20811:0 - "GET /public/config.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:1043:0 - "GET /.git/info/refs HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:58056:0 - "GET /sw.js HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:58090:0 - "GET /api/settings HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:53847:0 - "GET /runtime-config.json HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:58090:0 - "GET /api/env HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:4056:0 - "GET /.git/hooks/post-receive HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:4311:0 - "GET /.svn/entries HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:52072:0 - "GET /.svn/format HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:57374:0 - "GET /.hg/hgrc HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:2040:0 - "GET /.git/hooks/pre-commit HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:4056:0 - "GET /.svn/format HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:1452:0 - "GET /.svn/entries HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:58090:0 - "GET /.hg/hgrc HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:57374:0 - "GET /.hg/store/requires HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:53847:0 - "GET /.git/hooks/pre-commit HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:57374:0 - "GET /.gitmodules HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:2040:0 - "GET /.git/lfs/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:4311:0 - "GET /.git/hooks/update HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:57374:0 - "GET /.git/hooks/post-checkout HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:58090:0 - "GET /.hg/store/requires HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:1452:0 - "GET /.gitmodules HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:53847:0 - "GET /.git/hooks/post-checkout HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:4311:0 - "GET /.svn/wc.db HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:58090:0 - "GET /.git/lfs/config HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:4056:0 - "GET /.git/hooks/update HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:57374:0 - "GET /.svn/all-wcprops HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:2040:0 - "GET /.hg/requires HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:4056:0 - "GET /.svn/wc.db HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:58090:0 - "GET /.svn/all-wcprops HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:58090:0 - "GET /.hg/requires HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:2040:0 - "GET /.gitmodules HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:58090:0 - "GET /.gitmodules HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:4311:0 - "GET /api/v1/version HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:2040:0 - "GET /v2/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:57374:0 - "GET /-/ping HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:58090:0 - "GET /-/ping HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:4056:0 - "GET /v2/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:53847:0 - "GET /api/v1/version HTTP/1.1" 404 Not Found
+INFO:     195.178.110.223:4311:0 - "GET / HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:38126:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK

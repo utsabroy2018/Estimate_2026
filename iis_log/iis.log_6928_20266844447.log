@@ -1,0 +1,7 @@
+INFO:     Started server process [14300]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:19269 (Press CTRL+C to quit)
+UPDATE md_user SET stock_flag = 'N' 
+1054 (42S22): Unknown column 'stock_flag' in 'field list'
+INFO:     122.176.27.53:33799:0 - "POST /v2/admin/update_stock_flag HTTP/1.1" 200 OK

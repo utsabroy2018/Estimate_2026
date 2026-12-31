@@ -1,0 +1,20 @@
+INFO:     Started server process [4980]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:23711 (Press CTRL+C to quit)
+INFO:     91.224.92.99:52484:0 - "GET / HTTP/1.1" 200 OK
+INFO:     91.224.92.99:52484:0 - "GET /wp-includes/ID3/license.txt HTTP/1.1" 404 Not Found
+INFO:     91.224.92.99:52484:0 - "GET /feed/ HTTP/1.1" 404 Not Found
+INFO:     91.224.92.99:52484:0 - "GET /xmlrpc.php?rsd HTTP/1.1" 404 Not Found
+INFO:     91.224.92.99:52484:0 - "GET /blog/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     91.224.92.99:52484:0 - "GET /web/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     91.224.92.99:52484:0 - "GET /wordpress/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     91.224.92.99:52484:0 - "GET /wp/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     91.224.92.99:52484:0 - "GET /2020/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     91.224.92.99:52484:0 - "GET /2019/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     91.224.92.99:52484:0 - "GET /2021/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     91.224.92.99:52484:0 - "GET /shop/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     91.224.92.99:52484:0 - "GET /wp1/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     91.224.92.99:52484:0 - "GET /test/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     91.224.92.99:52484:0 - "GET /site/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     91.224.92.99:52484:0 - "GET /cms/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found

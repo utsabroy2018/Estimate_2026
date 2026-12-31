@@ -1,0 +1,217 @@
+INFO:     Started server process [16344]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:15529 (Press CTRL+C to quit)
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     223.185.28.190:13371:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     223.185.28.190:13371:0 - "GET /v2/admin/streak_config_list HTTP/1.1" 200 OK
+INFO:     223.185.28.190:10278:0 - "GET /v2/admin/streak_config_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     223.185.28.190:10278:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     223.185.28.190:10278:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     223.185.28.190:10278:0 - "GET /v2/admin/streak_config_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     223.185.28.190:10278:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     223.185.28.190:10278:0 - "GET /v2/admin/streak_config_list HTTP/1.1" 200 OK
+INFO:     223.185.28.190:10278:0 - "OPTIONS /v2/admin/add_streak_config HTTP/1.1" 200 OK
+hahaha SELECT id FROM md_ds_streak_config WHERE streak_day = '1' 
+UPDATE md_ds_streak_config SET reward_coins = 10, modified_by = 'admin', modified_dt = '2026-05-23 09:36:52' WHERE streak_day = '1'
+hahaha SELECT id FROM md_ds_streak_config WHERE streak_day = '2' 
+UPDATE md_ds_streak_config SET reward_coins = 20, modified_by = 'admin', modified_dt = '2026-05-23 09:36:52' WHERE streak_day = '2'
+hahaha SELECT id FROM md_ds_streak_config WHERE streak_day = '3' 
+UPDATE md_ds_streak_config SET reward_coins = 30, modified_by = 'admin', modified_dt = '2026-05-23 09:36:52' WHERE streak_day = '3'
+hahaha SELECT id FROM md_ds_streak_config WHERE streak_day = '4' 
+UPDATE md_ds_streak_config SET reward_coins = 40, modified_by = 'admin', modified_dt = '2026-05-23 09:36:52' WHERE streak_day = '4'
+hahaha SELECT id FROM md_ds_streak_config WHERE streak_day = '5' 
+UPDATE md_ds_streak_config SET reward_coins = 50, modified_by = 'admin', modified_dt = '2026-05-23 09:36:52' WHERE streak_day = '5'
+hahaha SELECT id FROM md_ds_streak_config WHERE streak_day = '6' 
+UPDATE md_ds_streak_config SET reward_coins = 60, modified_by = 'admin', modified_dt = '2026-05-23 09:36:52' WHERE streak_day = '6'
+INFO:     223.185.28.190:10278:0 - "POST /v2/admin/add_streak_config HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     223.185.28.190:10278:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     223.185.28.190:10278:0 - "GET /v2/admin/streak_config_list HTTP/1.1" 200 OK
+INFO:     223.185.28.190:12021:0 - "GET /v2/admin/streak_config_list HTTP/1.1" 200 OK
+INFO:     223.185.28.190:12021:0 - "GET /v2/admin/streak_config_list HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     223.185.28.190:26012:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT a.id, a.comp_id, a.br_id, a.quest_id, q.quest_name, q.quest_type, c.company_name, b.branch_name, a.created_by, a.created_dt FROM md_quest_assignment a LEFT JOIN md_ds_quest q ON a.quest_id = q.quest_id LEFT JOIN md_company c ON a.comp_id = c.id LEFT JOIN md_branch b ON a.br_id = b.id WHERE 1=1 ORDER BY a.id DESC
+INFO:     223.185.28.190:26012:0 - "GET /v2/admin/quest_assignment_list HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     223.185.28.190:26012:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     223.185.28.190:12021:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     223.185.28.190:12021:0 - "GET /v2/admin/streak_config_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     223.185.28.190:18695:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     223.185.28.190:18695:0 - "GET /v2/admin/streak_config_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     223.185.28.190:18695:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     223.185.28.190:18695:0 - "GET /v2/admin/streak_config_list HTTP/1.1" 200 OK
+INFO:     223.185.28.190:18695:0 - "GET /v2/admin/streak_config_list HTTP/1.1" 200 OK
+INFO:     34.42.34.237:54614:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     152.58.181.7:35936:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35936:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:56120:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:56120:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:56120:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:56120:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:56120:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:56120:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     152.58.181.7:35380:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     106.202.88.143:64775:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     106.202.88.143:64775:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.88.143:64775:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     106.202.88.143:64775:0 - "OPTIONS /v2/admin/employeewise_report HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-05-22' and '2026-05-22' 
+    and a.br_id = 3
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 3
+    and a.trn_date BETWEEN '2026-05-22' and '2026-05-22' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     106.202.88.143:64775:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.88.143:64779:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     106.202.88.143:64779:0 - "OPTIONS /v2/admin/productwise_report HTTP/1.1" 200 OK
+hahaha SELECT b.item_name,a.item_id,'Pc' unit_name,SUM(a.qty)as tot_item_qty,c.price as unit_price,sum(a.price*a.qty)as tot_item_price,catg.category_name, max(a.trn_date) to_dt,min(a.trn_date) from_dt, concat(min(a.trn_date),' - ',max(a.trn_date)) as range_dt FROM td_item_sale a, md_items b, md_item_rate c,md_category catg WHERE b.catg_id=catg.sl_no and a.item_id = b.id and a.item_id=c.item_id and a.comp_id = 1 and a.br_id = 3 and a.trn_date BETWEEN '2026-05-23' and '2026-05-23' and a.cancel_flag = 0 group by b.item_name,a.item_id,c.price,catg.category_name
+{'suc': 1, 'msg': [{'item_name': 'Silk Cut Blue Spl ', 'item_id': 1, 'unit_name': 'Pc', 'tot_item_qty': Decimal('88'), 'unit_price': Decimal('55.00'), 'tot_item_price': Decimal('4840.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 5, 23), 'from_dt': datetime.date(2026, 5, 23), 'range_dt': '2026-05-23 - 2026-05-23'}, {'item_name': 'GF Super Star 60 ', 'item_id': 2, 'unit_name': 'Pc', 'tot_item_qty': Decimal('124'), 'unit_price': Decimal('73.00'), 'tot_item_price': Decimal('9052.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 5, 23), 'from_dt': datetime.date(2026, 5, 23), 'range_dt': '2026-05-23 - 2026-05-23'}, {'item_name': 'Flake Spl DSFT ', 'item_id': 4, 'unit_name': 'Pc', 'tot_item_qty': Decimal('50'), 'unit_price': Decimal('72.00'), 'tot_item_price': Decimal('3600.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 5, 23), 'from_dt': datetime.date(2026, 5, 23), 'range_dt': '2026-05-23 - 2026-05-23'}, {'item_name': 'Silk Cut Virginia ', 'item_id': 5, 'unit_name': 'Pc', 'tot_item_qty': Decimal('11'), 'unit_price': Decimal('50.50'), 'tot_item_price': Decimal('555.50'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 5, 23), 'from_dt': datetime.date(2026, 5, 23), 'range_dt': '2026-05-23 - 2026-05-23'}, {'item_name': 'Flake Sky ', 'item_id': 14, 'unit_name': 'Pc', 'tot_item_qty': Decimal('7'), 'unit_price': Decimal('60.00'), 'tot_item_price': Decimal('420.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 5, 23), 'from_dt': datetime.date(2026, 5, 23), 'range_dt': '2026-05-23 - 2026-05-23'}, {'item_name': 'GF Premium', 'item_id': 15, 'unit_name': 'Pc', 'tot_item_qty': Decimal('61'), 'unit_price': Decimal('105.00'), 'tot_item_price': Decimal('6405.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 5, 23), 'from_dt': datetime.date(2026, 5, 23), 'range_dt': '2026-05-23 - 2026-05-23'}, {'item_name': 'Navy Cut RSFT ', 'item_id': 16, 'unit_name': 'Pc', 'tot_item_qty': Decimal('23'), 'unit_price': Decimal('91.00'), 'tot_item_price': Decimal('2093.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 5, 23), 'from_dt': datetime.date(2026, 5, 23), 'range_dt': '2026-05-23 - 2026-05-23'}, {'item_name': 'Navy Cut 10', 'item_id': 19, 'unit_name': 'Pc', 'tot_item_qty': Decimal('8'), 'unit_price': Decimal('129.00'), 'tot_item_price': Decimal('1032.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 5, 23), 'from_dt': datetime.date(2026, 5, 23), 'range_dt': '2026-05-23 - 2026-05-23'}, {'item_name': 'Classic Regular Longs (RT)', 'item_id': 22, 'unit_name': 'Pc', 'tot_item_qty': Decimal('1'), 'unit_price': Decimal('162.00'), 'tot_item_price': Decimal('162.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 5, 23), 'from_dt': datetime.date(2026, 5, 23), 'range_dt': '2026-05-23 - 2026-05-23'}, {'item_name': 'Gold Flake Kings Red Longs ', 'item_id': 24, 'unit_name': 'Pc', 'tot_item_qty': Decimal('1'), 'unit_price': Decimal('162.00'), 'tot_item_price': Decimal('162.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 5, 23), 'from_dt': datetime.date(2026, 5, 23), 'range_dt': '2026-05-23 - 2026-05-23'}, {'item_name': 'GFK Blue 20 (Light)', 'item_id': 46, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('888.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 5, 23), 'from_dt': datetime.date(2026, 5, 23), 'range_dt': '2026-05-23 - 2026-05-23'}, {'item_name': 'GFK Blue 10 (Light)', 'item_id': 47, 'unit_name': 'Pc', 'tot_item_qty': Decimal('3'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('666.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 5, 23), 'from_dt': datetime.date(2026, 5, 23), 'range_dt': '2026-05-23 - 2026-05-23'}, {'item_name': 'Wills Clove', 'item_id': 64, 'unit_name': 'Pc', 'tot_item_qty': Decimal('1'), 'unit_price': Decimal('91.00'), 'tot_item_price': Decimal('91.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 5, 23), 'from_dt': datetime.date(2026, 5, 23), 'range_dt': '2026-05-23 - 2026-05-23'}]}
+INFO:     106.202.88.143:64779:0 - "POST /v2/admin/productwise_report HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.88.143:64779:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-05-23' and '2026-05-23' 
+    and a.br_id = 3
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 3
+    and a.trn_date BETWEEN '2026-05-23' and '2026-05-23' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     106.202.88.143:64779:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK

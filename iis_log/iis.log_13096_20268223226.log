@@ -1,0 +1,11 @@
+INFO:     Started server process [3664]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:12106 (Press CTRL+C to quit)
+INFO:     172.213.8.106:18084:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     172.213.8.106:18084:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     172.213.8.106:18084:0 - "GET /IndoSec.php HTTP/1.1" 404 Not Found
+INFO:     172.213.8.106:18084:0 - "GET /1revo.php HTTP/1.1" 404 Not Found
+INFO:     172.213.8.106:18084:0 - "GET /loader.php HTTP/1.1" 404 Not Found
+INFO:     172.213.8.106:18084:0 - "GET /esp.php HTTP/1.1" 404 Not Found
+INFO:     172.213.8.106:18084:0 - "GET /dj.php HTTP/1.1" 404 Not Found

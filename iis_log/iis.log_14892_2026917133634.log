@@ -1,0 +1,13 @@
+INFO:     Started server process [5884]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:13750 (Press CTRL+C to quit)
+INFO:     216.73.217.98:62478:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     216.73.217.98:62478:0 - "GET / HTTP/1.1" 200 OK
+INFO:     168.100.8.206:47838:0 - "GET / HTTP/1.1" 200 OK
+INFO:     64.89.161.85:56400:0 - "GET /config.js HTTP/1.1" 404 Not Found
+INFO:     64.89.161.85:56398:0 - "GET /js/env.js HTTP/1.1" 404 Not Found
+INFO:     64.89.161.85:56406:0 - "GET / HTTP/1.1" 200 OK
+INFO:     64.89.161.85:56408:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     64.89.161.85:56400:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     64.89.161.85:56398:0 - "GET /api/config HTTP/1.1" 404 Not Found

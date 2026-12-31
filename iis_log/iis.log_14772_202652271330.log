@@ -1,0 +1,12 @@
+INFO:     Started server process [13740]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:3285 (Press CTRL+C to quit)
+INFO:     122.176.27.53:9484:0 - "OPTIONS /admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:9484:0 - "GET /admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:9484:0 - "POST /admin/outlet_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:12908:0 - "GET /admin/coin_rule_list HTTP/1.1" 404 Not Found
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:12908:0 - "GET /admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK

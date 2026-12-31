@@ -1,0 +1,6 @@
+INFO:     Started server process [5364]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:19172 (Press CTRL+C to quit)
+INFO:     93.123.109.214:53738:0 - "GET /wp-json/gravitysmtp/v1/tests/mock-data?page=gravitysmtp-settings HTTP/1.1" 404 Not Found
+INFO:     93.123.109.214:60074:0 - "GET / HTTP/1.1" 200 OK

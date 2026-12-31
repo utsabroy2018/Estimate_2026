@@ -1,0 +1,14 @@
+INFO:     Started server process [17748]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:15210 (Press CTRL+C to quit)
+INFO:     45.138.12.217:52642:0 - "GET / HTTP/1.1" 200 OK
+INFO:     34.34.235.37:34843:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     34.34.235.37:24296:0 - "GET /servlet/ HTTP/1.1" 404 Not Found
+INFO:     34.34.235.37:24296:0 - "GET /exchangetopicservices/ HTTP/1.1" 404 Not Found
+INFO:     34.34.235.37:24296:0 - "GET /HelpTheme/ HTTP/1.1" 404 Not Found
+INFO:     34.34.235.37:24296:0 - "GET /topics/ HTTP/1.1" 404 Not Found
+INFO:     34.34.235.37:24296:0 - "GET /ErrorHelp/ HTTP/1.1" 404 Not Found
+INFO:     34.34.235.37:24296:0 - "GET /owa/auth/HelpList/ HTTP/1.1" 404 Not Found
+INFO:     34.34.235.37:24296:0 - "GET /wmidd/ HTTP/1.1" 404 Not Found
+INFO:     34.34.235.37:24296:0 - "GET /access/ HTTP/1.1" 404 Not Found

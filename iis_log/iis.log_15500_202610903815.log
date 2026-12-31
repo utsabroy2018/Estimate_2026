@@ -1,0 +1,9 @@
+INFO:     Started server process [4976]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:6384 (Press CTRL+C to quit)
+INFO:     45.154.98.23:58955:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     45.154.98.23:59047:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.154.98.23:59100:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     45.154.98.23:59171:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.154.98.23:59204:0 - "GET /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.1" 404 Not Found

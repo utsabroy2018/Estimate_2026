@@ -1,0 +1,33 @@
+INFO:     Started server process [8828]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:16664 (Press CTRL+C to quit)
+INFO:     152.58.183.10:46830:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     152.58.183.10:46830:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     152.58.183.10:46830:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     152.58.183.10:46830:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     152.58.183.10:46830:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     152.58.183.10:38214:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.108.87.192:6835:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.87.192:6835:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.192:6835:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.87.192:6835:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     42.108.87.192:6835:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     47.30.51.114:59308:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     106.196.12.7:40430:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.183.85:40064:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.2.203:8508:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.181.222:47832:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     106.196.0.204:59744:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.96.25:48676:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.84.243:6414:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.74.166:56178:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     42.105.141.227:24549:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.49.246:49784:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.177.54:33214:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.169.37:12343:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.178.194:55868:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.24.99:62894:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.51.41:52932:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.181.46:36090:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.102.35:45452:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK

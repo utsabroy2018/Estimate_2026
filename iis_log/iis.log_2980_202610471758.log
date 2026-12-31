@@ -1,0 +1,8 @@
+INFO:     Started server process [11100]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:17460 (Press CTRL+C to quit)
+INFO:     45.148.10.120:48916:0 - "POST /?rest_route=/batch/v1 HTTP/1.1" 405 Method Not Allowed
+INFO:     45.148.10.120:54386:0 - "POST /wp-json/batch/v1 HTTP/1.1" 404 Not Found
+INFO:     45.148.10.120:48902:0 - "POST /wp-json/batch/v1 HTTP/1.1" 404 Not Found
+INFO:     45.148.10.120:54400:0 - "POST /?rest_route=/batch/v1 HTTP/1.1" 405 Method Not Allowed

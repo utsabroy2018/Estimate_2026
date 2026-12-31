@@ -1,0 +1,27 @@
+INFO:     Started server process [2072]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:31419 (Press CTRL+C to quit)
+INFO:     157.40.84.54:40836:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     157.40.84.54:40836:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK

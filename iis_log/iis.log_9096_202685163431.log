@@ -1,0 +1,36 @@
+INFO:     Started server process [8088]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:7729 (Press CTRL+C to quit)
+INFO:     42.108.82.196:15438:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     45.148.10.40:52448:0 - "GET / HTTP/1.1" 200 OK
+INFO:     45.148.10.40:52460:0 - "GET /wp-login.php HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:52474:0 - "GET /wp-json/ HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:52484:0 - "GET / HTTP/1.1" 200 OK
+INFO:     45.148.10.40:52500:0 - "GET /blog/wp-login.php HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:52514:0 - "GET /blog/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:52518:0 - "GET /blog/ HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:52528:0 - "GET /wordpress/wp-login.php HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:16478:0 - "GET /wordpress/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:16482:0 - "GET /wordpress/ HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:16486:0 - "GET /wp/wp-login.php HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:16498:0 - "GET /wp/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:16512:0 - "GET /wp/ HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:16522:0 - "GET /cms/wp-login.php HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:16532:0 - "GET /cms/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:16542:0 - "GET /cms/ HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:16554:0 - "GET /site/wp-login.php HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:47098:0 - "GET /site/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:47114:0 - "GET /site/ HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:47122:0 - "GET /main/wp-login.php HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:47126:0 - "GET /main/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:47134:0 - "GET /main/ HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:47146:0 - "GET /new/wp-login.php HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:47148:0 - "GET /new/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:47158:0 - "GET /new/ HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:49024:0 - "GET /wp-login.php HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:49036:0 - "GET /wp-json/ HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:49048:0 - "GET / HTTP/1.1" 200 OK
+INFO:     45.148.10.40:49054:0 - "GET /blog/wp-login.php HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:9128:0 - "GET /blog/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     45.148.10.40:9130:0 - "GET /blog/ HTTP/1.1" 404 Not Found

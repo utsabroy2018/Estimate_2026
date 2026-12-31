@@ -1,0 +1,9 @@
+INFO:     Started server process [12444]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:22800 (Press CTRL+C to quit)
+INFO:     47.30.25.198:42838:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     47.30.25.198:42838:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.25.198:42838:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     47.30.25.198:42838:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.25.198:42838:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK

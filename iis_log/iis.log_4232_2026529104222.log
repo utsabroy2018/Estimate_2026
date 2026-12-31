@@ -1,0 +1,147 @@
+INFO:     Started server process [11260]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:20384 (Press CTRL+C to quit)
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     223.228.23.241:46447:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     223.228.23.241:46447:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     223.228.23.241:46447:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     223.228.23.241:46447:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     223.228.23.241:39700:0 - "OPTIONS /v2/admin/pio_report HTTP/1.1" 200 OK
+SELECT b.id as store_id,b.branch_name as store_name,t.trn_date,substring(t.created_dt,12) as time,t.cust_name as shop,t.created_by as user_id,n.user_name,rt.price,c.category_name,s.receipt_no,s.item_id,IF(t.pay_mode='C','Cash',IF(t.pay_mode='U','UPI',IF(t.pay_mode='D','Card','Credit'))) pay_mode,i.item_name,(s.qty * rt.price)net_amt,t.trn_date,s.qty from md_branch b,td_item_sale s,md_items i,md_item_rate rt,td_receipt t,md_category c,md_user n where s.br_id=b.id and s.item_id=i.id and s.receipt_no=t.receipt_no  and i.catg_id=c.sl_no  and n.user_id=t.created_by and rt.item_id=i.id and  t.comp_id = 1 and t.br_id = 63 and t.trn_date BETWEEN '2026-05-11' and '2026-05-29' and s.receipt_no In (select receipt_no from td_item_sale where cancel_flag = 0) order by t.trn_date,b.id
+INFO:     223.228.23.241:39700:0 - "POST /v2/admin/pio_report HTTP/1.1" 200 OK
+INFO:     122.176.27.53:32787:0 - "OPTIONS /v2/admin/unit_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:32787:0 - "OPTIONS /v2/admin/item_details HTTP/1.1" 200 OK
+INFO:     122.176.27.53:32787:0 - "OPTIONS /v2/admin/category_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:32787:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:32787:0 - "OPTIONS /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:32787:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 66 
+INFO:     122.176.27.53:32787:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:32787:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:32787:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:32787:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:32787:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:32787:0 - "OPTIONS /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:32787:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:36663:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     122.176.27.53:36663:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     223.228.23.241:41529:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     223.228.23.241:41529:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     223.228.23.241:41529:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     223.228.23.241:41529:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     223.228.23.241:41529:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT a.id, a.comp_id, a.br_id, a.quest_id, q.quest_name, q.quest_type, c.company_name, b.branch_name, a.created_by, a.created_dt FROM md_quest_assignment a LEFT JOIN md_ds_quest q ON a.quest_id = q.quest_id LEFT JOIN md_company c ON a.comp_id = c.id LEFT JOIN md_branch b ON a.br_id = b.id WHERE 1=1 ORDER BY a.id DESC
+INFO:     223.228.23.241:41529:0 - "GET /v2/admin/quest_assignment_list HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     223.228.23.241:41529:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT id,comp_id,branch_name,branch_address,location,contact_person,phone_no,email_id,created_dt,modified_dt FROM md_branch WHERE comp_id=1 ORDER BY created_dt desc
+INFO:     223.228.23.241:41529:0 - "GET /v2/admin/S_Admin/select_outlet?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     223.228.23.241:41529:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     223.228.23.241:41529:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+INFO:     205.220.19.17:11069:0 - "OPTIONS /v2/admin/user_login HTTP/1.1" 200 OK
+INFO:     205.220.19.17:11387:0 - "OPTIONS /v2/admin/user_login HTTP/1.1" 200 OK
+INFO:     223.228.23.70:41620:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     223.228.23.70:41620:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     223.228.23.70:41620:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     223.228.23.70:41620:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     223.228.23.70:41620:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     223.228.23.70:41620:0 - "OPTIONS /v2/admin/pio_report HTTP/1.1" 200 OK
+SELECT b.id as store_id,b.branch_name as store_name,t.trn_date,substring(t.created_dt,12) as time,t.cust_name as shop,t.created_by as user_id,n.user_name,rt.price,c.category_name,s.receipt_no,s.item_id,IF(t.pay_mode='C','Cash',IF(t.pay_mode='U','UPI',IF(t.pay_mode='D','Card','Credit'))) pay_mode,i.item_name,(s.qty * rt.price)net_amt,t.trn_date,s.qty from md_branch b,md_item_rate rt,td_item_sale s,md_items i,td_receipt t,md_category c,md_user n where s.br_id=b.id and s.item_id=i.id and s.receipt_no=t.receipt_no and i.catg_id=c.sl_no and n.user_id=t.created_by and rt.item_id=i.id and t.comp_id = 1 and t.trn_date BETWEEN '2026-05-01' and '2026-05-29' and s.receipt_no In (select receipt_no from td_item_sale where cancel_flag = 0) order by t.trn_date,b.id
+INFO:     223.228.23.70:41620:0 - "POST /v2/admin/pio_report HTTP/1.1" 200 OK
+INFO:     122.176.27.53:16367:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     122.176.27.53:16367:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     223.228.23.70:48598:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     223.228.23.70:48598:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     223.228.23.70:48598:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     223.228.23.70:48598:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:16367:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.87.187:6529:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     223.228.29.241:45619:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     223.228.29.241:45619:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     223.228.29.241:45619:0 - "OPTIONS /v2/admin/pio_report HTTP/1.1" 200 OK
+SELECT b.id as store_id,b.branch_name as store_name,t.trn_date,substring(t.created_dt,12) as time,t.cust_name as shop,t.created_by as user_id,n.user_name,rt.price,c.category_name,s.receipt_no,s.item_id,IF(t.pay_mode='C','Cash',IF(t.pay_mode='U','UPI',IF(t.pay_mode='D','Card','Credit'))) pay_mode,i.item_name,(s.qty * rt.price)net_amt,t.trn_date,s.qty from md_branch b,td_item_sale s,md_items i,md_item_rate rt,td_receipt t,md_category c,md_user n where s.br_id=b.id and s.item_id=i.id and s.receipt_no=t.receipt_no  and i.catg_id=c.sl_no  and n.user_id=t.created_by and rt.item_id=i.id and  t.comp_id = 1 and t.br_id = 3 and t.trn_date BETWEEN '2026-05-25' and '2026-05-28' and s.receipt_no In (select receipt_no from td_item_sale where cancel_flag = 0) order by t.trn_date,b.id
+INFO:     223.228.29.241:45619:0 - "POST /v2/admin/pio_report HTTP/1.1" 200 OK

@@ -1,0 +1,46 @@
+INFO:     Started server process [15328]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:3079 (Press CTRL+C to quit)
+INFO:     34.19.180.166:38890:0 - "GET /frontend/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:38830:0 - "GET /build/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:38744:0 - "GET /v1/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:38974:0 - "GET /api/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:38696:0 - "GET /src/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:38956:0 - "GET /app/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:38810:0 - "GET /wordpress/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:38728:0 - "GET /v3/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:38818:0 - "GET /dist/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:38950:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:38878:0 - "GET /backend/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:38784:0 - "GET /admin/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:47982:0 - "GET /v2/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:47998:0 - "GET /public/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:47984:0 - "GET /html/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48030:0 - "GET /laravel/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48062:0 - "GET /dashboard/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48070:0 - "GET /blog/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48038:0 - "GET /project/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48048:0 - "GET /portal/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48092:0 - "GET /shop/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48036:0 - "GET /site/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:47972:0 - "GET /htdocs/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:47958:0 - "GET /www/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48076:0 - "GET /wp-content/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48008:0 - "GET /static/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48138:0 - "GET /v3/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48110:0 - "GET /backend/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48128:0 - "GET /api/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48142:0 - "GET /v1/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48108:0 - "GET /symfony/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48118:0 - "GET /frontend/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48012:0 - "GET /assets/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48016:0 - "GET /code/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:47990:0 - "GET /web/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48152:0 - "GET /src/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48196:0 - "GET /admin/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48182:0 - "GET /dist/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48168:0 - "GET /app/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48180:0 - "GET /wordpress/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48186:0 - "GET /build/.git/config HTTP/1.1" 404 Not Found
+INFO:     34.19.180.166:48162:0 - "GET /.git/config HTTP/1.1" 404 Not Found

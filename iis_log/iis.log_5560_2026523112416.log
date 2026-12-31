@@ -1,0 +1,213 @@
+INFO:     Started server process [7156]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:6885 (Press CTRL+C to quit)
+INFO:     42.108.87.69:25006:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     42.108.87.69:25006:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     106.202.88.47:34851:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.88.47:34851:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     106.202.88.47:34851:0 - "OPTIONS /v2/admin/pio_report HTTP/1.1" 200 OK
+SELECT b.id as store_id,b.branch_name as store_name,t.trn_date,substring(t.created_dt,12) as time,t.cust_name as shop,t.created_by as user_id,n.user_name,rt.price,c.category_name,s.receipt_no,s.item_id,IF(t.pay_mode='C','Cash',IF(t.pay_mode='U','UPI',IF(t.pay_mode='D','Card','Credit'))) pay_mode,i.item_name,(s.qty * rt.price)net_amt,t.trn_date,s.qty from md_branch b,td_item_sale s,md_items i,md_item_rate rt,td_receipt t,md_category c,md_user n where s.br_id=b.id and s.item_id=i.id and s.receipt_no=t.receipt_no  and i.catg_id=c.sl_no  and n.user_id=t.created_by and rt.item_id=i.id and  t.comp_id = 1 and t.br_id = 63 and t.trn_date BETWEEN '2026-05-11' and '2026-05-23' and s.receipt_no In (select receipt_no from td_item_sale where cancel_flag = 0) order by t.trn_date,b.id
+INFO:     106.202.88.47:34851:0 - "POST /v2/admin/pio_report HTTP/1.1" 200 OK
+INFO:     4.201.75.230:39067:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /bless.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /lock.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /radio.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /ws.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /ws49.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /xozx.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /Cap.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /byrgo.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /css/index.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /an.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /archive.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /error.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /0x.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /byp.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /dropdown.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /mini.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /new.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /option.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /size.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /system_log.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /tool.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-admin.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /about/function.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /autoload_classmap.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /dragonshell.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /gg.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /gifclass.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /up.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /xda.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /yellow.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /ah25.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /file4.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-firewall.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /shell20211028.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wuasr.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /1index.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /png.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /x.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /yas.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-access.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /fun.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-kd4xalrg7m.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /explorer/index_.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-trackback.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /aevly.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /txets.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /file59.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /lala.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-at.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /sys.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /lv.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-good.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /ok.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /samll.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /l.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /mac.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /hayuk.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /ms-files.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wefile.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /php2.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /xmlss.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /casp3.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /birlingsless.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-signin.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-links.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /upload/wp-info.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-admin/css/colour.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /half.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /2P.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /like.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /olik.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /h.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /xxl.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wpxml.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /bob.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /t3s.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /configuration.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /crgio.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /byypas.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /zoko.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /class892.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /locales.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /pucci.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /no20.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /yasnu.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /sl.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /xmu.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-xme.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /adminer.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /mode.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /dx.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /amdin.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /huya.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /puc.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /lupo.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /awa.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /popo.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /13.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /tews.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /moshou.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /p.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /shell.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /seo.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /3.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /4.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /5.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /6.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /xa.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-includes/css/index.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /chosen.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /0.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /zz.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /style.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-content/style.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-content/themes/style.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-admin/style.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-includes/style.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /file.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /flower.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /class-t.api.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /blurbs.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /akcc.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /shelp.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /lufix1.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-admin/css/index.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-content/plugins/index.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-content/index.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /files.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-editor.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /i.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /phpi.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /php.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /phptest.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /server-info.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /phpinformation.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /infophp.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /php_info.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /config.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /admin/phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /xleet.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /cookie.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /defaults.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /install.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /forum/member.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /bbs/home.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /wp-update.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /api.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /il.php HTTP/1.1" 404 Not Found
+INFO:     4.201.75.230:39067:0 - "GET /ilce.php HTTP/1.1" 404 Not Found

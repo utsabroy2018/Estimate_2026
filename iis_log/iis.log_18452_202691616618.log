@@ -1,0 +1,79 @@
+INFO:     Started server process [11180]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:23086 (Press CTRL+C to quit)
+INFO:     4.224.45.129:51987:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /3PJcpMFsD8B.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /aa.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /sts.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /z70.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /f35.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /adminfuns.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /av.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /av.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /dex.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /chosen.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /1.php?p= HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /radio.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /blacks.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /run.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /alfa.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /w.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /wp_blog_footer.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /sss.php?p= HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /b8.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /xex.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /CAE-2.5.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /ass.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /jybkxer.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /wsd.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /media.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /ops.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /BDKR28WP.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /mac.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /wmore1.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /ab.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /z60.php?p= HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /database2.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /aa.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /pJPoKA.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /24.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /ff2.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /xxw.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /gi2.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /min.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /n30n.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /wawan.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /gigi.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /bnmtp.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /ebkid.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /133.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /x33.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /kok.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /cae.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /txets.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /wp-update.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /foxv10.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /177.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /hndkzla.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /ssilver.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /wp-9xay.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /das.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /manager.php?p= HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /wafs.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /coffexium2.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /gssdd.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /hosty.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /ccc.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /gettest.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /dvjul.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /fpwch.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /domvf.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /red.php HTTP/1.1" 404 Not Found
+INFO:     4.224.45.129:51987:0 - "GET /net.php HTTP/1.1" 404 Not Found
+INFO:     42.105.142.172:33935:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     42.105.142.172:33935:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.105.142.172:33935:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     42.105.142.172:33935:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.105.142.172:33935:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK

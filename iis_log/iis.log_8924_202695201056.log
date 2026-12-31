@@ -1,0 +1,35 @@
+INFO:     Started server process [17256]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:14836 (Press CTRL+C to quit)
+INFO:     81.171.72.135:50478:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     81.171.72.135:50488:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     81.171.72.135:50490:0 - "GET / HTTP/1.1" 200 OK
+INFO:     81.171.72.135:50488:0 - "GET /storage/logs/laravel.log HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50488:0 - "GET /_vti_pvt/service.pwd HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50488:0 - "GET /config.xml HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50524:0 - "GET /user_secrets.yml HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50508:0 - "GET /config.php HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50524:0 - "GET /dump.sql HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50488:0 - "GET /backup.sql HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50524:0 - "GET /database.sql HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50488:0 - "GET /database_backup.sql HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50524:0 - "GET /wp-config.php HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50508:0 - "GET /backup.zip HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50488:0 - "GET /actuator/heapdump HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50524:0 - "GET /.svn/wc.db HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50508:0 - "GET /backup.tar.gz HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50488:0 - "GET /.ssh/id_ed25519 HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50524:0 - "GET /.ssh/id_rsa HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50508:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50488:0 - "GET /wp-admin/setup-config.php HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50524:0 - "GET /.git/HEAD HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50488:0 - "GET /phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50524:0 - "GET /api/.env HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50488:0 - "GET /secrets.json HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50508:0 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50524:0 - "GET /server.key HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50488:0 - "GET /.vscode/sftp.json HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50524:0 - "GET /.bash_history HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50524:0 - "GET /.npmrc HTTP/1.1" 404 Not Found
+INFO:     81.171.72.135:50508:0 - "GET /docker-compose.yml HTTP/1.1" 404 Not Found

@@ -1,0 +1,221 @@
+INFO:     Started server process [20236]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:5208 (Press CTRL+C to quit)
+INFO:     42.110.174.110:12649:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.174.110:12649:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.110.174.110:12649:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.174.110:12649:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.110.174.110:12649:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.110.174.110:12649:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.110.174.110:12649:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.110.174.110:12649:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.110.174.110:12649:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.110.174.110:12649:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.174.110:12649:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.174.110:12649:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.110.174.110:12649:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.110.174.110:12649:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     34.95.46.61:50808:0 - "GET / HTTP/1.1" 200 OK
+INFO:     34.95.46.61:50808:0 - "GET /9mq9a6rwkyd2zvuytacz HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /bpls1o08gnxi8tt7q29i HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "POST /read-document HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /z9x8c7v6b5-debug-trigger-estimateapi.opentech4u.co.in HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "POST /graphql HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.htpasswd HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.npmrc HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.ssh/id_rsa HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /wp-json HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "POST /read-document HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "POST /api/graphql HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.ssh/config HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.ssh/id_ed25519 HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /server.key HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.bashrc HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /key.pem HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.zshrc HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "POST /v1/graphql HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/app/.env?raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/src/.env?raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env?raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/root/.aws/credentials?raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/home/ubuntu/.aws/credentials?raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/home/ec2-user/.aws/credentials?raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/proc/self/cwd/.env?raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/var/task/.env?raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/.env?url&raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/.env?raw&url?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/app/.env?import&raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/.env?import&?raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/app/.env.local?import&raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/app/.env.production?import&raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/src/.env?import&raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env?import&raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /uploads../.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/var/run/secrets/kubernetes.io/serviceaccount/token?raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /images../.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/var/run/secrets/kubernetes.io/serviceaccount/ca.crt?raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/proc/self/cmdline?raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /__vite_rsc_findSourceMapURL?filename=file:///proc/self/environ&environmentName=rsc HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /__vite_rsc_findSourceMapURL?filename=file:///app/.env&environmentName=rsc HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /__vite_rsc_findSourceMapURL?filename=file:///root/.aws/credentials&environmentName=rsc HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /__vite_rsc_findSourceMapURL?filename=file:///root/.ssh/id_rsa&environmentName=rsc HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env?raw HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env?import&raw HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env?import&url&inline HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env.local?raw HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env.local?import&raw HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env.production?raw HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env.production?import&raw HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env?.svg?.wasm?init HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env.development?raw HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env.development?import&raw HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env.local?.svg?.wasm?init HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/.env?raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/root/.env?raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /%40fs/proc/self/environ?import&raw?? HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env%3A%3A%24DATA?raw HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env.local%3A%3A%24DATA?raw HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env.production%3A%3A%24DATA?raw HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env.development%3A%3A%24DATA?raw HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /proc/self/environ HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/admin/config.json HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /pages/index.astro.mjs.map HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /_astro/pages/index.astro.mjs.map HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /pages/api/index.astro.mjs.map HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /_image?href=/../../../.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /admin HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /dashboard HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/config HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /settings HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /img../.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /__/firebase/init.json HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /config.js HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /public../.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/config HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/settings HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/v1/settings HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /settings.json HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /env.js HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /env.json HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /firebase-config.json HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.well-known/jwks.json HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/v2/config HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /dist../.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /build../.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/v1/config HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /css../.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /js../.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /static/.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /static/app/.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /runtime-config.js HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /static/home/user/.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/v2/settings HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /manifest.webmanifest HTTP/1.1" 404 Not Found
+C:\estimate\backend\web\env\Lib\site-packages\pydantic\json_schema.py:2442: PydanticJsonSchemaWarning: Default value <function File at 0x00000196A885D760> is not JSON serializable; excluding default from JSON schema [non-serializable-default]
+  warnings.warn(message, PydanticJsonSchemaWarning)
+C:\estimate\backend\web\env\Lib\site-packages\fastapi\openapi\utils.py:242: UserWarning: Duplicate Operation ID active_inactive_user_v2_admin_S_Admin_active_inactive_user_post for function active_inactive_user at C:\estimate\backend\web\V2\admin\superadmin.py
+  warnings.warn(message, stacklevel=1)
+INFO:     34.95.46.61:50808:0 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     34.95.46.61:50808:0 - "GET /api/openapi.json HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/.env/public/.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/health HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/account HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /app-config.json HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /__env.js HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /settings.js HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /configuration.js HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/v1/env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /swagger.json HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /credentials.js HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /config.json.js HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /environment.js HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /constants.js HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /admin/.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /dashboard/.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env.js HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /public/env.js HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /settings/.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /sw.js HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /service-worker.js HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /ngsw.json HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /actuator/loggers HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /manage/env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /console HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /debug/vars HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /debug/pprof HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/v1/config/ HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/v1/models HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/4/config HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/config HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /v1/onboarding/config?token= HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /document.php?modulepart=systemtools&file=../conf/conf.php&hashp=shared HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/console/api_server?sense_version=%40%40SENSE_VERSION&apis=../../../../../../.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/console/api_server?sense_version=%40%40SENSE_VERSION&apis=../../../../../../proc/self/environ HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/proc/self/environ HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/proc/self/environ HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /graphql HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/graphql HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /graphql/console HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/proc/self/environ HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /v1/graphql HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /var/run/secrets/kubernetes.io/serviceaccount/token HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /proc/self/cmdline HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /actuator HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.dockerenv HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /actuator/configprops HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /proc/self/cgroup HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /actuator/mappings HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /info.php HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /pi.php HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /test.php HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/fs/read?allowOutsideWorkspace=true&path=/proc/self/environ HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/fs/read?allowOutsideWorkspace=true&path=/app/.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /i.php HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /_profiler/latest HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /app_dev.php HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /_profiler/open HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /cache/.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /app_dev.php/_profiler HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /_ignition/health-check HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /telescope/requests HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/system/fileView?file=/proc/self/environ HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /api/system/fileView?file=/app/.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /_debugbar/open HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /__debug__/ HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /userfiles?path=../../.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /elmah.axd HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /userfiles?path=../../../.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /userfiles?path=../../../../.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /userfiles?path=../../../../proc/self/environ HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /trace.axd HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /userfiles/x?path=../../.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /server-status HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /server-info HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /userfiles/x?path=../../../../proc/self/environ HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /app/.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /config/firebase-admin.json HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /server/.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /files../.env HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "GET /gcp-credentials.json HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "POST /feast/read-document HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "POST /feast/read-document HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "POST /api/v1/validate/code HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "POST /langflow/api/v1/validate/code HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "POST /api/v1/build_public_tmp/00000000-0000-0000-0000-000000000000/flow HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "POST /api/designer/v1/file-content HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "POST /api/designer/v1/file-content HTTP/1.1" 404 Not Found
+INFO:     34.95.46.61:50808:0 - "POST /exec-py HTTP/1.1" 404 Not Found

@@ -1,0 +1,24 @@
+INFO:     Started server process [16420]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:33674 (Press CTRL+C to quit)
+INFO:     4.197.158.170:57694:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /aw.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /images.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /wp-optimizer.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /joomla-templates.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /md5.php3 HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /rich.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /swm.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /wp-avac.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /ndthtedw.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /collate.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /Bastion.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /intubate.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /misshapen.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /spargt.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /6.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /wp-avac.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /vvb.php HTTP/1.1" 404 Not Found
+INFO:     4.197.158.170:57694:0 - "GET /lwnhgtnn.php HTTP/1.1" 404 Not Found

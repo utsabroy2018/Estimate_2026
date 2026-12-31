@@ -1,0 +1,35 @@
+INFO:     Started server process [11192]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:26202 (Press CTRL+C to quit)
+INFO:     122.176.27.53:44477:0 - "GET /uploads/Navy_Cut_RSFT.png HTTP/1.1" 200 OK
+INFO:     122.176.27.53:44477:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     122.176.27.53:44477:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     152.58.177.194:23107:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     152.58.177.194:23107:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     152.58.177.194:23107:0 - "GET /uploads/flake_insta.png HTTP/1.1" 404 Not Found
+INFO:     152.58.177.194:23107:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     152.58.177.194:23107:0 - "GET /uploads/flake_insta.png HTTP/1.1" 404 Not Found
+INFO:     122.176.27.53:59600:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     122.176.27.53:59600:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     122.176.27.53:59600:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     122.176.27.53:59600:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     122.176.27.53:59600:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     122.176.27.53:59600:0 - "GET /uploads/flake_insta.png HTTP/1.1" 404 Not Found
+INFO:     122.176.27.53:59600:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     122.176.27.53:8985:0 - "GET /uploads/Navy_Cut_RSFT.png HTTP/1.1" 200 OK
+INFO:     122.176.27.53:8985:0 - "GET /uploads/Navy_Cut_RSFT.png HTTP/1.1" 304 Not Modified
+INFO:     122.176.27.53:8985:0 - "GET /uploads/Navy_Cut_RSFT.png HTTP/1.1" 304 Not Modified
+INFO:     122.176.27.53:8985:0 - "GET /uploads/Navy_Cut_RSFT.png HTTP/1.1" 304 Not Modified
+INFO:     122.176.27.53:8985:0 - "GET /uploads/Navy_Cut_RSFT.png HTTP/1.1" 304 Not Modified
+INFO:     122.176.27.53:8985:0 - "GET /uploads/Navy_Cut_RSFT.png HTTP/1.1" 304 Not Modified
+INFO:     122.176.27.53:8985:0 - "GET /uploads/Navy_Cut_RSFT.png HTTP/1.1" 304 Not Modified
+INFO:     122.176.27.53:8985:0 - "GET /uploads/Navy_Cut_RSFT.png HTTP/1.1" 304 Not Modified
+INFO:     122.176.27.53:8985:0 - "GET /uploads/Navy_Cut_RSFT.png HTTP/1.1" 304 Not Modified
+INFO:     122.176.27.53:8985:0 - "GET /uploads/Navy_Cut_RSFT.png HTTP/1.1" 304 Not Modified
+INFO:     171.60.206.52:30376:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     171.60.206.52:30376:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     171.60.206.52:30376:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     171.60.206.52:30376:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     171.60.206.52:30376:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     171.60.206.52:30376:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK

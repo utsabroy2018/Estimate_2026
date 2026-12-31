@@ -1,0 +1,5 @@
+INFO:     Started server process [656]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:31791 (Press CTRL+C to quit)
+INFO:     98.93.233.166:59332:0 - "GET /_ignition/execute-solution HTTP/1.1" 404 Not Found

@@ -1,0 +1,193 @@
+INFO:     Started server process [16052]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:4247 (Press CTRL+C to quit)
+INFO:     47.30.51.194:52358:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     47.30.51.194:52358:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     47.30.51.194:52358:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     47.30.51.194:52358:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     47.30.51.194:52358:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     47.30.51.194:52358:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     47.30.51.194:52358:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.51.194:52358:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.51.194:52358:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.51.194:52358:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.51.194:52358:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.51.194:52358:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.51.194:52358:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.51.194:52358:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.51.194:52358:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.51.194:52358:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.51.194:52358:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     102.220.161.89:60876:0 - "GET / HTTP/1.1" 200 OK
+INFO:     199.217.98.176:41804:0 - "GET / HTTP/1.1" 200 OK
+INFO:     47.79.233.158:57270:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     47.79.233.158:57270:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     47.79.233.158:41352:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:48582:0 - "GET / HTTP/1.1" 200 OK
+INFO:     167.71.175.236:50280:0 - "GET / HTTP/1.1" 200 OK
+INFO:     167.71.175.236:48584:0 - "GET /console/ HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:50296:0 - "GET /console/ HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:48588:0 - "GET /server HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:50302:0 - "GET /server HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:48602:0 - "POST /_layouts/15/ToolPane.aspx?DisplayMode=Edit&a=/ToolPane.aspx HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:50314:0 - "POST /_layouts/15/ToolPane.aspx?DisplayMode=Edit&a=/ToolPane.aspx HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:48604:0 - "POST /_layouts/15/toolpane.aspx/lkx?DisplayMode=Edit&VMDbnx=/ToolPane.aspx HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:50320:0 - "POST /_layouts/15/toolpane.aspx/lkx?DisplayMode=Edit&VMDbnx=/ToolPane.aspx HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:48610:0 - "GET /_layouts/15/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:48612:0 - "GET /_layouts/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:50336:0 - "GET /_layouts/15/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:36864:0 - "GET /_layouts/15/spinstaller.aspx HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:47572:0 - "GET /_layouts/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:36880:0 - "GET /_layouts/15/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:47576:0 - "GET /_layouts/15/spinstaller.aspx HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:36884:0 - "GET /server-status HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:36892:0 - "GET /about HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:47580:0 - "GET /_layouts/15/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:36902:0 - "GET /login.action HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:47586:0 - "GET /server-status HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:36912:0 - "GET / HTTP/1.1" 200 OK
+INFO:     167.71.175.236:36928:0 - "GET /___proxy_subdomain_whm/login HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:47596:0 - "GET /about HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:36936:0 - "GET /___proxy_subdomain_cpanel HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:49602:0 - "GET /login.action HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:36072:0 - "GET /v2/_catalog HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:36084:0 - "GET /.DS_Store HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:49612:0 - "GET / HTTP/1.1" 200 OK
+INFO:     167.71.175.236:36090:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:49620:0 - "GET /___proxy_subdomain_whm/login HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:49632:0 - "GET /___proxy_subdomain_cpanel HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:36092:0 - "GET /ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:49644:0 - "GET /v2/_catalog HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:49658:0 - "GET /.DS_Store HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:36104:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:49670:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:36110:0 - "POST /graphql HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:36124:0 - "POST /api HTTP/1.1" 404 Not Found
+INFO:     149.50.96.188:35076:0 - "GET / HTTP/1.1" 200 OK
+INFO:     167.71.175.236:36132:0 - "POST /api/graphql HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:49682:0 - "GET /ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:42284:0 - "POST /graphql/api HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:42300:0 - "POST /api/gql HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:43822:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:42314:0 - "GET /s/836313e28383e2033313e28393/_/%3B/META-INF/maven/com.atlassian.jira/jira-webapp-dist/pom.properties HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:42328:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:43824:0 - "POST /graphql HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:42344:0 - "GET /telescope/requests HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:43826:0 - "POST /api HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:42346:0 - "POST /php-cgi/php-cgi.exe?%ADd+cgi.force_redirect%3D0+%ADd+disable_functions%3D""+%ADd+allow_url_include%3D1+%ADd+auto_prepend_file%3Dphp://input HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:43832:0 - "POST /api/graphql HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:42352:0 - "GET /info.php HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:43844:0 - "POST /graphql/api HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:42356:0 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:43846:0 - "POST /api/gql HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:42366:0 - "GET /actuator/env HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:43856:0 - "GET /s/836313e28383e2033313e28393/_/%3B/META-INF/maven/com.atlassian.jira/jira-webapp-dist/pom.properties HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:52786:0 - "GET /trace.axd HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:58046:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:52792:0 - "GET /%40vite/env HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:52794:0 - "GET /.vscode/sftp.json HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:58052:0 - "GET /telescope/requests HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:52806:0 - "OPTIONS / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.71.175.236:58068:0 - "POST /php-cgi/php-cgi.exe?%ADd+cgi.force_redirect%3D0+%ADd+disable_functions%3D""+%ADd+allow_url_include%3D1+%ADd+auto_prepend_file%3Dphp://input HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:52818:0 - "GET /?rest_route=/wp/v2/users/ HTTP/1.1" 200 OK
+INFO:     149.50.96.188:58396:0 - "GET / HTTP/1.1" 200 OK
+INFO:     167.71.175.236:58084:0 - "GET /info.php HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:52832:0 - "GET /debug/default/view?panel=config HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:58100:0 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:58114:0 - "GET /actuator/env HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:58122:0 - "GET /trace.axd HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:58124:0 - "GET /%40vite/env HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:52558:0 - "GET /.vscode/sftp.json HTTP/1.1" 404 Not Found
+INFO:     167.71.175.236:52568:0 - "OPTIONS / HTTP/1.1" 405 Method Not Allowed
+INFO:     167.71.175.236:52570:0 - "GET /?rest_route=/wp/v2/users/ HTTP/1.1" 200 OK
+INFO:     167.71.175.236:52580:0 - "GET /debug/default/view?panel=config HTTP/1.1" 404 Not Found
+INFO:     216.73.216.90:56256:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     216.73.216.90:56256:0 - "GET / HTTP/1.1" 200 OK
+INFO:     45.148.10.169:5582:0 - "GET / HTTP/1.1" 200 OK
+INFO:     158.69.55.82:14136:0 - "GET / HTTP/1.1" 200 OK
+INFO:     91.196.152.45:34405:0 - "GET / HTTP/1.1" 200 OK
+INFO:     91.196.152.41:54227:0 - "GET / HTTP/1.1" 200 OK
+INFO:     47.30.52.49:52560:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     47.30.52.49:52560:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.52.49:52560:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     47.30.52.49:52560:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     47.30.52.49:52560:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     47.30.52.49:52560:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     47.30.52.49:52560:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     47.30.52.49:52560:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     47.30.52.49:52560:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     47.30.52.49:52560:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     47.30.52.49:52560:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     47.30.52.49:52560:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     47.30.52.49:52560:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     47.30.52.49:52560:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     47.30.52.49:52560:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     47.30.52.49:52560:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     47.30.52.49:52560:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     176.65.144.34:5332:0 - "GET / HTTP/1.1" 200 OK
+INFO:     176.65.144.34:15164:0 - "GET / HTTP/1.1" 200 OK
+INFO:     176.65.144.34:24256:0 - "GET / HTTP/1.1" 200 OK
+INFO:     176.65.144.34:24266:0 - "GET / HTTP/1.1" 200 OK
+INFO:     176.65.144.34:28656:0 - "GET / HTTP/1.1" 200 OK
+INFO:     176.65.144.34:28650:0 - "GET / HTTP/1.1" 200 OK
+INFO:     74.7.175.188:39514:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     74.7.243.195:45794:0 - "GET / HTTP/1.1" 200 OK
+INFO:     176.65.144.34:14134:0 - "GET / HTTP/1.1" 200 OK
+INFO:     176.65.144.34:25618:0 - "GET / HTTP/1.1" 200 OK
+INFO:     176.65.144.34:47960:0 - "GET / HTTP/1.1" 200 OK
+INFO:     176.65.144.34:18710:0 - "GET / HTTP/1.1" 200 OK
+INFO:     176.65.144.34:24172:0 - "GET / HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     42.105.142.231:31168:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     176.65.144.34:23472:0 - "GET / HTTP/1.1" 200 OK
+INFO:     170.231.237.214:21196:0 - "GET / HTTP/1.1" 200 OK
+INFO:     193.47.62.111:13312:0 - "GET / HTTP/1.1" 200 OK
+INFO:     193.47.62.111:11720:0 - "GET / HTTP/1.1" 200 OK
+INFO:     193.47.62.111:11720:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     193.47.62.111:11726:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     193.47.62.111:33836:0 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     193.47.62.111:33850:0 - "GET /security.txt HTTP/1.1" 404 Not Found
+INFO:     170.231.237.214:3796:0 - "GET / HTTP/1.1" 200 OK
+INFO:     56.125.84.114:16910:0 - "GET / HTTP/1.1" 200 OK
+INFO:     193.47.62.111:44808:0 - "GET / HTTP/1.1" 200 OK
+INFO:     193.47.62.111:44808:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     193.47.62.111:44820:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     193.47.62.111:2242:0 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     193.47.62.111:2258:0 - "GET /security.txt HTTP/1.1" 404 Not Found
+INFO:     85.137.57.233:44422:0 - "GET / HTTP/1.1" 200 OK
+INFO:     85.137.57.233:21034:0 - "GET / HTTP/1.1" 200 OK
+INFO:     85.137.57.233:21050:0 - "GET / HTTP/1.1" 200 OK
+INFO:     85.137.57.233:64052:0 - "GET / HTTP/1.1" 200 OK
+INFO:     85.137.57.233:64038:0 - "GET / HTTP/1.1" 200 OK
+INFO:     85.137.57.233:37004:0 - "GET / HTTP/1.1" 200 OK
+INFO:     85.137.57.233:36990:0 - "GET / HTTP/1.1" 200 OK
+INFO:     85.137.57.233:48030:0 - "GET / HTTP/1.1" 200 OK
+INFO:     85.137.57.233:53130:0 - "GET / HTTP/1.1" 200 OK
+INFO:     152.56.157.138:36391:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     152.56.157.138:36391:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     152.56.157.138:36391:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     152.56.157.138:36391:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     152.56.157.138:36391:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     152.56.157.138:36391:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK

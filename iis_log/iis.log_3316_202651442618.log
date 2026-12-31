@@ -1,0 +1,40 @@
+INFO:     Started server process [12376]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:7116 (Press CTRL+C to quit)
+INFO:     122.176.27.53:22677:0 - "OPTIONS /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:22677:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:22677:0 - "OPTIONS /v2/admin/category_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:22677:0 - "OPTIONS /v2/admin/unit_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:22677:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:22677:0 - "OPTIONS /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:22677:0 - "OPTIONS /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:22677:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:22677:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:22677:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     122.176.27.53:22677:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:22677:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:22677:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:22677:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:22677:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:22677:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:22677:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:22677:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 7 
+INFO:     122.176.27.53:22677:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:22677:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:22677:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK

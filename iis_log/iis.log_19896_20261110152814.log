@@ -1,0 +1,11 @@
+INFO:     Started server process [20300]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:1628 (Press CTRL+C to quit)
+INFO:     34.96.35.32:14794:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     34.96.35.32:3512:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     34.96.35.32:5465:0 - "GET /owa/sdds/ HTTP/1.1" 404 Not Found
+INFO:     34.96.35.32:5465:0 - "GET /autodiscover/microsoft.exchange.proxyservice/ HTTP/1.1" 404 Not Found
+INFO:     34.96.35.32:5465:0 - "GET /autodiscover/integrated/api/ HTTP/1.1" 404 Not Found
+INFO:     34.96.35.32:5465:0 - "GET /autodiscover/proxyservice/ HTTP/1.1" 404 Not Found
+INFO:     34.96.35.32:5465:0 - "GET /microsoft-server-activesync/integrated/api/ HTTP/1.1" 404 Not Found

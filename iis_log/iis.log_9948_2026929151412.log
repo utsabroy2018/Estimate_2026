@@ -1,0 +1,25 @@
+INFO:     Started server process [8660]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:10761 (Press CTRL+C to quit)
+INFO:     198.235.24.145:57452:0 - "GET /metrics HTTP/1.1" 404 Not Found
+INFO:     165.154.36.113:36100:0 - "GET / HTTP/1.1" 200 OK
+INFO:     165.154.36.113:39930:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     165.154.36.113:35452:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     165.154.36.113:35456:0 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     165.154.36.113:35470:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     165.154.36.113:45574:0 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     165.154.36.113:45582:0 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     165.154.36.113:45586:0 - "GET /mcp-sse HTTP/1.1" 404 Not Found
+INFO:     165.154.36.113:41322:0 - "GET / HTTP/1.1" 200 OK
+INFO:     165.154.36.113:55156:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     165.154.36.113:55164:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     165.154.36.113:48760:0 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     165.154.36.113:56984:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     165.154.36.113:41892:0 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     165.154.36.113:41904:0 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     165.154.36.113:41918:0 - "GET /mcp-sse HTTP/1.1" 404 Not Found
+INFO:     168.110.58.114:54178:0 - "GET / HTTP/1.1" 200 OK
+INFO:     168.110.58.114:54178:0 - "GET /?feed=rss2 HTTP/1.1" 200 OK
+INFO:     168.110.58.114:54178:0 - "GET /wp-links-opml.php HTTP/1.1" 404 Not Found
+INFO:     168.110.58.114:54178:0 - "GET /readme.html HTTP/1.1" 404 Not Found

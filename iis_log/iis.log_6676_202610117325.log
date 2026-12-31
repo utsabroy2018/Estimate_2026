@@ -1,0 +1,15 @@
+INFO:     Started server process [19564]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:29169 (Press CTRL+C to quit)
+INFO:     45.154.98.23:64136:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     45.154.98.23:64334:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.154.98.23:64361:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     45.154.98.23:64409:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.154.98.23:64464:0 - "GET /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.1" 404 Not Found
+INFO:     42.108.84.137:21350:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.108.84.137:21350:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     42.108.84.137:21350:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.108.84.137:21350:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     42.108.84.137:21350:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.84.137:21350:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK

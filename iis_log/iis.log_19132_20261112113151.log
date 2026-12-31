@@ -1,0 +1,29 @@
+INFO:     Started server process [19596]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:28085 (Press CTRL+C to quit)
+INFO:     122.176.27.53:14493:0 - "OPTIONS /v2/admin/user_login HTTP/1.1" 200 OK
+(trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\estimate\backend\web\env\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+I am in user login admin api v2---------------------------------------------
+hahaha SELECT a.id,a.user_name,a.user_type,a.user_id,a.phone_no,a.email_id,a.device_id,a.password,a.active_flag,a.login_flag,a.created_by,a.created_dt,a.modified_by,a.modified_dt,b.id br_id,b.branch_name,b.branch_address,b.location,b.contact_person, c.id comp_id, c.company_name,c.mode,c.address,c.web_portal,c.max_user FROM md_user a, md_branch b, md_company c WHERE a.user_id='admin' AND b.id=a.br_id AND c.id=a.comp_id AND a.active_flag='Y' AND a.user_type!='U' 
+{'suc': 1, 'msg': {'id': 2, 'user_name': 'Admin', 'user_type': 'A', 'user_id': 'admin', 'phone_no': 0, 'email_id': None, 'device_id': '0000000000', 'password': '$2b$12$Q4O7Xo9MUXVX4v7ham1xReNslsDdK5rmqSq/4xqHLJHPf9uwCHndC', 'active_flag': 'Y', 'login_flag': 'N', 'created_by': None, 'created_dt': None, 'modified_by': None, 'modified_dt': None, 'br_id': 1, 'branch_name': 'Estimate Super', 'branch_address': 'NA', 'location': 0, 'contact_person': '', 'comp_id': 1, 'company_name': 'Estimate', 'mode': 'N', 'address': 'Kolkata', 'web_portal': 'N', 'max_user': 1000}} Result USER--------
+INFO:     122.176.27.53:14493:0 - "POST /v2/admin/user_login HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     122.176.27.53:14493:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:14493:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     122.176.27.53:14493:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:14493:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:14493:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:14493:0 - "OPTIONS /v2/admin/customer_add_report HTTP/1.1" 200 OK
+SELECT a.cust_id ShopID,a.cust_name ShopName,IF(a.created_by,b.user_name,'Pre-existing') AddedBy,b.user_name,a.phone_no,REPLACE(a.created_dt, 'T', ' ') as AddedAt,lat,lng FROM md_customer a,md_user b WHERE a.user_id=b.user_id AND a.branch_id = 52 AND a.comp_id=1 and DATE(a.created_dt) between '2026-11-08' and '2026-11-12' AND a.user_id NOT IN ('0000','1111') order by a.created_dt desc
+[]
+INFO:     122.176.27.53:14493:0 - "POST /v2/admin/customer_add_report HTTP/1.1" 200 OK
+INFO:     135.136.23.254:39721:0 - "GET / HTTP/1.1" 200 OK

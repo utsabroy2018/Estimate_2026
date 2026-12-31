@@ -1,0 +1,22 @@
+INFO:     Started server process [6292]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:26150 (Press CTRL+C to quit)
+INFO:     159.203.47.166:50356:0 - "GET / HTTP/1.1" 200 OK
+INFO:     159.203.47.166:50356:0 - "GET /dashboard/.env HTTP/1.1" 404 Not Found
+INFO:     159.203.47.166:50356:0 - "GET /wordpress/.env HTTP/1.1" 404 Not Found
+INFO:     159.203.47.166:50356:0 - "GET /.git/HEAD HTTP/1.1" 404 Not Found
+INFO:     159.203.47.166:50356:0 - "GET /.git/HEAD HTTP/1.1" 404 Not Found
+INFO:     159.203.47.166:50356:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     159.203.47.166:50356:0 - "GET /.git/logs/HEAD HTTP/1.1" 404 Not Found
+INFO:     159.203.47.166:50356:0 - "GET /.git/COMMIT_EDITMSG HTTP/1.1" 404 Not Found
+INFO:     159.203.47.166:50356:0 - "GET /.git/packed-refs HTTP/1.1" 404 Not Found
+INFO:     159.203.47.166:50356:0 - "GET /.git/refs/heads/main HTTP/1.1" 404 Not Found
+INFO:     159.203.47.166:50356:0 - "GET /.git/refs/heads/master HTTP/1.1" 404 Not Found
+INFO:     159.203.47.166:50356:0 - "GET /.git-credentials HTTP/1.1" 404 Not Found
+INFO:     159.203.47.166:50356:0 - "GET /.gitlab-ci.yml HTTP/1.1" 404 Not Found
+INFO:     159.203.47.166:50356:0 - "GET /.github/workflows/deploy.yml HTTP/1.1" 404 Not Found
+INFO:     159.203.47.166:50356:0 - "GET /x.php HTTP/1.1" 404 Not Found
+INFO:     159.203.47.166:50356:0 - "GET /?rest_route=/ HTTP/1.1" 200 OK
+INFO:     159.203.47.166:50356:0 - "GET /wp-json/ HTTP/1.1" 404 Not Found
+INFO:     159.203.47.166:50356:0 - "GET / HTTP/1.1" 200 OK

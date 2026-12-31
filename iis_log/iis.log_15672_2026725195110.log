@@ -1,0 +1,39 @@
+INFO:     Started server process [9740]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:22845 (Press CTRL+C to quit)
+INFO:     158.158.96.17:11213:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /images.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /bootstrap.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /fpwch.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /hypo.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /kir.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /blacks.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /cap.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /ccc.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /wp-5jbk59g.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /123.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /reviall.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /cmd.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /common.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /zoomab.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /zewuaq.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /bootstrap.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /shell.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /vdgrbPKxpkw.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /ms-edit.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /swm.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /2x.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /9WOLF.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /as.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /window.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /lazqstrk.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /sx.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /php.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /666.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /white.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /class-t.api.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /esp.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /class-wp-image.php HTTP/1.1" 404 Not Found
+INFO:     158.158.96.17:11213:0 - "GET /class-wp-logo-new.php HTTP/1.1" 404 Not Found

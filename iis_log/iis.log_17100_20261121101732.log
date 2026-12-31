@@ -1,0 +1,8 @@
+INFO:     Started server process [12724]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:29702 (Press CTRL+C to quit)
+INFO:     110.224.96.23:54456:0 - "GET /uploads/connectlounge.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.233.12:44672:0 - "GET /uploads/connectlounge.jpeg HTTP/1.1" 200 OK
+INFO:     110.224.107.185:48411:0 - "GET /uploads/connectlounge.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.9.8:34676:0 - "GET /uploads/connectlounge.jpeg HTTP/1.1" 200 OK

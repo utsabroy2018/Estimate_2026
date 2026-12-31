@@ -1,0 +1,6 @@
+INFO:     Started server process [22116]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:23361 (Press CTRL+C to quit)
+INFO:     45.138.12.43:62792:0 - "GET /wp-content/plugins/contact-form-7/includes/css/styles.css HTTP/1.1" 404 Not Found
+INFO:     45.138.12.43:62792:0 - "GET /wp-content/plugins/contact-form-7/readme.txt HTTP/1.1" 404 Not Found

@@ -1,0 +1,317 @@
+INFO:     Started server process [11524]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:16354 (Press CTRL+C to quit)
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-05-12' and '2026-05-12' 
+    and a.br_id = 63
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 63
+    and a.trn_date BETWEEN '2026-05-12' and '2026-05-12' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     122.176.27.53:46669:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:28203:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     122.176.27.53:28203:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     52.138.31.126:24526:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /0x.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /xenon1337.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /mac.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /hayuk.php HTTP/1.1" 404 Not Found
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:28203:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     52.138.31.126:24526:0 - "GET /0d.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wefile.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /casp3.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /birlingsless.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /unvouc.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-signin.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-includes/blocks/post-comments-form/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-admin/js/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-links.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /upload/wp-info.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-admin/css/colour.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /half.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /2P.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /tires.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /aevly.php?p= HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wordpress/wp-admin/maint/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-block.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /like.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /kj.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /.well-known/about.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-includes/ID3/about.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wpxml.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /bob.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /spawns.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /t3s.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-admin/css/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /x/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-admin/css/colors/modern/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-admin/js/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /uwu.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /uwa.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /crgio.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /geforce.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-load.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /3PJcpMFsD8B.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /.sghb.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /zoko.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /bgymj.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /pucci.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-includes/blocks/details/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /.dj/index.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-includes/blocks/audio/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /.tmb/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /one.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /sl.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-temp.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-includes/blocks/buttons/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /xmu.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /mode.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-admin/js/index.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /dx.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /puc.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /themes.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /dx.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /awa.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /11.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /p.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-includes/Requests/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /bthil.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /shell.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /seo.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /7.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /8.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /1.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /class.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /100.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /2026w.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /about.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /xa.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /admin.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /w2025.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /fvvff.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /edit.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /admin.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-content/admin.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /f6.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /inputs.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /av.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-admin/css/bolt.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-act.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /classwithtostring.php?p= HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-content/themes/index.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-blog.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-includes/js/jquery/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-content/admin.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /adminfuns.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /goods.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /ms-edit.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /222.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /cgi-bin/index.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-includes/css/dist/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /BDKR28WP.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-includes/l10n/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-content/uploads/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-content/uploads/2021/02/index.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /av.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /abcd.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /a1.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /update/f35.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-includes/Text/Diff/Engine/about.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /f35.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-includes/css/index.php?p= HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /bal.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /cgi-bin/admin.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-content/plugins/pwnd/as.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /gettest.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-content/BypassBest.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-content/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /simple.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /buy.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /xxx.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /hypo.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-admin/css/colors/blue/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /chosen.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-includes/block-bindings/ HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /00.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /als.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /pol.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /ms-amdin.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /mini-type0.php HTTP/1.1" 404 Not Found
+INFO:     122.176.27.53:28203:0 - "OPTIONS /v2/admin/employeewise_report HTTP/1.1" 200 OK
+INFO:     52.138.31.126:24526:0 - "GET /bypasbnget.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /sf.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /file5.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /fs.php HTTP/1.1" 404 Not Found
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-05-12' and '2026-05-12' 
+    and a.br_id = 63
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 63
+    and a.trn_date BETWEEN '2026-05-12' and '2026-05-12' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     122.176.27.53:28203:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+INFO:     52.138.31.126:24526:0 - "GET /4PJcpMFsD8B.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /file.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /class.1.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /wp-gr.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /cfile.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /class-wp.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /ff2.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /aa2.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /133.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /ccou.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /login8.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /3586%20b64.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /18299.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /nx1.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /Noname6.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /tia.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /coa.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /dr.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /let.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /w12.php HTTP/1.1" 404 Not Found
+INFO:     52.138.31.126:24526:0 - "GET /chati.php HTTP/1.1" 404 Not Found
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-05-12' and '2026-05-12' 
+    and a.br_id = 63
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 63
+    and a.trn_date BETWEEN '2026-05-12' and '2026-05-12' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     122.176.27.53:3362:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK

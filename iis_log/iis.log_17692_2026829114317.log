@@ -1,0 +1,27 @@
+INFO:     Started server process [11996]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:4731 (Press CTRL+C to quit)
+INFO:     35.190.201.77:58588:0 - "GET /wordpress/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:58632:0 - "GET /app/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:58044:0 - "GET /public/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:58602:0 - "GET /www/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:58624:0 - "GET /backend/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:58642:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:58600:0 - "GET /var/www/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:58654:0 - "GET /htdocs/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:58608:0 - "GET /src/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:58650:0 - "GET /api/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:58618:0 - "GET /site/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:58576:0 - "GET /html/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:58044:0 - "GET /wordpress/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:56612:0 - "GET /var/www/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:56586:0 - "GET /www/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:56574:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:56650:0 - "GET /api/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:56594:0 - "GET /app/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:56660:0 - "GET /htdocs/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:56608:0 - "GET /site/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:56626:0 - "GET /backend/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:56654:0 - "GET /src/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.190.201.77:58044:0 - "GET /html/.git/config HTTP/1.1" 404 Not Found

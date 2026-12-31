@@ -1,0 +1,5 @@
+INFO:     Started server process [1296]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:15640 (Press CTRL+C to quit)
+INFO:     42.110.170.60:8389:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK

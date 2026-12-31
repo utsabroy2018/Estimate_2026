@@ -1,0 +1,83 @@
+INFO:     Started server process [10244]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:20068 (Press CTRL+C to quit)
+INFO:     45.153.34.73:46558:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.153.34.73:46558:0 - "GET / HTTP/1.1" 200 OK
+INFO:     45.153.34.73:42164:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42168:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.153.34.73:42164:0 - "GET /wp-json/gravitysmtp/v1/tests/mock-data?page=gravitysmtp-settings HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     45.153.34.73:42164:0 - "GET / HTTP/1.1" 200 OK
+INFO:     45.153.34.73:42164:0 - "GET / HTTP/1.1" 200 OK
+INFO:     45.153.34.73:42164:0 - "GET /phpinfo HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /_profiler/phpinfo HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /_profiler/phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /_profiler/info.php HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /_profiler/php_info.php HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /_profiler/test.php HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /_profiler/debug.php HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /_profiler/server-info.php HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /_profiler/system-info.php HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /info.php HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /php_info.php HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /test.php HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /debug.php HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /symfony/public HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /server-info.php HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /system-info.php HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /symfony/public/_profiler/phpinfo HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.remote HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.local HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.env.production.local HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /config/.env HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /v1/.env HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /v2/.env HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /api/shared/config/config.env HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.env.dist HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /api/.env HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /core/.env HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /core/app/.env HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.rbenv HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /laravel/.env HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /laravel/config/.env HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /config/env.prod.json HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.env.backup HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.env.bak HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.env.dev HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.env.development HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.env.local HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.env.prod HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.env.staging HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.env.test HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.env.example HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /register/ HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /contact/ HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.AWS_/credentials HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /karma.conf.json HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /config/aws.yml HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /config.js HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.env.bak HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /index.php HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.aws/credentials HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /db.sql HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /backup.sql HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /db.sqlite HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /db.sqlite3 HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /db1.sql HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /aws/credentials.json HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /wp-config.php.bak HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /wp-config.php-backup HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /%C3%80 HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /frontend/web/debug/default/view HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /tool/view/phpinfo.view.php HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /aws.yml HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /debug/default/view?panel=config HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /frontend/web/debug/default/view?panel=config HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /backend/web/debug/default/view?panel=config HTTP/1.1" 404 Not Found
+INFO:     45.153.34.73:42164:0 - "GET /admin/debug/default/view?panel=config HTTP/1.1" 404 Not Found

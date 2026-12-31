@@ -1,0 +1,35 @@
+INFO:     Started server process [10896]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:2239 (Press CTRL+C to quit)
+INFO:     144.172.94.4:50244:0 - "GET / HTTP/1.1" 200 OK
+INFO:     144.172.94.4:50244:0 - "POST /alfacgiapi/bash.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "GET /alfacgiapi/bash.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "POST /alfacgiapi/perl.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "GET /alfacgiapi/perl.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "POST /alfacgiapi/py.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "GET /alfacgiapi/py.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "POST /ALFA_DATA/alfacgiapi/bash.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "GET /ALFA_DATA/alfacgiapi/bash.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "POST /ALFA_DATA/alfacgiapi/perl.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "GET /ALFA_DATA/alfacgiapi/perl.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "POST /ALFA_DATA/alfacgiapi/py.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "GET /ALFA_DATA/alfacgiapi/py.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "POST /jancox/alfacgiapi/bash.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "GET /jancox/alfacgiapi/bash.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "POST /jancox/alfacgiapi/perl.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "GET /jancox/alfacgiapi/perl.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "POST /jancox/alfacgiapi/py.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "GET /jancox/alfacgiapi/py.alfa HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "POST /ERENUSE/Erencgiapi/bash.Eren HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "GET /ERENUSE/Erencgiapi/bash.Eren HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "POST /ERENUSE/Erencgiapi/perl.Eren HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "GET /ERENUSE/Erencgiapi/perl.Eren HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "POST /ERENUSE/Erencgiapi/py.Eren HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "GET /ERENUSE/Erencgiapi/py.Eren HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "POST /ERENUSE/bash.Eren HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "GET /ERENUSE/bash.Eren HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "POST /ERENUSE/perl.Eren HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "GET /ERENUSE/perl.Eren HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "POST /ERENUSE/py.Eren HTTP/1.1" 404 Not Found
+INFO:     144.172.94.4:50244:0 - "GET /ERENUSE/py.Eren HTTP/1.1" 404 Not Found

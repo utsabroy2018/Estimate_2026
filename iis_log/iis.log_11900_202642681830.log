@@ -1,0 +1,23 @@
+INFO:     Started server process [6496]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:20256 (Press CTRL+C to quit)
+INFO:     106.63.26.155:23988:0 - "GET / HTTP/1.1" 200 OK
+INFO:     106.63.26.7:9707:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     106.63.26.28:45352:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     106.63.26.157:60558:0 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     106.63.26.6:6884:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     106.63.26.20:55094:0 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     106.63.26.139:63237:0 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     106.63.26.21:2731:0 - "GET /mcp-sse HTTP/1.1" 404 Not Found
+INFO:     106.63.26.29:51853:0 - "GET / HTTP/1.1" 200 OK
+INFO:     106.63.26.148:64749:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     106.63.26.8:2063:0 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     106.63.26.15:35982:0 - "GET / HTTP/1.1" 200 OK
+INFO:     106.63.26.133:40895:0 - "GET / HTTP/1.1" 200 OK
+INFO:     106.63.26.21:26888:0 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     106.63.26.7:44579:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     106.63.26.157:3724:0 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     106.63.26.15:4741:0 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     106.63.26.13:23275:0 - "GET /mcp-sse HTTP/1.1" 404 Not Found
+INFO:     106.63.26.8:16011:0 - "GET /mcp-sse HTTP/1.1" 404 Not Found

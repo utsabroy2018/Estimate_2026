@@ -1,0 +1,175 @@
+INFO:     Started server process [8600]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:23239 (Press CTRL+C to quit)
+INFO:     106.202.86.94:46872:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.86.94:46872:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.86.94:46872:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     106.202.86.94:46872:0 - "OPTIONS /v2/admin/employeewise_report HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-05-25' and '2026-05-25' 
+    and a.br_id = 3
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 3
+    and a.trn_date BETWEEN '2026-05-25' and '2026-05-25' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     106.202.86.94:46872:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.86.94:46872:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     106.202.86.94:46872:0 - "OPTIONS /v2/admin/customer_add_report HTTP/1.1" 200 OK
+SELECT a.cust_id ShopID,a.cust_name ShopName,IF(a.created_by,b.user_name,'Pre-existing') AddedBy,b.user_name,a.phone_no,REPLACE(a.created_dt, 'T', ' ') as AddedAt,lat,lng FROM md_customer a,md_user b WHERE a.user_id=b.user_id AND a.branch_id = 3 AND a.comp_id=1 and DATE(a.created_dt) between '2026-05-25' and '2026-05-25' AND a.user_id NOT IN ('0000','1111') order by a.created_dt desc
+[{'ShopID': 2325328, 'ShopName': 'Bengalibabu.com', 'AddedBy': 'Tarun Das', 'user_name': 'Tarun Das', 'phone_no': '7003796072', 'AddedAt': '2026-05-25 17:16:00', 'lat': Decimal('22.6654017000'), 'lng': Decimal('88.3883740000')}, {'ShopID': 2325324, 'ShopName': 'Jaysree', 'AddedBy': 'DILIP KIRTONIA', 'user_name': 'DILIP KIRTONIA', 'phone_no': '0000000000', 'AddedAt': '2026-05-25 15:41:24', 'lat': Decimal('22.6576017000'), 'lng': Decimal('88.4017668000')}, {'ShopID': 2325323, 'ShopName': 'NEJUM', 'AddedBy': 'Swarup  Ghosh', 'user_name': 'Swarup  Ghosh', 'phone_no': '9875470083', 'AddedAt': '2026-05-25 15:20:35', 'lat': Decimal('22.6657700000'), 'lng': Decimal('88.4025272000')}, {'ShopID': 2325322, 'ShopName': 'Mritunjay', 'AddedBy': 'DILIP KIRTONIA', 'user_name': 'DILIP KIRTONIA', 'phone_no': '0000000000', 'AddedAt': '2026-05-25 15:16:23', 'lat': Decimal('22.6619656000'), 'lng': Decimal('88.3927661000')}, {'ShopID': 2325319, 'ShopName': 'Simisami', 'AddedBy': 'DILIP KIRTONIA', 'user_name': 'DILIP KIRTONIA', 'phone_no': '0000000000', 'AddedAt': '2026-05-25 15:06:17', 'lat': Decimal('22.6616783000'), 'lng': Decimal('88.3927228000')}, {'ShopID': 2325318, 'ShopName': 'Mithun', 'AddedBy': 'DILIP KIRTONIA', 'user_name': 'DILIP KIRTONIA', 'phone_no': '0000000000', 'AddedAt': '2026-05-25 15:03:41', 'lat': Decimal('22.6619804000'), 'lng': Decimal('88.3930880000')}, {'ShopID': 2325317, 'ShopName': 'SOJOL DATTU', 'AddedBy': 'Swarup  Ghosh', 'user_name': 'Swarup  Ghosh', 'phone_no': '9874934842', 'AddedAt': '2026-05-25 14:56:14', 'lat': Decimal('22.6725964000'), 'lng': Decimal('88.4076815000')}, {'ShopID': 2325316, 'ShopName': 'Lattery', 'AddedBy': 'KAMAL DEBNATH(GE)', 'user_name': 'KAMAL DEBNATH(GE)', 'phone_no': '7003047669', 'AddedAt': '2026-05-25 14:45:07', 'lat': Decimal('22.6637318000'), 'lng': Decimal('88.3769203000')}, {'ShopID': 2325315, 'ShopName': 'PINTU  STRi', 'AddedBy': 'Swarup  Ghosh', 'user_name': 'Swarup  Ghosh', 'phone_no': '9836156308', 'AddedAt': '2026-05-25 14:38:46', 'lat': Decimal('22.6736050000'), 'lng': Decimal('88.4131200000')}, {'ShopID': 2325314, 'ShopName': 'Lattery', 'AddedBy': 'KAMAL DEBNATH(GE)', 'user_name': 'KAMAL DEBNATH(GE)', 'phone_no': '70030476698', 'AddedAt': '2026-05-25 14:35:24', 'lat': Decimal('22.6637426000'), 'lng': Decimal('88.3767707000')}, {'ShopID': 2325312, 'ShopName': 'Baidyanath', 'AddedBy': 'Subhro Mukherjee', 'user_name': 'Subhro Mukherjee', 'phone_no': '7980232586', 'AddedAt': '2026-05-25 13:45:21', 'lat': Decimal('22.6354611000'), 'lng': Decimal('88.4100398000')}, {'ShopID': 2325311, 'ShopName': 'GOLPOKUTI', 'AddedBy': 'AMIT DEY', 'user_name': 'AMIT DEY', 'phone_no': '9038708394', 'AddedAt': '2026-05-25 13:40:26', 'lat': Decimal('22.6545234000'), 'lng': Decimal('88.3970649000')}, {'ShopID': 2325310, 'ShopName': 'SREE GURU', 'AddedBy': 'Swarup  Ghosh', 'user_name': 'Swarup  Ghosh', 'phone_no': '7278142940', 'AddedAt': '2026-05-25 13:38:55', 'lat': Decimal('22.6668233000'), 'lng': Decimal('88.4109533000')}, {'ShopID': 2325309, 'ShopName': 'Spicy spot', 'AddedBy': 'SHYAM  SUNDOR  RAY', 'user_name': 'SHYAM  SUNDOR  RAY', 'phone_no': '7003391676', 'AddedAt': '2026-05-25 13:29:39', 'lat': Decimal('22.6622414000'), 'lng': Decimal('88.3939483000')}, {'ShopID': 2325308, 'ShopName': 'Apu paul', 'AddedBy': 'SHYAM  SUNDOR  RAY', 'user_name': 'SHYAM  SUNDOR  RAY', 'phone_no': '8910210374', 'AddedAt': '2026-05-25 13:24:54', 'lat': Decimal('22.6622576000'), 'lng': Decimal('88.3938552000')}, {'ShopID': 2325307, 'ShopName': 'Watan store ', 'AddedBy': 'Chiranjit Dutta', 'user_name': 'Chiranjit Dutta', 'phone_no': '9830263309', 'AddedAt': '2026-05-25 13:20:18', 'lat': Decimal('22.6625911000'), 'lng': Decimal('88.3866868000')}, {'ShopID': 2325306, 'ShopName': 'Ganash', 'AddedBy': 'KAMAL DEBNATH(GE)', 'user_name': 'KAMAL DEBNATH(GE)', 'phone_no': '8017165216', 'AddedAt': '2026-05-25 13:20:02', 'lat': Decimal('22.6661490000'), 'lng': Decimal('88.3768454000')}, {'ShopID': 2325305, 'ShopName': 'Sampriti and jit creation', 'AddedBy': 'AMIT DEY', 'user_name': 'AMIT DEY', 'phone_no': '8240304681', 'AddedAt': '2026-05-25 13:13:30', 'lat': Decimal('22.6405871000'), 'lng': Decimal('88.4046305000')}, {'ShopID': 2325304, 'ShopName': 'GOPAL  TEE', 'AddedBy': 'Swarup  Ghosh', 'user_name': 'Swarup  Ghosh', 'phone_no': '6290629983', 'AddedAt': '2026-05-25 13:08:38', 'lat': Decimal('22.6626333000'), 'lng': Decimal('88.4081133000')}, {'ShopID': 2325303, 'ShopName': 'Jadab', 'AddedBy': 'KAMAL DEBNATH(GE)', 'user_name': 'KAMAL DEBNATH(GE)', 'phone_no': '84818201410', 'AddedAt': '2026-05-25 13:06:20', 'lat': Decimal('22.6682376000'), 'lng': Decimal('88.3762440000')}, {'ShopID': 2325302, 'ShopName': 'Jadab', 'AddedBy': 'KAMAL DEBNATH(GE)', 'user_name': 'KAMAL DEBNATH(GE)', 'phone_no': '8481820141', 'AddedAt': '2026-05-25 13:05:18', 'lat': Decimal('22.6683925000'), 'lng': Decimal('88.3762335000')}, {'ShopID': 2325301, 'ShopName': 'Jayanta Tea stall ', 'AddedBy': 'Chiranjit Dutta', 'user_name': 'Chiranjit Dutta', 'phone_no': '8697556380', 'AddedAt': '2026-05-25 13:01:30', 'lat': Decimal('22.6623974000'), 'lng': Decimal('88.3855490000')}, {'ShopID': 2325300, 'ShopName': 'Manipan', 'AddedBy': 'KAMAL DEBNATH(GE)', 'user_name': 'KAMAL DEBNATH(GE)', 'phone_no': '9038827166', 'AddedAt': '2026-05-25 12:59:29', 'lat': Decimal('22.6684895000'), 'lng': Decimal('88.3762738000')}, {'ShopID': 2325298, 'ShopName': 'Laxmi Ganesh Bhander', 'AddedBy': 'Niladri Bhattacharjee', 'user_name': 'Niladri Bhattacharjee', 'phone_no': '9433330913', 'AddedAt': '2026-05-25 12:43:44', 'lat': Decimal('22.6583692000'), 'lng': Decimal('88.3968427000')}, {'ShopID': 2325297, 'ShopName': 'Basupan', 'AddedBy': 'KAMAL DEBNATH(GE)', 'user_name': 'KAMAL DEBNATH(GE)', 'phone_no': '8420430854', 'AddedAt': '2026-05-25 12:43:33', 'lat': Decimal('22.6716189000'), 'lng': Decimal('88.3761751000')}, {'ShopID': 2325295, 'ShopName': 'Maa bhabatarani stores', 'AddedBy': 'SHYAM  SUNDOR  RAY', 'user_name': 'SHYAM  SUNDOR  RAY', 'phone_no': '8910535172', 'AddedAt': '2026-05-25 12:39:06', 'lat': Decimal('22.6610518000'), 'lng': Decimal('88.3909916000')}, {'ShopID': 2325294, 'ShopName': 'Maa Durga stores', 'AddedBy': 'AMIT DEY', 'user_name': 'AMIT DEY', 'phone_no': '8981465227', 'AddedAt': '2026-05-25 12:22:29', 'lat': Decimal('22.6354824000'), 'lng': Decimal('88.4101828000')}, {'ShopID': 2325293, 'ShopName': 'TEe Stall', 'AddedBy': 'Swarup  Ghosh', 'user_name': 'Swarup  Ghosh', 'phone_no': '9123985228', 'AddedAt': '2026-05-25 12:19:08', 'lat': Decimal('22.6638750000'), 'lng': Decimal('88.4027370000')}, {'ShopID': 2325292, 'ShopName': 'Antara choudhary', 'AddedBy': 'Niladri Bhattacharjee', 'user_name': 'Niladri Bhattacharjee', 'phone_no': '9051758372', 'AddedAt': '2026-05-25 12:13:34', 'lat': Decimal('22.6561023000'), 'lng': Decimal('88.3921101000')}, {'ShopID': 2325291, 'ShopName': 'R K', 'AddedBy': 'Swarup  Ghosh', 'user_name': 'Swarup  Ghosh', 'phone_no': '9874600761', 'AddedAt': '2026-05-25 12:08:02', 'lat': Decimal('22.6638464000'), 'lng': Decimal('88.4024024000')}, {'ShopID': 2325290, 'ShopName': 'KUNDO  TEE', 'AddedBy': 'Swarup  Ghosh', 'user_name': 'Swarup  Ghosh', 'phone_no': '8697103575', 'AddedAt': '2026-05-25 12:03:39', 'lat': Decimal('22.6639472000'), 'lng': Decimal('88.4025620000')}, {'ShopID': 2325289, 'ShopName': 'TARA MAA', 'AddedBy': 'Swarup  Ghosh', 'user_name': 'Swarup  Ghosh', 'phone_no': '7003272271', 'AddedAt': '2026-05-25 11:44:18', 'lat': Decimal('22.6658871000'), 'lng': Decimal('88.4032006000')}, {'ShopID': 2325288, 'ShopName': 'Ukilpan', 'AddedBy': 'KAMAL DEBNATH(GE)', 'user_name': 'KAMAL DEBNATH(GE)', 'phone_no': '906097132', 'AddedAt': '2026-05-25 11:42:05', 'lat': Decimal('22.6760830000'), 'lng': Decimal('88.3763035000')}, {'ShopID': 2325287, 'ShopName': 'Sampurna confectionery ', 'AddedBy': 'Chiranjit Dutta', 'user_name': 'Chiranjit Dutta', 'phone_no': '7044619993', 'AddedAt': '2026-05-25 11:39:20', 'lat': Decimal('22.6596332000'), 'lng': Decimal('88.3779582000')}, {'ShopID': 2325286, 'ShopName': 'Addyalok', 'AddedBy': 'AMIT DEY', 'user_name': 'AMIT DEY', 'phone_no': '9836675678', 'AddedAt': '2026-05-25 11:33:18', 'lat': Decimal('22.6362580000'), 'lng': Decimal('88.4078070000')}, {'ShopID': 2325285, 'ShopName': 'Sitala Bhandar ', 'AddedBy': 'Chiranjit Dutta', 'user_name': 'Chiranjit Dutta', 'phone_no': '9143373339', 'AddedAt': '2026-05-25 11:24:53', 'lat': Decimal('22.6551424000'), 'lng': Decimal('88.3770289000')}, {'ShopID': 2325284, 'ShopName': 'Tanmoy mudikhana ', 'AddedBy': 'Subhro Mukherjee', 'user_name': 'Subhro Mukherjee', 'phone_no': '8714205197', 'AddedAt': '2026-05-25 11:23:34', 'lat': Decimal('22.6453152000'), 'lng': Decimal('88.4021739000')}, {'ShopID': 2325282, 'ShopName': 'Tandoori mudikhana ', 'AddedBy': 'Subhro Mukherjee', 'user_name': 'Subhro Mukherjee', 'phone_no': '8617684794', 'AddedAt': '2026-05-25 11:20:41', 'lat': Decimal('22.6454667000'), 'lng': Decimal('88.4020917000')}, {'ShopID': 2325281, 'ShopName': 'Maa Tara store', 'AddedBy': 'AMIT DEY', 'user_name': 'AMIT DEY', 'phone_no': '9836823290', 'AddedAt': '2026-05-25 11:16:39', 'lat': Decimal('22.6374231000'), 'lng': Decimal('88.4066340000')}, {'ShopID': 2325280, 'ShopName': 'PANTO  TEE', 'AddedBy': 'Swarup  Ghosh', 'user_name': 'Swarup  Ghosh', 'phone_no': '9836547574', 'AddedAt': '2026-05-25 11:16:00', 'lat': Decimal('22.6657833000'), 'lng': Decimal('88.4032633000')}, {'ShopID': 2325279, 'ShopName': 'M sing hotel', 'AddedBy': 'Chiranjit Dutta', 'user_name': 'Chiranjit Dutta', 'phone_no': '8017336980', 'AddedAt': '2026-05-25 11:02:41', 'lat': Decimal('22.6566500000'), 'lng': Decimal('88.3772317000')}, {'ShopID': 2325278, 'ShopName': 'Singh stor', 'AddedBy': 'AMIT DEY', 'user_name': 'AMIT DEY', 'phone_no': '7439052372', 'AddedAt': '2026-05-25 10:59:23', 'lat': Decimal('22.6377006000'), 'lng': Decimal('88.4082023000')}, {'ShopID': 2325277, 'ShopName': 'KALANY', 'AddedBy': 'Swarup  Ghosh', 'user_name': 'Swarup  Ghosh', 'phone_no': '9674004178', 'AddedAt': '2026-05-25 10:58:37', 'lat': Decimal('22.6649814000'), 'lng': Decimal('88.4014399000')}, {'ShopID': 2325275, 'ShopName': 'Maya majumder', 'AddedBy': 'AMIT DEY', 'user_name': 'AMIT DEY', 'phone_no': '8335093367', 'AddedAt': '2026-05-25 09:36:16', 'lat': Decimal('22.6384896000'), 'lng': Decimal('88.4076860000')}, {'ShopID': 2325274, 'ShopName': 'Pr0dip gr0cerysh0p', 'AddedBy': 'AMIT DEY', 'user_name': 'AMIT DEY', 'phone_no': '6290167012', 'AddedAt': '2026-05-25 08:25:25', 'lat': Decimal('22.6418388000'), 'lng': Decimal('88.4060245000')}, {'ShopID': 2325273, 'ShopName': 'Sal', 'AddedBy': 'AMIT DEY', 'user_name': 'AMIT DEY', 'phone_no': '983601764', 'AddedAt': '2026-05-25 08:11:48', 'lat': Decimal('22.6408850000'), 'lng': Decimal('88.4046950000')}]
+INFO:     106.202.86.94:46872:0 - "POST /v2/admin/customer_add_report HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.86.94:46872:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-05-25' and '2026-05-25' 
+    and a.br_id = 63
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 63
+    and a.trn_date BETWEEN '2026-05-25' and '2026-05-25' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     106.202.86.94:46872:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.86.94:46872:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+SELECT a.cust_id ShopID,a.cust_name ShopName,IF(a.created_by,b.user_name,'Pre-existing') AddedBy,b.user_name,a.phone_no,REPLACE(a.created_dt, 'T', ' ') as AddedAt,lat,lng FROM md_customer a,md_user b WHERE a.user_id=b.user_id AND a.branch_id = 63 AND a.comp_id=1 and DATE(a.created_dt) between '2026-05-25' and '2026-05-25' AND a.user_id NOT IN ('0000','1111') order by a.created_dt desc
+[{'ShopID': 2325327, 'ShopName': 'munna', 'AddedBy': 'SANKAR GHOSH (CIPL)', 'user_name': 'SANKAR GHOSH (CIPL)', 'phone_no': '9831616747', 'AddedAt': '2026-05-25 15:51:24', 'lat': Decimal('22.5911397000'), 'lng': Decimal('88.4094052000')}, {'ShopID': 2325326, 'ShopName': 'samir', 'AddedBy': 'SANKAR GHOSH (CIPL)', 'user_name': 'SANKAR GHOSH (CIPL)', 'phone_no': '983161674', 'AddedAt': '2026-05-25 15:49:57', 'lat': Decimal('22.5912092000'), 'lng': Decimal('88.4093838000')}, {'ShopID': 2325325, 'ShopName': 'samir da', 'AddedBy': 'SANKAR GHOSH (CIPL)', 'user_name': 'SANKAR GHOSH (CIPL)', 'phone_no': '9831616747', 'AddedAt': '2026-05-25 15:49:14', 'lat': Decimal('22.5912277000'), 'lng': Decimal('88.4093382000')}, {'ShopID': 2325321, 'ShopName': 'ashok', 'AddedBy': 'SANKAR GHOSH (CIPL)', 'user_name': 'SANKAR GHOSH (CIPL)', 'phone_no': '9831616747', 'AddedAt': '2026-05-25 15:13:31', 'lat': Decimal('22.5891047000'), 'lng': Decimal('88.4088707000')}, {'ShopID': 2325320, 'ShopName': 'Tuktak', 'AddedBy': 'SWAPAN SAHA', 'user_name': 'SWAPAN SAHA', 'phone_no': '8253695320', 'AddedAt': '2026-05-25 15:06:25', 'lat': Decimal('22.5740632000'), 'lng': Decimal('88.4121056000')}, {'ShopID': 2325313, 'ShopName': 'ajay', 'AddedBy': 'SANKAR GHOSH (CIPL)', 'user_name': 'SANKAR GHOSH (CIPL)', 'phone_no': '9875656482', 'AddedAt': '2026-05-25 14:01:01', 'lat': Decimal('22.5944498000'), 'lng': Decimal('88.4086105000')}, {'ShopID': 2325299, 'ShopName': 'biblop', 'AddedBy': 'SANKAR GHOSH (CIPL)', 'user_name': 'SANKAR GHOSH (CIPL)', 'phone_no': '9804886065', 'AddedAt': '2026-05-25 12:57:03', 'lat': Decimal('22.5901400000'), 'lng': Decimal('88.3972656000')}, {'ShopID': 2325296, 'ShopName': 'pradip', 'AddedBy': 'SANKAR GHOSH (CIPL)', 'user_name': 'SANKAR GHOSH (CIPL)', 'phone_no': '8013981018', 'AddedAt': '2026-05-25 12:42:19', 'lat': Decimal('22.5897071000'), 'lng': Decimal('88.3968509000')}, {'ShopID': 2325283, 'ShopName': 'New ANNAPURNA ', 'AddedBy': 'Jayanta Modak', 'user_name': 'Jayanta Modak', 'phone_no': '6290413892', 'AddedAt': '2026-05-25 11:21:51', 'lat': Decimal('22.5763898000'), 'lng': Decimal('88.4046042000')}, {'ShopID': 2325276, 'ShopName': 'Baidya store ', 'AddedBy': 'ABHISHEK ADHIKARI', 'user_name': 'ABHISHEK ADHIKARI', 'phone_no': '9852315641', 'AddedAt': '2026-05-25 10:40:28', 'lat': Decimal('22.5785247000'), 'lng': Decimal('88.4296352000')}]
+INFO:     106.202.86.94:46872:0 - "POST /v2/admin/customer_add_report HTTP/1.1" 200 OK
+INFO:     20.151.114.114:19529:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /ups.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /inf.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /input.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /wpm.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /166.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /25.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /phpinfo HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /eval.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /wp-config.php?p= HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /hplfuns.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /hello.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /index.php?p= HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /php-health.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /test.php1 HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /demo/cache.php?p= HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /autoload.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /wp-config.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /tempfuns.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file2.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file25.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file30.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file26.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file9.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file23.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file21.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file17.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file6.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file13.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file7.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file18.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file15.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file16.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file29.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file11.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file5.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file4.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file19.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file22.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file12.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file28.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file27.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file3.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file24.php HTTP/1.1" 404 Not Found
+INFO:     20.151.114.114:19529:0 - "GET /file14.php HTTP/1.1" 404 Not Found

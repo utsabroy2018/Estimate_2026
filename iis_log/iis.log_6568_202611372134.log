@@ -1,0 +1,5 @@
+INFO:     Started server process [15664]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:28403 (Press CTRL+C to quit)
+INFO:     223.191.7.143:36032:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK

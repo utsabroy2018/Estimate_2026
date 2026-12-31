@@ -1,0 +1,12 @@
+INFO:     Started server process [13284]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:15182 (Press CTRL+C to quit)
+INFO:     176.65.139.235:49464:0 - "GET / HTTP/1.1" 200 OK
+INFO:     122.176.27.53:10938:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:10938:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:10938:0 - "OPTIONS /v2/admin/customer_add_report HTTP/1.1" 200 OK
+SELECT a.cust_id ShopID,a.cust_name ShopName,IF(a.created_by,b.user_name,'Pre-existing') AddedBy,b.user_name,REPLACE(a.created_dt, 'T', ' ') as AddedAt,lat,lng FROM md_customer a,md_user b WHERE a.user_id=b.user_id AND a.branch_id = 63 AND a.comp_id=1 and DATE(a.created_dt) between '2026-05-14' and '2026-05-14' AND a.user_id NOT IN ('0000','1111') order by a.created_dt desc
+[{'ShopID': 2155607, 'ShopName': 'Akash ', 'AddedBy': 'Kaushik Bar', 'user_name': 'Kaushik Bar', 'AddedAt': '2026-05-14 10:49:26', 'lat': Decimal('22.5609072000'), 'lng': Decimal('88.4166578000')}, {'ShopID': 2155606, 'ShopName': 'MAA Tara ', 'AddedBy': 'Kaushik Bar', 'user_name': 'Kaushik Bar', 'AddedAt': '2026-05-14 10:32:44', 'lat': Decimal('22.5613973000'), 'lng': Decimal('88.4166301000')}, {'ShopID': 2155605, 'ShopName': 'Heaven', 'AddedBy': 'Kaushik Bar', 'user_name': 'Kaushik Bar', 'AddedAt': '2026-05-14 10:19:32', 'lat': Decimal('22.5623372000'), 'lng': Decimal('88.4158949000')}, {'ShopID': 2155604, 'ShopName': 'Ratan tea', 'AddedBy': 'ABHISHEK ADHIKARI', 'user_name': 'ABHISHEK ADHIKARI', 'AddedAt': '2026-05-14 10:07:47', 'lat': Decimal('22.5768589000'), 'lng': Decimal('88.4294382000')}, {'ShopID': 2155603, 'ShopName': 'LAXMAN TEA', 'AddedBy': 'Jayanta Modak', 'user_name': 'Jayanta Modak', 'AddedAt': '2026-05-14 09:44:17', 'lat': Decimal('22.5710079000'), 'lng': Decimal('88.4132123000')}]
+INFO:     122.176.27.53:10938:0 - "POST /v2/admin/customer_add_report HTTP/1.1" 200 OK

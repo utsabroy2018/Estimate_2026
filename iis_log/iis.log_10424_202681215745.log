@@ -1,0 +1,134 @@
+INFO:     Started server process [11296]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8722 (Press CTRL+C to quit)
+INFO:     199.45.154.120:58118:0 - "GET / HTTP/1.1" 200 OK
+INFO:     199.45.154.120:37516:0 - "POST /mcp HTTP/1.1" 404 Not Found
+INFO:     199.45.154.120:37532:0 - "POST /jsonrpc HTTP/1.1" 404 Not Found
+INFO:     199.45.154.120:57374:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     66.132.195.110:51856:0 - "GET / HTTP/1.1" 200 OK
+INFO:     66.132.195.110:51872:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     66.132.195.110:63774:0 - "POST /mcp HTTP/1.1" 404 Not Found
+INFO:     66.132.195.110:63780:0 - "POST /jsonrpc HTTP/1.1" 404 Not Found
+INFO:     66.132.195.110:63786:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.213.18.162:22403:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /black.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /dex.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /domvf.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /media.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /wp-css.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /1xmomo.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /ai.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /fw/faiyy.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /a.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /ww.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /2.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /zero.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /acp.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /fi22.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /bk.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /petx.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /ano.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /1.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /thoms.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /ip.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /sump3.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /ingfo.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /fpwch.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /8.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /srontol.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /file5.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /a5.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /term.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /txets.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /jj.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /wicked.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /xyn.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /core.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /zxz.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /file61.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /hypo.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /nwflm.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /w3llscc.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /wp-links.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /aw.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /mosty.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /wmore1.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /img.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /xwpg.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /we.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /2.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /yas.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /setup.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /222.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /002.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /yawa.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /wpx.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /wp-the.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /daerl3.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /images.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /fffm.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /file1.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /special.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /82.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /echkm.php HTTP/1.1" 404 Not Found
+INFO:     172.213.18.162:22403:0 - "GET /2x.php HTTP/1.1" 404 Not Found
+INFO:     157.40.164.3:33594:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     157.40.164.3:33594:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.164.3:33594:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     157.40.164.3:33594:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.164.3:33594:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     157.40.164.3:33594:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     157.40.164.3:33594:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     157.40.164.3:33594:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.164.3:33594:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.164.3:33594:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     157.40.164.3:33594:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     157.40.164.3:33594:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     157.40.164.3:33594:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     157.40.164.3:33594:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.165.142:33716:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK

@@ -1,0 +1,21 @@
+INFO:     Started server process [7936]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:5630 (Press CTRL+C to quit)
+INFO:     42.110.168.98:7888:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     42.110.168.98:7888:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     42.110.168.98:7888:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.110.168.98:7888:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.110.168.98:7888:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     42.110.168.98:7888:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     205.210.31.16:65490:0 - "GET / HTTP/1.1" 200 OK
+INFO:     157.34.200.35:38170:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'Admin' 
+INFO:     157.34.200.35:38170:0 - "GET /v2/admin/S_Admin/user_type?user_id=Admin HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     157.34.200.35:38170:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     157.34.200.35:38170:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     157.34.200.35:38170:0 - "OPTIONS /v2/admin/pio_report HTTP/1.1" 200 OK
+SELECT b.id as store_id,b.branch_name as store_name,t.trn_date,substring(t.created_dt,12) as time,t.cust_name as shop,t.created_by as user_id,n.user_name,s.price,c.category_name,s.receipt_no,s.item_id,IF(t.pay_mode='C','Cash',IF(t.pay_mode='U','UPI',IF(t.pay_mode='D','Card','Credit'))) pay_mode,i.item_name,(s.qty * s.price)net_amt,t.trn_date,s.qty from md_branch b,md_item_rate rt,td_item_sale s,md_items i,td_receipt t,md_category c,md_user n where s.br_id=b.id and s.item_id=i.id and s.receipt_no=t.receipt_no and i.catg_id=c.sl_no and n.user_id=t.created_by and rt.item_id=i.id and t.comp_id = 1 and t.trn_date BETWEEN '2026-09-01' and '2026-09-23' and s.receipt_no In (select receipt_no from td_item_sale where cancel_flag = 0) order by t.trn_date,b.id
+INFO:     157.34.200.35:38170:0 - "POST /v2/admin/pio_report HTTP/1.1" 200 OK

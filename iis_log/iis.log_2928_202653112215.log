@@ -1,0 +1,13 @@
+INFO:     Started server process [4900]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:14194 (Press CTRL+C to quit)
+INFO:     52.238.199.152:53005:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     52.238.199.152:53005:0 - "GET /md5.php HTTP/1.1" 404 Not Found
+INFO:     52.238.199.152:53005:0 - "GET /lock360.php HTTP/1.1" 404 Not Found
+INFO:     52.238.199.152:53005:0 - "GET /waq.php HTTP/1.1" 404 Not Found
+INFO:     52.238.199.152:53005:0 - "GET /garcoy.php HTTP/1.1" 404 Not Found
+INFO:     52.238.199.152:53005:0 - "GET /sf.php HTTP/1.1" 404 Not Found
+INFO:     52.238.199.152:53005:0 - "GET /av.php HTTP/1.1" 404 Not Found
+INFO:     52.238.199.152:53005:0 - "GET /asd67.php HTTP/1.1" 404 Not Found
+INFO:     52.238.199.152:53005:0 - "GET /w.php HTTP/1.1" 404 Not Found

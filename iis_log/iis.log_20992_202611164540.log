@@ -1,0 +1,785 @@
+INFO:     Started server process [22332]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:30140 (Press CTRL+C to quit)
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.126.39:35972:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.25.177:43238:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     47.30.25.177:43238:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     47.30.25.177:43238:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     47.30.25.177:43238:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.25.177:43238:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.25.177:43238:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     47.30.25.177:43238:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     47.30.25.177:43238:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     47.30.25.177:43238:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.25.177:43238:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.25.177:43238:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     47.30.25.177:43238:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     47.30.25.177:43238:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     47.30.25.177:43238:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     47.30.244.234:47382:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     47.30.244.234:47382:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.244.234:47382:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     47.30.244.234:47382:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.244.234:47382:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     47.30.244.234:47382:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     47.30.244.234:47382:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     47.30.244.234:47382:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.244.234:47382:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     47.30.244.234:47382:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.244.234:47382:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     47.30.244.234:47382:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     47.30.244.234:47382:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     47.30.244.234:47382:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     47.30.30.187:43284:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.30.187:43284:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.30.187:43284:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.30.187:43284:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.30.187:43284:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.30.187:43284:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.30.187:43284:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     47.30.30.187:43284:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.30.187:43284:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.30.187:43284:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.30.187:43284:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     47.30.30.187:43284:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     47.30.30.187:43284:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.30.187:43284:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.30.187:43284:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     47.30.30.187:43284:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.181.249:54488:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     152.58.181.249:54488:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.181.249:54488:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     152.58.181.249:54488:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.181.249:54488:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     152.58.181.249:54488:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     152.58.181.249:54488:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     152.58.181.249:54488:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.181.249:54488:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     152.58.181.249:54488:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.181.249:54488:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     152.58.181.249:54488:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     152.58.181.249:54488:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     152.58.181.249:54488:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     47.30.240.41:57954:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.240.41:57954:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     47.30.240.41:57954:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     47.30.240.41:57954:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.240.41:57954:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     47.30.240.41:57954:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.243.151:50858:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     47.30.52.134:56480:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     47.30.28.67:43314:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     152.58.180.62:59508:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.3.27:62129:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.3.27:48874:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.3.27:48874:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.3.27:48874:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:48874:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.3.27:48874:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:48874:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:48874:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.3.27:48874:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:48874:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:48874:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:48874:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:48874:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:48874:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:48874:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:48874:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     223.191.3.27:48874:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.96.51:44990:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.180.85:34770:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     152.58.180.85:34770:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     152.58.180.85:34770:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.180.85:34770:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.180.85:34770:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     152.58.180.85:34770:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     223.191.40.236:41210:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     152.58.183.240:59876:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     136.112.22.214:63799:0 - "GET / HTTP/1.1" 200 OK
+INFO:     136.112.22.214:63799:0 - "GET / HTTP/1.1" 200 OK
+INFO:     136.112.22.214:63799:0 - "GET /wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     136.112.22.214:63799:0 - "GET /xmlrpc.php?rsd HTTP/1.1" 404 Not Found
+INFO:     136.112.22.214:63799:0 - "GET / HTTP/1.1" 200 OK
+INFO:     136.112.22.214:63799:0 - "GET /blog/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     136.112.22.214:63799:0 - "GET /web/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     136.112.22.214:63799:0 - "GET /wordpress/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     136.112.22.214:63799:0 - "GET /website/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     136.112.22.214:63799:0 - "GET /wp/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     136.112.22.214:63799:0 - "GET /news/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     136.112.22.214:63799:0 - "GET /2020/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     136.112.22.214:63799:0 - "GET /2019/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     136.112.22.214:63799:0 - "GET /shop/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     136.112.22.214:63799:0 - "GET /wp1/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     136.112.22.214:63799:0 - "GET /test/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     136.112.22.214:63799:0 - "GET /wp2/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     136.112.22.214:63799:0 - "GET /site/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     136.112.22.214:63799:0 - "GET /cms/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     136.112.22.214:63799:0 - "GET /sito/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     47.30.49.220:42500:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     47.30.49.220:42500:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     47.30.49.220:42500:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     47.30.49.220:42500:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     47.30.49.220:42500:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     47.30.49.220:42500:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     47.30.49.220:42500:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     47.30.49.220:42500:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     47.30.49.220:42500:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     47.30.49.220:42500:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.49.220:42500:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.49.220:42500:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:32976:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:55320:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.96.51:55320:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.96.51:55320:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:55320:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.96.51:55320:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:55320:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:55320:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:55320:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:55320:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.96.51:55320:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     42.108.87.145:7824:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.93:41432:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.82.56:4009:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.108.82.56:4009:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.108.82.56:4009:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.82.56:4009:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.56:4009:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.56:4009:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.108.82.56:4009:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.82.56:4009:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.82.56:4009:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.56:4009:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.108.82.56:4009:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.56:4009:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.82.56:4009:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.82.56:4009:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.123:16819:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     106.202.81.50:63710:0 - "OPTIONS /v2/admin/user_login HTTP/1.1" 200 OK
+(trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\estimate\backend\web\env\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+I am in user login admin api v2---------------------------------------------
+hahaha SELECT a.id,a.user_name,a.user_type,a.user_id,a.phone_no,a.email_id,a.device_id,a.password,a.active_flag,a.login_flag,a.created_by,a.created_dt,a.modified_by,a.modified_dt,b.id br_id,b.branch_name,b.branch_address,b.location,b.contact_person, c.id comp_id, c.company_name,c.mode,c.address,c.web_portal,c.max_user FROM md_user a, md_branch b, md_company c WHERE a.user_id='admin' AND b.id=a.br_id AND c.id=a.comp_id AND a.active_flag='Y' AND a.user_type!='U' 
+{'suc': 1, 'msg': {'id': 2, 'user_name': 'Admin', 'user_type': 'A', 'user_id': 'admin', 'phone_no': 0, 'email_id': None, 'device_id': '0000000000', 'password': '$2b$12$Q4O7Xo9MUXVX4v7ham1xReNslsDdK5rmqSq/4xqHLJHPf9uwCHndC', 'active_flag': 'Y', 'login_flag': 'N', 'created_by': None, 'created_dt': None, 'modified_by': None, 'modified_dt': None, 'br_id': 1, 'branch_name': 'Estimate Super', 'branch_address': 'NA', 'location': 0, 'contact_person': '', 'comp_id': 1, 'company_name': 'Estimate', 'mode': 'N', 'address': 'Kolkata', 'web_portal': 'N', 'max_user': 1000}} Result USER--------
+INFO:     106.202.81.50:63710:0 - "POST /v2/admin/user_login HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     106.202.81.50:63710:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     106.202.81.50:63710:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     106.202.81.50:63710:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.81.50:63710:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.81.50:63710:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.81.50:63710:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     47.30.242.168:54774:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     47.30.242.168:54774:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     47.30.242.168:54774:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     47.30.242.168:54774:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     47.30.242.168:54774:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     47.30.242.168:54774:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.81.50:63710:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.81.50:63710:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     106.202.81.50:63710:0 - "OPTIONS /v2/admin/pio_report HTTP/1.1" 200 OK
+SELECT b.id as store_id,b.branch_name as store_name,t.trn_date,substring(t.created_dt,12) as time,t.cust_name as shop,t.created_by as user_id,n.user_name,s.price,c.category_name,s.receipt_no,s.item_id,IF(t.pay_mode='C','Cash',IF(t.pay_mode='U','UPI',IF(t.pay_mode='D','Card','Credit'))) pay_mode,i.item_name,(s.qty * s.price)net_amt,t.trn_date,s.qty from md_branch b,md_item_rate rt,td_item_sale s,md_items i,td_receipt t,md_category c,md_user n where s.br_id=b.id and s.item_id=i.id and s.receipt_no=t.receipt_no and i.catg_id=c.sl_no and n.user_id=t.created_by and rt.item_id=i.id and t.comp_id = 1 and t.trn_date BETWEEN '2026-11-01' and '2026-11-16' and s.receipt_no In (select receipt_no from td_item_sale where cancel_flag = 0) order by t.trn_date,b.id
+INFO:     106.202.81.50:63710:0 - "POST /v2/admin/pio_report HTTP/1.1" 200 OK
+SELECT b.id as store_id,b.branch_name as store_name,t.trn_date,substring(t.created_dt,12) as time,t.cust_name as shop,t.created_by as user_id,n.user_name,s.price,c.category_name,s.receipt_no,s.item_id,IF(t.pay_mode='C','Cash',IF(t.pay_mode='U','UPI',IF(t.pay_mode='D','Card','Credit'))) pay_mode,i.item_name,(s.qty * s.price)net_amt,t.trn_date,s.qty from md_branch b,md_item_rate rt,td_item_sale s,md_items i,td_receipt t,md_category c,md_user n where s.br_id=b.id and s.item_id=i.id and s.receipt_no=t.receipt_no and i.catg_id=c.sl_no and n.user_id=t.created_by and rt.item_id=i.id and t.comp_id = 1 and t.trn_date BETWEEN '2026-11-16' and '2026-11-16' and s.receipt_no In (select receipt_no from td_item_sale where cancel_flag = 0) order by t.trn_date,b.id
+INFO:     106.202.81.50:63710:0 - "POST /v2/admin/pio_report HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.176.179:59642:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     122.176.27.53:10476:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     122.176.27.53:10476:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:10476:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:10476:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:10476:0 - "OPTIONS /v2/admin/user_login HTTP/1.1" 200 OK
+I am in user login admin api v2---------------------------------------------
+hahaha SELECT a.id,a.user_name,a.user_type,a.user_id,a.phone_no,a.email_id,a.device_id,a.password,a.active_flag,a.login_flag,a.created_by,a.created_dt,a.modified_by,a.modified_dt,b.id br_id,b.branch_name,b.branch_address,b.location,b.contact_person, c.id comp_id, c.company_name,c.mode,c.address,c.web_portal,c.max_user FROM md_user a, md_branch b, md_company c WHERE a.user_id='wdher' AND b.id=a.br_id AND c.id=a.comp_id AND a.active_flag='Y' AND a.user_type!='U' 
+{'suc': 1, 'msg': {'id': 809, 'user_name': 'Heritage WD', 'user_type': 'M', 'user_id': 'wdher', 'phone_no': 0, 'email_id': None, 'device_id': '0', 'password': '$2a$12$.RJasCrQKShqRZovfSrj4euIhtrzuXI7FL1./TdzeFpMzwq/KrSCS', 'active_flag': 'Y', 'login_flag': 'N', 'created_by': None, 'created_dt': None, 'modified_by': None, 'modified_dt': None, 'br_id': 52, 'branch_name': 'Heritage', 'branch_address': 'Jessore Road', 'location': 39, 'contact_person': '', 'comp_id': 1, 'company_name': 'Estimate', 'mode': 'N', 'address': 'Kolkata', 'web_portal': 'N', 'max_user': 1000}} Result USER--------
+INFO:     122.176.27.53:10476:0 - "POST /v2/admin/user_login HTTP/1.1" 200 OK
+I am in user login admin api v2---------------------------------------------
+hahaha SELECT a.id,a.user_name,a.user_type,a.user_id,a.phone_no,a.email_id,a.device_id,a.password,a.active_flag,a.login_flag,a.created_by,a.created_dt,a.modified_by,a.modified_dt,b.id br_id,b.branch_name,b.branch_address,b.location,b.contact_person, c.id comp_id, c.company_name,c.mode,c.address,c.web_portal,c.max_user FROM md_user a, md_branch b, md_company c WHERE a.user_id='wdher' AND b.id=a.br_id AND c.id=a.comp_id AND a.active_flag='Y' AND a.user_type!='U' 
+{'suc': 1, 'msg': {'id': 809, 'user_name': 'Heritage WD', 'user_type': 'M', 'user_id': 'wdher', 'phone_no': 0, 'email_id': None, 'device_id': '0', 'password': '$2a$12$.RJasCrQKShqRZovfSrj4euIhtrzuXI7FL1./TdzeFpMzwq/KrSCS', 'active_flag': 'Y', 'login_flag': 'N', 'created_by': None, 'created_dt': None, 'modified_by': None, 'modified_dt': None, 'br_id': 52, 'branch_name': 'Heritage', 'branch_address': 'Jessore Road', 'location': 39, 'contact_person': '', 'comp_id': 1, 'company_name': 'Estimate', 'mode': 'N', 'address': 'Kolkata', 'web_portal': 'N', 'max_user': 1000}} Result USER--------
+INFO:     122.176.27.53:10476:0 - "POST /v2/admin/user_login HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'wdher' 
+INFO:     122.176.27.53:10476:0 - "GET /v2/admin/S_Admin/user_type?user_id=wdher HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     122.176.27.53:10476:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:10476:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:10476:0 - "OPTIONS /v2/admin/productwise_report HTTP/1.1" 200 OK
+hahaha SELECT b.item_name,a.item_id,'Pc' unit_name,SUM(a.qty)as tot_item_qty,a.price as unit_price,sum(a.price*a.qty)as tot_item_price,catg.category_name, max(a.trn_date) to_dt,min(a.trn_date) from_dt, concat(min(a.trn_date),' - ',max(a.trn_date)) as range_dt FROM td_item_sale a, md_items b, md_category catg WHERE b.catg_id=catg.sl_no and a.item_id = b.id and a.comp_id = 1 and a.br_id = 52 and a.trn_date BETWEEN '2026-11-16' and '2026-11-16' and a.cancel_flag = 0 group by b.item_name,a.item_id,a.price,catg.category_name
+{'suc': 1, 'msg': [{'item_name': 'Flake Spl DSFT ', 'item_id': 4, 'unit_name': 'Pc', 'tot_item_qty': Decimal('64'), 'unit_price': Decimal('81.00'), 'tot_item_price': Decimal('5184.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GF Neo Smart 100 ', 'item_id': 18, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('95.00'), 'tot_item_price': Decimal('190.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'NP NC RSFT', 'item_id': 69, 'unit_name': 'Pc', 'tot_item_qty': Decimal('7'), 'unit_price': Decimal('99.70'), 'tot_item_price': Decimal('697.90'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GF Super Star 60 ', 'item_id': 2, 'unit_name': 'Pc', 'tot_item_qty': Decimal('586'), 'unit_price': Decimal('82.00'), 'tot_item_price': Decimal('48052.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Silk Cut Spl DSFT ', 'item_id': 3, 'unit_name': 'Pc', 'tot_item_qty': Decimal('129'), 'unit_price': Decimal('64.50'), 'tot_item_price': Decimal('8320.50'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Navy Cut RSFT ', 'item_id': 16, 'unit_name': 'Pc', 'tot_item_qty': Decimal('113'), 'unit_price': Decimal('100.50'), 'tot_item_price': Decimal('11356.50'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Silk Cut Blue Spl ', 'item_id': 1, 'unit_name': 'Pc', 'tot_item_qty': Decimal('235'), 'unit_price': Decimal('64.40'), 'tot_item_price': Decimal('15134.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Flake Fresh Spl DSFT ', 'item_id': 6, 'unit_name': 'Pc', 'tot_item_qty': Decimal('22'), 'unit_price': Decimal('55.00'), 'tot_item_price': Decimal('1210.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GF Indie Mint ', 'item_id': 17, 'unit_name': 'Pc', 'tot_item_qty': Decimal('64'), 'unit_price': Decimal('115.00'), 'tot_item_price': Decimal('7360.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Navy Cut 10', 'item_id': 19, 'unit_name': 'Pc', 'tot_item_qty': Decimal('81'), 'unit_price': Decimal('129.00'), 'tot_item_price': Decimal('10449.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Regular 20 (RT)', 'item_id': 28, 'unit_name': 'Pc', 'tot_item_qty': Decimal('19'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('8436.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Connect ', 'item_id': 58, 'unit_name': 'Pc', 'tot_item_qty': Decimal('22'), 'unit_price': Decimal('396.00'), 'tot_item_price': Decimal('8712.00'), 'category_name': 'PKSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'AC NY COOL SLK ', 'item_id': 61, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('324.00'), 'tot_item_price': Decimal('648.00'), 'category_name': 'PKSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Regular 10 (RT)', 'item_id': 29, 'unit_name': 'Pc', 'tot_item_qty': Decimal('64'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('14208.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Flake Sky ', 'item_id': 14, 'unit_name': 'Pc', 'tot_item_qty': Decimal('70'), 'unit_price': Decimal('62.00'), 'tot_item_price': Decimal('4340.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'IK Rich Gold 20', 'item_id': 26, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('454.00'), 'tot_item_price': Decimal('2270.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Mild 20 (BT)', 'item_id': 38, 'unit_name': 'Pc', 'tot_item_qty': Decimal('10'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('4440.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'AC Clove Mint ', 'item_id': 41, 'unit_name': 'Pc', 'tot_item_qty': Decimal('18'), 'unit_price': Decimal('176.00'), 'tot_item_price': Decimal('3168.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK SLK Sleek ', 'item_id': 48, 'unit_name': 'Pc', 'tot_item_qty': Decimal('3'), 'unit_price': Decimal('288.00'), 'tot_item_price': Decimal('864.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK Social Red ', 'item_id': 60, 'unit_name': 'Pc', 'tot_item_qty': Decimal('3'), 'unit_price': Decimal('360.00'), 'tot_item_price': Decimal('1080.00'), 'category_name': 'PKSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK Blue 10 (Light)', 'item_id': 47, 'unit_name': 'Pc', 'tot_item_qty': Decimal('21'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('4662.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Silk Cut Virginia ', 'item_id': 5, 'unit_name': 'Pc', 'tot_item_qty': Decimal('86'), 'unit_price': Decimal('50.50'), 'tot_item_price': Decimal('4343.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Mild 10 (BT)', 'item_id': 39, 'unit_name': 'Pc', 'tot_item_qty': Decimal('4'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('888.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GF Premium', 'item_id': 15, 'unit_name': 'Pc', 'tot_item_qty': Decimal('132'), 'unit_price': Decimal('115.00'), 'tot_item_price': Decimal('15180.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GF INDIE SPL', 'item_id': 11, 'unit_name': 'Pc', 'tot_item_qty': Decimal('17'), 'unit_price': Decimal('81.50'), 'tot_item_price': Decimal('1385.50'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Ultra Mild Longs (RefT)', 'item_id': 23, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('152.00'), 'tot_item_price': Decimal('760.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Express Connect', 'item_id': 70, 'unit_name': 'Pc', 'tot_item_qty': Decimal('7'), 'unit_price': Decimal('305.00'), 'tot_item_price': Decimal('2135.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Flake Insta Fresh', 'item_id': 13, 'unit_name': 'Pc', 'tot_item_qty': Decimal('19'), 'unit_price': Decimal('60.00'), 'tot_item_price': Decimal('1140.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Benson Blue', 'item_id': 53, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('2220.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Mild Longs (BT)', 'item_id': 21, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('152.00'), 'tot_item_price': Decimal('304.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Ultra Mild 10 (RefT)', 'item_id': 37, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('1110.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'WAVE COOL Mint Deluxe', 'item_id': 8, 'unit_name': 'Pc', 'tot_item_qty': Decimal('12'), 'unit_price': Decimal('54.00'), 'tot_item_price': Decimal('648.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Ice Burst 10', 'item_id': 32, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('1110.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'NC Virginia ', 'item_id': 7, 'unit_name': 'Pc', 'tot_item_qty': Decimal('10'), 'unit_price': Decimal('55.00'), 'tot_item_price': Decimal('550.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Gold Flake Kings Blue Longs (Light)', 'item_id': 25, 'unit_name': 'Pc', 'tot_item_qty': Decimal('19'), 'unit_price': Decimal('152.00'), 'tot_item_price': Decimal('2888.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Verve ', 'item_id': 42, 'unit_name': 'Pc', 'tot_item_qty': Decimal('8'), 'unit_price': Decimal('288.00'), 'tot_item_price': Decimal('2304.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK Red 20', 'item_id': 45, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('436.00'), 'tot_item_price': Decimal('2180.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK Blue 20 (Light)', 'item_id': 46, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('436.00'), 'tot_item_price': Decimal('2180.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK Red 10', 'item_id': 44, 'unit_name': 'Pc', 'tot_item_qty': Decimal('6'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('1332.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'NP NC RSFT', 'item_id': 69, 'unit_name': 'Pc', 'tot_item_qty': Decimal('26'), 'unit_price': Decimal('100.50'), 'tot_item_price': Decimal('2613.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Double Burst 10', 'item_id': 34, 'unit_name': 'Pc', 'tot_item_qty': Decimal('1'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('222.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'CL DB Longs', 'item_id': 68, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('152.00'), 'tot_item_price': Decimal('760.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}]}
+INFO:     122.176.27.53:10476:0 - "POST /v2/admin/productwise_report HTTP/1.1" 200 OK
+I am in user login admin api v2---------------------------------------------
+hahaha SELECT a.id,a.user_name,a.user_type,a.user_id,a.phone_no,a.email_id,a.device_id,a.password,a.active_flag,a.login_flag,a.created_by,a.created_dt,a.modified_by,a.modified_dt,b.id br_id,b.branch_name,b.branch_address,b.location,b.contact_person, c.id comp_id, c.company_name,c.mode,c.address,c.web_portal,c.max_user FROM md_user a, md_branch b, md_company c WHERE a.user_id='admin' AND b.id=a.br_id AND c.id=a.comp_id AND a.active_flag='Y' AND a.user_type!='U' 
+{'suc': 1, 'msg': {'id': 2, 'user_name': 'Admin', 'user_type': 'A', 'user_id': 'admin', 'phone_no': 0, 'email_id': None, 'device_id': '0000000000', 'password': '$2b$12$Q4O7Xo9MUXVX4v7ham1xReNslsDdK5rmqSq/4xqHLJHPf9uwCHndC', 'active_flag': 'Y', 'login_flag': 'N', 'created_by': None, 'created_dt': None, 'modified_by': None, 'modified_dt': None, 'br_id': 1, 'branch_name': 'Estimate Super', 'branch_address': 'NA', 'location': 0, 'contact_person': '', 'comp_id': 1, 'company_name': 'Estimate', 'mode': 'N', 'address': 'Kolkata', 'web_portal': 'N', 'max_user': 1000}} Result USER--------
+INFO:     122.176.27.53:10476:0 - "POST /v2/admin/user_login HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     122.176.27.53:10476:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:10476:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:10476:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:10476:0 - "OPTIONS /v2/admin/pio_report HTTP/1.1" 200 OK
+SELECT b.id as store_id,b.branch_name as store_name,t.trn_date,substring(t.created_dt,12) as time,t.cust_name as shop,t.created_by as user_id,n.user_name,s.price,c.category_name,s.receipt_no,s.item_id,IF(t.pay_mode='C','Cash',IF(t.pay_mode='U','UPI',IF(t.pay_mode='D','Card','Credit'))) pay_mode,i.item_name,(s.qty * s.price)net_amt,t.trn_date,s.qty from md_branch b,md_item_rate rt,td_item_sale s,md_items i,td_receipt t,md_category c,md_user n where s.br_id=b.id and s.item_id=i.id and s.receipt_no=t.receipt_no and i.catg_id=c.sl_no and n.user_id=t.created_by and rt.item_id=i.id and t.comp_id = 1 and t.trn_date BETWEEN '2026-11-16' and '2026-11-16' and s.receipt_no In (select receipt_no from td_item_sale where cancel_flag = 0) order by t.trn_date,b.id
+INFO:     122.176.27.53:10476:0 - "POST /v2/admin/pio_report HTTP/1.1" 200 OK
+I am in user login admin api v2---------------------------------------------
+hahaha SELECT a.id,a.user_name,a.user_type,a.user_id,a.phone_no,a.email_id,a.device_id,a.password,a.active_flag,a.login_flag,a.created_by,a.created_dt,a.modified_by,a.modified_dt,b.id br_id,b.branch_name,b.branch_address,b.location,b.contact_person, c.id comp_id, c.company_name,c.mode,c.address,c.web_portal,c.max_user FROM md_user a, md_branch b, md_company c WHERE a.user_id='wdmad' AND b.id=a.br_id AND c.id=a.comp_id AND a.active_flag='Y' AND a.user_type!='U' 
+{'suc': 1, 'msg': {'id': 878, 'user_name': 'WD_MAD', 'user_type': 'M', 'user_id': 'wdmad', 'phone_no': None, 'email_id': None, 'device_id': '0', 'password': '$2a$12$.RJasCrQKShqRZovfSrj4euIhtrzuXI7FL1./TdzeFpMzwq/KrSCS', 'active_flag': 'Y', 'login_flag': 'N', 'created_by': None, 'created_dt': None, 'modified_by': None, 'modified_dt': None, 'br_id': 53, 'branch_name': 'MADHUSUDAN ENTERPRISES', 'branch_address': 'Barasat', 'location': 29, 'contact_person': '', 'comp_id': 1, 'company_name': 'Estimate', 'mode': 'N', 'address': 'Kolkata', 'web_portal': 'N', 'max_user': 1000}} Result USER--------
+INFO:     122.176.27.53:14221:0 - "POST /v2/admin/user_login HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     122.176.27.53:14221:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'wdmad' 
+INFO:     122.176.27.53:14221:0 - "GET /v2/admin/S_Admin/user_type?user_id=wdmad HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:14221:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT b.item_name,a.item_id,'Pc' unit_name,SUM(a.qty)as tot_item_qty,a.price as unit_price,sum(a.price*a.qty)as tot_item_price,catg.category_name, max(a.trn_date) to_dt,min(a.trn_date) from_dt, concat(min(a.trn_date),' - ',max(a.trn_date)) as range_dt FROM td_item_sale a, md_items b, md_category catg WHERE b.catg_id=catg.sl_no and a.item_id = b.id and a.comp_id = 1 and a.br_id = 53 and a.trn_date BETWEEN '2026-11-16' and '2026-11-16' and a.cancel_flag = 0 group by b.item_name,a.item_id,a.price,catg.category_name
+{'suc': 1, 'msg': [{'item_name': 'Silk Cut Blue Spl ', 'item_id': 1, 'unit_name': 'Pc', 'tot_item_qty': Decimal('357'), 'unit_price': Decimal('64.40'), 'tot_item_price': Decimal('22990.80'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GF Super Star 60 ', 'item_id': 2, 'unit_name': 'Pc', 'tot_item_qty': Decimal('1118'), 'unit_price': Decimal('82.00'), 'tot_item_price': Decimal('91676.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Flake Spl DSFT ', 'item_id': 4, 'unit_name': 'Pc', 'tot_item_qty': Decimal('429'), 'unit_price': Decimal('81.00'), 'tot_item_price': Decimal('34749.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GF INDIE SPL', 'item_id': 11, 'unit_name': 'Pc', 'tot_item_qty': Decimal('105'), 'unit_price': Decimal('81.50'), 'tot_item_price': Decimal('8557.50'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFPRSPLFT10', 'item_id': 12, 'unit_name': 'Pc', 'tot_item_qty': Decimal('135'), 'unit_price': Decimal('81.50'), 'tot_item_price': Decimal('11002.50'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Navy Cut RSFT ', 'item_id': 16, 'unit_name': 'Pc', 'tot_item_qty': Decimal('180'), 'unit_price': Decimal('100.50'), 'tot_item_price': Decimal('18090.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK Blue 10 (Light)', 'item_id': 47, 'unit_name': 'Pc', 'tot_item_qty': Decimal('159'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('35298.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Flake Sky ', 'item_id': 14, 'unit_name': 'Pc', 'tot_item_qty': Decimal('98'), 'unit_price': Decimal('62.00'), 'tot_item_price': Decimal('6076.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Silk Cut Virginia ', 'item_id': 5, 'unit_name': 'Pc', 'tot_item_qty': Decimal('34'), 'unit_price': Decimal('50.50'), 'tot_item_price': Decimal('1717.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Silk Cut Spl DSFT ', 'item_id': 3, 'unit_name': 'Pc', 'tot_item_qty': Decimal('92'), 'unit_price': Decimal('64.50'), 'tot_item_price': Decimal('5934.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GF Indie Mint ', 'item_id': 17, 'unit_name': 'Pc', 'tot_item_qty': Decimal('47'), 'unit_price': Decimal('115.00'), 'tot_item_price': Decimal('5405.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GF Premium', 'item_id': 15, 'unit_name': 'Pc', 'tot_item_qty': Decimal('226'), 'unit_price': Decimal('115.00'), 'tot_item_price': Decimal('25990.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Flake Insta Fresh', 'item_id': 13, 'unit_name': 'Pc', 'tot_item_qty': Decimal('47'), 'unit_price': Decimal('60.00'), 'tot_item_price': Decimal('2820.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Gold Flake Kings Red Longs ', 'item_id': 24, 'unit_name': 'Pc', 'tot_item_qty': Decimal('7'), 'unit_price': Decimal('152.00'), 'tot_item_price': Decimal('1064.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Ice Burst 10', 'item_id': 32, 'unit_name': 'Pc', 'tot_item_qty': Decimal('22'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('4884.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Regular 10 (RT)', 'item_id': 29, 'unit_name': 'Pc', 'tot_item_qty': Decimal('23'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('5106.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Flake Fresh Spl DSFT ', 'item_id': 6, 'unit_name': 'Pc', 'tot_item_qty': Decimal('11'), 'unit_price': Decimal('55.00'), 'tot_item_price': Decimal('605.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Navy Cut 10', 'item_id': 19, 'unit_name': 'Pc', 'tot_item_qty': Decimal('36'), 'unit_price': Decimal('129.00'), 'tot_item_price': Decimal('4644.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Regular 20 (RT)', 'item_id': 28, 'unit_name': 'Pc', 'tot_item_qty': Decimal('12'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('5328.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Clove ', 'item_id': 40, 'unit_name': 'Pc', 'tot_item_qty': Decimal('15'), 'unit_price': Decimal('230.00'), 'tot_item_price': Decimal('3450.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK Twin Pod 10', 'item_id': 56, 'unit_name': 'Pc', 'tot_item_qty': Decimal('9'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('1998.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'WAVE COOL Mint Deluxe', 'item_id': 8, 'unit_name': 'Pc', 'tot_item_qty': Decimal('13'), 'unit_price': Decimal('54.00'), 'tot_item_price': Decimal('702.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'WAVE BOSS', 'item_id': 10, 'unit_name': 'Pc', 'tot_item_qty': Decimal('10'), 'unit_price': Decimal('54.00'), 'tot_item_price': Decimal('540.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Regular Longs (RT)', 'item_id': 22, 'unit_name': 'Pc', 'tot_item_qty': Decimal('8'), 'unit_price': Decimal('152.00'), 'tot_item_price': Decimal('1216.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Gold Flake Kings Blue Longs (Light)', 'item_id': 25, 'unit_name': 'Pc', 'tot_item_qty': Decimal('12'), 'unit_price': Decimal('152.00'), 'tot_item_price': Decimal('1824.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Ice Burst 20', 'item_id': 31, 'unit_name': 'Pc', 'tot_item_qty': Decimal('1'), 'unit_price': Decimal('435.00'), 'tot_item_price': Decimal('435.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Double Burst 10', 'item_id': 34, 'unit_name': 'Pc', 'tot_item_qty': Decimal('3'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('666.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK Red 20', 'item_id': 45, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('436.00'), 'tot_item_price': Decimal('872.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK Red 10', 'item_id': 44, 'unit_name': 'Pc', 'tot_item_qty': Decimal('17'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('3774.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'WAVE FRUIT Mint', 'item_id': 9, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('54.00'), 'tot_item_price': Decimal('108.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK Blue 20 (Light)', 'item_id': 46, 'unit_name': 'Pc', 'tot_item_qty': Decimal('21'), 'unit_price': Decimal('436.00'), 'tot_item_price': Decimal('9156.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Mild 10 (BT)', 'item_id': 39, 'unit_name': 'Pc', 'tot_item_qty': Decimal('7'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('1554.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Verve ', 'item_id': 42, 'unit_name': 'Pc', 'tot_item_qty': Decimal('10'), 'unit_price': Decimal('288.00'), 'tot_item_price': Decimal('2880.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Mild Longs (BT)', 'item_id': 21, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('152.00'), 'tot_item_price': Decimal('304.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Ultra Mild Longs (RefT)', 'item_id': 23, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('152.00'), 'tot_item_price': Decimal('304.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Connect ', 'item_id': 58, 'unit_name': 'Pc', 'tot_item_qty': Decimal('7'), 'unit_price': Decimal('396.00'), 'tot_item_price': Decimal('2772.00'), 'category_name': 'PKSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Ultra Mild 10 (RefT)', 'item_id': 37, 'unit_name': 'Pc', 'tot_item_qty': Decimal('4'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('888.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK Mix Pod 10', 'item_id': 54, 'unit_name': 'Pc', 'tot_item_qty': Decimal('1'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('222.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Low Smell 10', 'item_id': 35, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('444.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}]}
+INFO:     122.176.27.53:14221:0 - "POST /v2/admin/productwise_report HTTP/1.1" 200 OK
+I am in user login admin api v2---------------------------------------------
+hahaha SELECT a.id,a.user_name,a.user_type,a.user_id,a.phone_no,a.email_id,a.device_id,a.password,a.active_flag,a.login_flag,a.created_by,a.created_dt,a.modified_by,a.modified_dt,b.id br_id,b.branch_name,b.branch_address,b.location,b.contact_person, c.id comp_id, c.company_name,c.mode,c.address,c.web_portal,c.max_user FROM md_user a, md_branch b, md_company c WHERE a.user_id='wdher' AND b.id=a.br_id AND c.id=a.comp_id AND a.active_flag='Y' AND a.user_type!='U' 
+{'suc': 1, 'msg': {'id': 809, 'user_name': 'Heritage WD', 'user_type': 'M', 'user_id': 'wdher', 'phone_no': 0, 'email_id': None, 'device_id': '0', 'password': '$2a$12$.RJasCrQKShqRZovfSrj4euIhtrzuXI7FL1./TdzeFpMzwq/KrSCS', 'active_flag': 'Y', 'login_flag': 'N', 'created_by': None, 'created_dt': None, 'modified_by': None, 'modified_dt': None, 'br_id': 52, 'branch_name': 'Heritage', 'branch_address': 'Jessore Road', 'location': 39, 'contact_person': '', 'comp_id': 1, 'company_name': 'Estimate', 'mode': 'N', 'address': 'Kolkata', 'web_portal': 'N', 'max_user': 1000}} Result USER--------
+INFO:     122.176.27.53:14221:0 - "POST /v2/admin/user_login HTTP/1.1" 200 OK
+I am in user login admin api v2---------------------------------------------
+hahaha SELECT a.id,a.user_name,a.user_type,a.user_id,a.phone_no,a.email_id,a.device_id,a.password,a.active_flag,a.login_flag,a.created_by,a.created_dt,a.modified_by,a.modified_dt,b.id br_id,b.branch_name,b.branch_address,b.location,b.contact_person, c.id comp_id, c.company_name,c.mode,c.address,c.web_portal,c.max_user FROM md_user a, md_branch b, md_company c WHERE a.user_id='wdher' AND b.id=a.br_id AND c.id=a.comp_id AND a.active_flag='Y' AND a.user_type!='U' 
+{'suc': 1, 'msg': {'id': 809, 'user_name': 'Heritage WD', 'user_type': 'M', 'user_id': 'wdher', 'phone_no': 0, 'email_id': None, 'device_id': '0', 'password': '$2a$12$.RJasCrQKShqRZovfSrj4euIhtrzuXI7FL1./TdzeFpMzwq/KrSCS', 'active_flag': 'Y', 'login_flag': 'N', 'created_by': None, 'created_dt': None, 'modified_by': None, 'modified_dt': None, 'br_id': 52, 'branch_name': 'Heritage', 'branch_address': 'Jessore Road', 'location': 39, 'contact_person': '', 'comp_id': 1, 'company_name': 'Estimate', 'mode': 'N', 'address': 'Kolkata', 'web_portal': 'N', 'max_user': 1000}} Result USER--------
+INFO:     122.176.27.53:14221:0 - "POST /v2/admin/user_login HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     122.176.27.53:14221:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'wdher' 
+INFO:     122.176.27.53:14221:0 - "GET /v2/admin/S_Admin/user_type?user_id=wdher HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:14221:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:14221:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:14221:0 - "OPTIONS /v2/admin/customer_add_report HTTP/1.1" 200 OK
+SELECT a.cust_id ShopID,a.cust_name ShopName,IF(a.created_by,b.user_name,'Pre-existing') AddedBy,b.user_name,a.phone_no,REPLACE(a.created_dt, 'T', ' ') as AddedAt,lat,lng FROM md_customer a,md_user b WHERE a.user_id=b.user_id AND a.branch_id = 52 AND a.comp_id=1 and DATE(a.created_dt) between '2026-11-16' and '2026-11-16' AND a.user_id NOT IN ('0000','1111') order by a.created_dt desc
+[{'ShopID': 2329434, 'ShopName': 'New Dilkush pan', 'AddedBy': 'RAJIB ROY', 'user_name': 'RAJIB ROY', 'phone_no': '7003870247', 'AddedAt': '2026-11-16 13:09:16', 'lat': Decimal('22.6143320000'), 'lng': Decimal('88.4116263000')}, {'ShopID': 2329433, 'ShopName': 'Ranjit', 'AddedBy': 'DILIP HALDAR', 'user_name': 'DILIP HALDAR', 'phone_no': '6290285233', 'AddedAt': '2026-11-16 13:08:42', 'lat': Decimal('22.6085901000'), 'lng': Decimal('88.3970101000')}, {'ShopID': 2329432, 'ShopName': 'Kolkata pan', 'AddedBy': 'Mrinalkanti Ghosh', 'user_name': 'Mrinalkanti Ghosh', 'phone_no': '9830652136', 'AddedAt': '2026-11-16 12:54:41', 'lat': Decimal('22.6007989000'), 'lng': Decimal('88.4012405000')}, {'ShopID': 2329431, 'ShopName': 'New mhadeb store', 'AddedBy': 'Mrinalkanti Ghosh', 'user_name': 'Mrinalkanti Ghosh', 'phone_no': '9804150032', 'AddedAt': '2026-11-16 12:39:20', 'lat': Decimal('22.6034773000'), 'lng': Decimal('88.4033139000')}, {'ShopID': 2329430, 'ShopName': 'Heritage ', 'AddedBy': 'SUBIR SAIN', 'user_name': 'SUBIR SAIN', 'phone_no': '8272960247', 'AddedAt': '2026-11-16 12:30:38', 'lat': Decimal('22.6157539000'), 'lng': Decimal('88.4109089000')}, {'ShopID': 2329429, 'ShopName': 'Sree Sai', 'AddedBy': 'Sayan Mondal', 'user_name': 'Sayan Mondal', 'phone_no': '9038360438', 'AddedAt': '2026-11-16 12:23:37', 'lat': Decimal('22.6247130000'), 'lng': Decimal('88.4168977000')}, {'ShopID': 2329428, 'ShopName': 'Nk pan', 'AddedBy': 'SUKAMAL KAR', 'user_name': 'SUKAMAL KAR', 'phone_no': '7479460781', 'AddedAt': '2026-11-16 12:22:36', 'lat': Decimal('22.6246223000'), 'lng': Decimal('88.4170238000')}, {'ShopID': 2329427, 'ShopName': 'Radha Hardware New', 'AddedBy': 'Rana Sen', 'user_name': 'Rana Sen', 'phone_no': '8455662033', 'AddedAt': '2026-11-16 12:22:13', 'lat': Decimal('22.6227394000'), 'lng': Decimal('88.4130855000')}, {'ShopID': 2329426, 'ShopName': 'Gopal, tea', 'AddedBy': 'DILIP HALDAR', 'user_name': 'DILIP HALDAR', 'phone_no': '8910731140', 'AddedAt': '2026-11-16 12:21:32', 'lat': Decimal('22.6108589000'), 'lng': Decimal('88.4010784000')}, {'ShopID': 2329425, 'ShopName': 'Puga', 'AddedBy': 'DILIP HALDAR', 'user_name': 'DILIP HALDAR', 'phone_no': '9836188920', 'AddedAt': '2026-11-16 12:17:48', 'lat': Decimal('22.6109010000'), 'lng': Decimal('88.4011307000')}, {'ShopID': 2329424, 'ShopName': 'r store ', 'AddedBy': 'Krishna Kumar Shaw', 'user_name': 'Krishna Kumar Shaw', 'phone_no': '9865285242', 'AddedAt': '2026-11-16 12:16:39', 'lat': Decimal('22.6157472000'), 'lng': Decimal('88.4109110000')}, {'ShopID': 2329423, 'ShopName': 'Chandan', 'AddedBy': 'DILIP HALDAR', 'user_name': 'DILIP HALDAR', 'phone_no': '6291559300', 'AddedAt': '2026-11-16 12:13:05', 'lat': Decimal('22.6108262000'), 'lng': Decimal('88.4011101000')}, {'ShopID': 2329421, 'ShopName': 'Rajib tea house new', 'AddedBy': 'Monajit Ghosh', 'user_name': 'Monajit Ghosh', 'phone_no': '6490643496', 'AddedAt': '2026-11-16 12:11:19', 'lat': Decimal('22.6212257000'), 'lng': Decimal('88.4008656000')}, {'ShopID': 2329420, 'ShopName': 'Tiwari sores', 'AddedBy': 'SUKAMAL KAR', 'user_name': 'SUKAMAL KAR', 'phone_no': '6291131561', 'AddedAt': '2026-11-16 12:10:08', 'lat': Decimal('22.6242040000'), 'lng': Decimal('88.4166728000')}, {'ShopID': 2329419, 'ShopName': 'D,p,vsta', 'AddedBy': 'DILIP HALDAR', 'user_name': 'DILIP HALDAR', 'phone_no': '9007423403', 'AddedAt': '2026-11-16 12:08:36', 'lat': Decimal('22.6096260000'), 'lng': Decimal('88.4004761000')}, {'ShopID': 2329418, 'ShopName': 'Bimal', 'AddedBy': 'DILIP HALDAR', 'user_name': 'DILIP HALDAR', 'phone_no': '9903788364', 'AddedAt': '2026-11-16 12:04:11', 'lat': Decimal('22.6097599000'), 'lng': Decimal('88.4015408000')}, {'ShopID': 2329417, 'ShopName': 'Shekhar pan', 'AddedBy': 'SUKAMAL KAR', 'user_name': 'SUKAMAL KAR', 'phone_no': '8017470790', 'AddedAt': '2026-11-16 11:50:13', 'lat': Decimal('22.6226562000'), 'lng': Decimal('88.4143203000')}, {'ShopID': 2329416, 'ShopName': 'Kalpataru ', 'AddedBy': 'Sayan Mondal', 'user_name': 'Sayan Mondal', 'phone_no': '7980256188', 'AddedAt': '2026-11-16 11:45:29', 'lat': Decimal('22.6182595000'), 'lng': Decimal('88.4126853000')}, {'ShopID': 2329414, 'ShopName': 'Heritage ', 'AddedBy': 'SUKAMAL KAR', 'user_name': 'SUKAMAL KAR', 'phone_no': '1234567890', 'AddedAt': '2026-11-16 11:00:12', 'lat': Decimal('22.6157505000'), 'lng': Decimal('88.4108932000')}, {'ShopID': 2329412, 'ShopName': 'Bindabon', 'AddedBy': 'PASUPATI MAHATO', 'user_name': 'PASUPATI MAHATO', 'phone_no': '1234567890', 'AddedAt': '2026-11-16 10:48:39', 'lat': Decimal('22.6157527000'), 'lng': Decimal('88.4108846000')}, {'ShopID': 2329411, 'ShopName': 'Arati', 'AddedBy': 'ANUP GHOSH', 'user_name': 'ANUP GHOSH', 'phone_no': '9855687662', 'AddedAt': '2026-11-16 10:41:24', 'lat': Decimal('22.6157510000'), 'lng': Decimal('88.4109103000')}]
+INFO:     122.176.27.53:14221:0 - "POST /v2/admin/customer_add_report HTTP/1.1" 200 OK
+INFO:     122.176.27.53:14221:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:14221:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT b.item_name,a.item_id,'Pc' unit_name,SUM(a.qty)as tot_item_qty,a.price as unit_price,sum(a.price*a.qty)as tot_item_price,catg.category_name, max(a.trn_date) to_dt,min(a.trn_date) from_dt, concat(min(a.trn_date),' - ',max(a.trn_date)) as range_dt FROM td_item_sale a, md_items b, md_category catg WHERE b.catg_id=catg.sl_no and a.item_id = b.id and a.comp_id = 1 and a.br_id = 52 and a.trn_date BETWEEN '2026-11-16' and '2026-11-16' and a.cancel_flag = 0 group by b.item_name,a.item_id,a.price,catg.category_name
+{'suc': 1, 'msg': [{'item_name': 'Flake Spl DSFT ', 'item_id': 4, 'unit_name': 'Pc', 'tot_item_qty': Decimal('79'), 'unit_price': Decimal('81.00'), 'tot_item_price': Decimal('6399.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GF Neo Smart 100 ', 'item_id': 18, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('95.00'), 'tot_item_price': Decimal('190.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'NP NC RSFT', 'item_id': 69, 'unit_name': 'Pc', 'tot_item_qty': Decimal('7'), 'unit_price': Decimal('99.70'), 'tot_item_price': Decimal('697.90'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GF Super Star 60 ', 'item_id': 2, 'unit_name': 'Pc', 'tot_item_qty': Decimal('641'), 'unit_price': Decimal('82.00'), 'tot_item_price': Decimal('52562.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Silk Cut Spl DSFT ', 'item_id': 3, 'unit_name': 'Pc', 'tot_item_qty': Decimal('134'), 'unit_price': Decimal('64.50'), 'tot_item_price': Decimal('8643.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Navy Cut RSFT ', 'item_id': 16, 'unit_name': 'Pc', 'tot_item_qty': Decimal('119'), 'unit_price': Decimal('100.50'), 'tot_item_price': Decimal('11959.50'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Silk Cut Blue Spl ', 'item_id': 1, 'unit_name': 'Pc', 'tot_item_qty': Decimal('255'), 'unit_price': Decimal('64.40'), 'tot_item_price': Decimal('16422.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Flake Fresh Spl DSFT ', 'item_id': 6, 'unit_name': 'Pc', 'tot_item_qty': Decimal('22'), 'unit_price': Decimal('55.00'), 'tot_item_price': Decimal('1210.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GF Indie Mint ', 'item_id': 17, 'unit_name': 'Pc', 'tot_item_qty': Decimal('64'), 'unit_price': Decimal('115.00'), 'tot_item_price': Decimal('7360.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Navy Cut 10', 'item_id': 19, 'unit_name': 'Pc', 'tot_item_qty': Decimal('91'), 'unit_price': Decimal('129.00'), 'tot_item_price': Decimal('11739.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Regular 20 (RT)', 'item_id': 28, 'unit_name': 'Pc', 'tot_item_qty': Decimal('19'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('8436.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Connect ', 'item_id': 58, 'unit_name': 'Pc', 'tot_item_qty': Decimal('22'), 'unit_price': Decimal('396.00'), 'tot_item_price': Decimal('8712.00'), 'category_name': 'PKSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'AC NY COOL SLK ', 'item_id': 61, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('324.00'), 'tot_item_price': Decimal('648.00'), 'category_name': 'PKSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Regular 10 (RT)', 'item_id': 29, 'unit_name': 'Pc', 'tot_item_qty': Decimal('64'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('14208.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Flake Sky ', 'item_id': 14, 'unit_name': 'Pc', 'tot_item_qty': Decimal('70'), 'unit_price': Decimal('62.00'), 'tot_item_price': Decimal('4340.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'IK Rich Gold 20', 'item_id': 26, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('454.00'), 'tot_item_price': Decimal('2270.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Mild 20 (BT)', 'item_id': 38, 'unit_name': 'Pc', 'tot_item_qty': Decimal('10'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('4440.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'AC Clove Mint ', 'item_id': 41, 'unit_name': 'Pc', 'tot_item_qty': Decimal('18'), 'unit_price': Decimal('176.00'), 'tot_item_price': Decimal('3168.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK SLK Sleek ', 'item_id': 48, 'unit_name': 'Pc', 'tot_item_qty': Decimal('3'), 'unit_price': Decimal('288.00'), 'tot_item_price': Decimal('864.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK Social Red ', 'item_id': 60, 'unit_name': 'Pc', 'tot_item_qty': Decimal('3'), 'unit_price': Decimal('360.00'), 'tot_item_price': Decimal('1080.00'), 'category_name': 'PKSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK Blue 10 (Light)', 'item_id': 47, 'unit_name': 'Pc', 'tot_item_qty': Decimal('21'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('4662.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Silk Cut Virginia ', 'item_id': 5, 'unit_name': 'Pc', 'tot_item_qty': Decimal('86'), 'unit_price': Decimal('50.50'), 'tot_item_price': Decimal('4343.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Mild 10 (BT)', 'item_id': 39, 'unit_name': 'Pc', 'tot_item_qty': Decimal('4'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('888.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GF Premium', 'item_id': 15, 'unit_name': 'Pc', 'tot_item_qty': Decimal('132'), 'unit_price': Decimal('115.00'), 'tot_item_price': Decimal('15180.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GF INDIE SPL', 'item_id': 11, 'unit_name': 'Pc', 'tot_item_qty': Decimal('17'), 'unit_price': Decimal('81.50'), 'tot_item_price': Decimal('1385.50'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Ultra Mild Longs (RefT)', 'item_id': 23, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('152.00'), 'tot_item_price': Decimal('760.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Express Connect', 'item_id': 70, 'unit_name': 'Pc', 'tot_item_qty': Decimal('7'), 'unit_price': Decimal('305.00'), 'tot_item_price': Decimal('2135.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Flake Insta Fresh', 'item_id': 13, 'unit_name': 'Pc', 'tot_item_qty': Decimal('19'), 'unit_price': Decimal('60.00'), 'tot_item_price': Decimal('1140.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Benson Blue', 'item_id': 53, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('2220.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Mild Longs (BT)', 'item_id': 21, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('152.00'), 'tot_item_price': Decimal('304.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Ultra Mild 10 (RefT)', 'item_id': 37, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('1110.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'WAVE COOL Mint Deluxe', 'item_id': 8, 'unit_name': 'Pc', 'tot_item_qty': Decimal('12'), 'unit_price': Decimal('54.00'), 'tot_item_price': Decimal('648.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Ice Burst 10', 'item_id': 32, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('1110.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'NC Virginia ', 'item_id': 7, 'unit_name': 'Pc', 'tot_item_qty': Decimal('10'), 'unit_price': Decimal('55.00'), 'tot_item_price': Decimal('550.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Gold Flake Kings Blue Longs (Light)', 'item_id': 25, 'unit_name': 'Pc', 'tot_item_qty': Decimal('19'), 'unit_price': Decimal('152.00'), 'tot_item_price': Decimal('2888.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Verve ', 'item_id': 42, 'unit_name': 'Pc', 'tot_item_qty': Decimal('8'), 'unit_price': Decimal('288.00'), 'tot_item_price': Decimal('2304.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK Red 20', 'item_id': 45, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('436.00'), 'tot_item_price': Decimal('2180.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK Blue 20 (Light)', 'item_id': 46, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('436.00'), 'tot_item_price': Decimal('2180.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'GFK Red 10', 'item_id': 44, 'unit_name': 'Pc', 'tot_item_qty': Decimal('6'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('1332.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'NP NC RSFT', 'item_id': 69, 'unit_name': 'Pc', 'tot_item_qty': Decimal('26'), 'unit_price': Decimal('100.50'), 'tot_item_price': Decimal('2613.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'Classic Double Burst 10', 'item_id': 34, 'unit_name': 'Pc', 'tot_item_qty': Decimal('1'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('222.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}, {'item_name': 'CL DB Longs', 'item_id': 68, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('152.00'), 'tot_item_price': Decimal('760.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 16), 'from_dt': datetime.date(2026, 11, 16), 'range_dt': '2026-11-16 - 2026-11-16'}]}
+INFO:     122.176.27.53:14221:0 - "POST /v2/admin/productwise_report HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     122.176.27.53:14221:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'wdher' 
+INFO:     122.176.27.53:14221:0 - "GET /v2/admin/S_Admin/user_type?user_id=wdher HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:14221:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:14221:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:14221:0 - "OPTIONS /v2/admin/pio_report HTTP/1.1" 200 OK
+SELECT b.id as store_id,b.branch_name as store_name,t.trn_date,substring(t.created_dt,12) as time,t.cust_name as shop,t.created_by as user_id,n.user_name,s.price,c.category_name,s.receipt_no,s.item_id,IF(t.pay_mode='C','Cash',IF(t.pay_mode='U','UPI',IF(t.pay_mode='D','Card','Credit'))) pay_mode,i.item_name,(s.qty * s.price)net_amt,t.trn_date,s.qty from md_branch b,td_item_sale s,md_items i,md_item_rate rt,td_receipt t,md_category c,md_user n where s.br_id=b.id and s.item_id=i.id and s.receipt_no=t.receipt_no  and i.catg_id=c.sl_no  and n.user_id=t.created_by and rt.item_id=i.id and  t.comp_id = 1 and t.br_id = 52 and t.trn_date BETWEEN '2026-11-16' and '2026-11-16' and s.receipt_no In (select receipt_no from td_item_sale where cancel_flag = 0) order by t.trn_date,b.id
+INFO:     122.176.27.53:14221:0 - "POST /v2/admin/pio_report HTTP/1.1" 200 OK

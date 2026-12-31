@@ -1,0 +1,14 @@
+INFO:     Started server process [14724]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:24082 (Press CTRL+C to quit)
+INFO:     209.99.190.126:38166:0 - "GET /api/setup-complete HTTP/1.1" 404 Not Found
+INFO:     209.99.190.126:38166:0 - "GET /api/config HTTP/1.1" 404 Not Found
+INFO:     209.99.190.126:38166:0 - "GET /api/endpoints HTTP/1.1" 404 Not Found
+INFO:     209.99.190.126:38166:0 - "GET /api/v1/credentials?includeData=true HTTP/1.1" 404 Not Found
+INFO:     209.99.190.126:38166:0 - "GET /api/v1/chatflows HTTP/1.1" 404 Not Found
+INFO:     209.99.190.126:38166:0 - "GET /api/v1/apikey HTTP/1.1" 404 Not Found
+INFO:     209.99.190.126:38166:0 - "GET /get/config HTTP/1.1" 404 Not Found
+INFO:     209.99.190.126:38166:0 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     209.99.190.126:38166:0 - "GET /mcp-rest/test/connection HTTP/1.1" 404 Not Found
+INFO:     209.99.190.126:38166:0 - "GET /api/v1/auths/ HTTP/1.1" 404 Not Found

@@ -1,0 +1,44 @@
+INFO:     Started server process [17500]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:16971 (Press CTRL+C to quit)
+INFO:     20.198.74.230:21728:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     20.198.74.230:21728:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     20.198.74.230:21728:0 - "GET /ebkid.php HTTP/1.1" 404 Not Found
+INFO:     20.198.74.230:21728:0 - "GET /myglu.php HTTP/1.1" 404 Not Found
+INFO:     20.198.74.230:21728:0 - "GET /cae2.3.php HTTP/1.1" 404 Not Found
+INFO:     20.198.74.230:21728:0 - "GET /ded.php HTTP/1.1" 404 Not Found
+INFO:     20.198.74.230:21728:0 - "GET /wpxml.php HTTP/1.1" 404 Not Found
+INFO:     20.198.74.230:21728:0 - "GET /pudym.php HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET / HTTP/1.1" 200 OK
+INFO:     85.204.70.104:52192:0 - "GET / HTTP/1.1" 200 OK
+INFO:     85.204.70.104:52192:0 - "GET /wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET /xmlrpc.php?rsd HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET / HTTP/1.1" 200 OK
+INFO:     85.204.70.104:52192:0 - "GET /blog/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET /web/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET /wordpress/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET /website/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET /wp/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET /news/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET /2018/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET /2019/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET /shop/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET /wp1/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET /test/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET /media/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET /wp2/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET /site/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET /cms/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     85.204.70.104:52192:0 - "GET /sito/wp-includes/wlwmanifest.xml HTTP/1.1" 404 Not Found
+INFO:     147.185.132.99:61220:0 - "GET / HTTP/1.1" 200 OK
+INFO:     42.110.170.238:9213:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.170.238:9213:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.170.238:9213:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.170.238:9213:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.170.238:9213:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.170.238:9213:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.170.238:9213:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.170.238:9213:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.170.238:9213:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.170.238:9213:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK

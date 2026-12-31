@@ -1,0 +1,7 @@
+INFO:     Started server process [4656]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:7090 (Press CTRL+C to quit)
+INFO:     49.37.36.195:60333:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     49.37.36.195:60333:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK

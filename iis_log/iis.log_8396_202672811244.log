@@ -1,0 +1,14 @@
+INFO:     Started server process [16312]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:27551 (Press CTRL+C to quit)
+INFO:     209.99.189.152:52456:0 - "GET /wp-json/gravitysmtp/v1/tests/mock-data?page=gravitysmtp-settings HTTP/1.1" 404 Not Found
+INFO:     209.99.189.152:52456:0 - "GET /?rest_route=/gravitysmtp/v1/tests/mock-data&page=gravitysmtp-settings HTTP/1.1" 200 OK
+INFO:     209.99.189.152:52456:0 - "GET /wp-json/fluentsmtp/v1/settings HTTP/1.1" 404 Not Found
+INFO:     209.99.189.152:52456:0 - "GET /?rest_route=/fluentsmtp/v1/settings HTTP/1.1" 200 OK
+INFO:     209.99.189.152:52456:0 - "GET /wp-json/post-smtp/v1/get-logs HTTP/1.1" 404 Not Found
+INFO:     209.99.189.152:52456:0 - "GET /wp-json/post-smtp/v2/get-logs HTTP/1.1" 404 Not Found
+INFO:     209.99.189.152:52456:0 - "GET /wp-json/easy-wp-smtp/v1/settings HTTP/1.1" 404 Not Found
+INFO:     209.99.189.152:52456:0 - "GET /wp-json/mailpoet/v1/settings HTTP/1.1" 404 Not Found
+INFO:     209.99.189.152:52456:0 - "GET /wp-json/wp-mail-smtp/v1/debug HTTP/1.1" 404 Not Found
+INFO:     209.99.189.152:52456:0 - "GET /wp-content/plugins/breeze/breeze-config/breeze-config.php HTTP/1.1" 404 Not Found

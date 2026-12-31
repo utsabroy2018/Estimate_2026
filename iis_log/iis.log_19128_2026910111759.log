@@ -1,0 +1,5 @@
+INFO:     Started server process [19264]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:10423 (Press CTRL+C to quit)
+INFO:     49.37.36.29:32782:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK

@@ -1,0 +1,112 @@
+INFO:     Started server process [10552]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:20624 (Press CTRL+C to quit)
+INFO:     152.56.157.125:60600:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     152.56.157.125:60600:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     122.176.27.53:42850:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:42850:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:42850:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:59035:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     122.176.27.53:59035:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:59035:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:59035:0 - "GET /v2/admin/stock_flag HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\estimate\backend\web\env\Lib\site-packages\uvicorn\protocols\http\httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\estimate\backend\web\env\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\estimate\backend\web\env\Lib\site-packages\fastapi\applications.py", line 1134, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\estimate\backend\web\env\Lib\site-packages\starlette\applications.py", line 113, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\estimate\backend\web\env\Lib\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\estimate\backend\web\env\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\estimate\backend\web\env\Lib\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\estimate\backend\web\env\Lib\site-packages\starlette\middleware\cors.py", line 144, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\estimate\backend\web\env\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\estimate\backend\web\env\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\estimate\backend\web\env\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\estimate\backend\web\env\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\estimate\backend\web\env\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\estimate\backend\web\env\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "C:\estimate\backend\web\env\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "C:\estimate\backend\web\env\Lib\site-packages\fastapi\routing.py", line 124, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\estimate\backend\web\env\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\estimate\backend\web\env\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\estimate\backend\web\env\Lib\site-packages\fastapi\routing.py", line 110, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\estimate\backend\web\env\Lib\site-packages\fastapi\routing.py", line 390, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\estimate\backend\web\env\Lib\site-packages\fastapi\routing.py", line 289, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\estimate\backend\web\V2\admin\user.py", line 180, in get_stock_flag
+    conn = connect()
+           ^^^^^^^
+NameError: name 'connect' is not defined
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:59035:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:59035:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK

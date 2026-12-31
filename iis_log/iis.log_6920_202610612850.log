@@ -1,0 +1,21 @@
+INFO:     Started server process [11524]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:21825 (Press CTRL+C to quit)
+INFO:     195.178.110.247:22308:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     44.214.100.64:34253:0 - "GET / HTTP/1.1" 200 OK
+INFO:     44.214.100.64:34253:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     44.214.100.64:34253:0 - "GET /favicon.png HTTP/1.1" 404 Not Found
+INFO:     100.48.63.27:53350:0 - "GET /api/session/properties HTTP/1.1" 404 Not Found
+INFO:     100.48.63.27:47454:0 - "GET /api/session/properties HTTP/1.1" 404 Not Found
+INFO:     35.153.182.44:44940:0 - "GET / HTTP/1.1" 200 OK
+INFO:     35.153.182.44:44940:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     35.153.182.44:44940:0 - "GET /favicon.png HTTP/1.1" 404 Not Found
+INFO:     199.45.155.38:48524:0 - "GET / HTTP/1.1" 200 OK
+INFO:     199.45.155.38:48562:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     199.45.155.38:37608:0 - "POST /mcp HTTP/1.1" 404 Not Found
+INFO:     199.45.155.38:37616:0 - "POST /jsonrpc HTTP/1.1" 404 Not Found
+INFO:     199.45.155.38:37626:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     54.81.219.122:43727:0 - "GET / HTTP/1.1" 200 OK
+INFO:     54.81.219.122:43727:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     54.81.219.122:43727:0 - "GET /favicon.png HTTP/1.1" 404 Not Found

@@ -1,0 +1,412 @@
+INFO:     Started server process [16380]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:26540 (Press CTRL+C to quit)
+hahaha SELECT stock_flag FROM md_company  
+INFO:     223.228.31.237:35372:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'wdher' 
+INFO:     223.228.31.237:35372:0 - "GET /v2/admin/S_Admin/user_type?user_id=wdher HTTP/1.1" 200 OK
+INFO:     223.228.31.237:35372:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     223.228.31.237:50426:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     223.228.31.237:50426:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     223.228.31.237:50426:0 - "OPTIONS /v2/admin/employeewise_report HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-11-18' and '2026-11-18' 
+    and a.br_id = 52
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 52
+    and a.trn_date BETWEEN '2026-11-18' and '2026-11-18' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     223.228.31.237:50426:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     157.40.161.80:48650:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.23.153:7781:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.23.153:7781:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     223.191.23.153:7781:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     223.191.23.153:7781:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.23.153:7781:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.23.153:7781:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     223.191.23.153:7781:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.23.153:7781:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     223.191.23.153:7781:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     223.191.23.153:7781:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     223.228.31.237:48974:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     223.228.31.237:48974:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     223.228.31.237:48974:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     223.228.31.237:48974:0 - "OPTIONS /v2/admin/employeewise_report HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-11-18' and '2026-11-18' 
+    and a.br_id = 52
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 52
+    and a.trn_date BETWEEN '2026-11-18' and '2026-11-18' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     223.228.31.237:48974:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+INFO:     47.30.26.4:38620:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.26.4:38620:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.26.4:38620:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.26.4:38620:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.26.4:38620:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.26.4:38620:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.26.4:38620:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.26.4:38620:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.26.4:38620:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     47.30.26.4:38620:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.180.253:47384:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.180.253:47384:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.180.253:47384:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.180.253:47384:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.180.253:47384:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.180.253:47384:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.180.253:47384:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.180.253:47384:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.180.253:47384:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     152.58.180.253:47384:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.86.39:11977:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.39:11977:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.108.86.39:11977:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.39:11977:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.108.86.39:11977:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.86.39:11977:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.108.86.39:11977:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.39:11977:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.86.39:11977:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.86.39:11977:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.86.39:11977:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.86.39:11977:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.108.86.39:11977:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.86.39:11977:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     223.191.23.153:24774:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     223.191.23.153:24774:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     223.191.23.153:24774:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     223.191.23.153:24774:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     223.191.23.153:24774:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     223.191.23.153:24774:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     223.228.31.237:44522:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'wdher' 
+INFO:     223.228.31.237:44522:0 - "GET /v2/admin/S_Admin/user_type?user_id=wdher HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     223.228.31.237:44522:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     223.228.31.237:44522:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     223.228.31.237:44522:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     223.228.31.237:50186:0 - "OPTIONS /v2/admin/employeewise_report HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-11-18' and '2026-11-18' 
+    and a.br_id = 52
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 52
+    and a.trn_date BETWEEN '2026-11-18' and '2026-11-18' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     223.228.31.237:50186:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     223.228.31.237:59628:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     223.228.31.237:59628:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'wdher' 
+INFO:     223.228.31.237:59628:0 - "GET /v2/admin/S_Admin/user_type?user_id=wdher HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     223.228.31.237:59628:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     103.242.190.63:57441:0 - "OPTIONS /v2/admin/user_login HTTP/1.1" 200 OK
+(trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\estimate\backend\web\env\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+I am in user login admin api v2---------------------------------------------
+hahaha SELECT a.id,a.user_name,a.user_type,a.user_id,a.phone_no,a.email_id,a.device_id,a.password,a.active_flag,a.login_flag,a.created_by,a.created_dt,a.modified_by,a.modified_dt,b.id br_id,b.branch_name,b.branch_address,b.location,b.contact_person, c.id comp_id, c.company_name,c.mode,c.address,c.web_portal,c.max_user FROM md_user a, md_branch b, md_company c WHERE a.user_id='wdher' AND b.id=a.br_id AND c.id=a.comp_id AND a.active_flag='Y' AND a.user_type!='U' 
+{'suc': 1, 'msg': {'id': 809, 'user_name': 'Heritage WD', 'user_type': 'M', 'user_id': 'wdher', 'phone_no': 0, 'email_id': None, 'device_id': '0', 'password': '$2a$12$.RJasCrQKShqRZovfSrj4euIhtrzuXI7FL1./TdzeFpMzwq/KrSCS', 'active_flag': 'Y', 'login_flag': 'N', 'created_by': None, 'created_dt': None, 'modified_by': None, 'modified_dt': None, 'br_id': 52, 'branch_name': 'Heritage', 'branch_address': 'Jessore Road', 'location': 39, 'contact_person': '', 'comp_id': 1, 'company_name': 'Estimate', 'mode': 'N', 'address': 'Kolkata', 'web_portal': 'N', 'max_user': 1000}} Result USER--------
+INFO:     103.242.190.63:57441:0 - "POST /v2/admin/user_login HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     103.242.190.63:57441:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'wdher' 
+INFO:     103.242.190.63:57441:0 - "GET /v2/admin/S_Admin/user_type?user_id=wdher HTTP/1.1" 200 OK
+INFO:     103.242.190.63:57441:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     103.242.190.63:57441:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     103.242.190.63:57441:0 - "OPTIONS /v2/admin/productwise_report HTTP/1.1" 200 OK
+hahaha SELECT b.item_name,a.item_id,'Pc' unit_name,SUM(a.qty)as tot_item_qty,a.price as unit_price,sum(a.price*a.qty)as tot_item_price,catg.category_name, max(a.trn_date) to_dt,min(a.trn_date) from_dt, concat(min(a.trn_date),' - ',max(a.trn_date)) as range_dt FROM td_item_sale a, md_items b, md_category catg WHERE b.catg_id=catg.sl_no and a.item_id = b.id and a.comp_id = 1 and a.br_id = 52 and a.trn_date BETWEEN '2026-11-18' and '2026-11-18' and a.cancel_flag = 0 group by b.item_name,a.item_id,a.price,catg.category_name
+{'suc': 1, 'msg': [{'item_name': 'Silk Cut Blue Spl ', 'item_id': 1, 'unit_name': 'Pc', 'tot_item_qty': Decimal('635'), 'unit_price': Decimal('64.40'), 'tot_item_price': Decimal('40894.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Silk Cut Spl DSFT ', 'item_id': 3, 'unit_name': 'Pc', 'tot_item_qty': Decimal('56'), 'unit_price': Decimal('64.50'), 'tot_item_price': Decimal('3612.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Silk Cut Virginia ', 'item_id': 5, 'unit_name': 'Pc', 'tot_item_qty': Decimal('25'), 'unit_price': Decimal('54.50'), 'tot_item_price': Decimal('1362.50'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Flake Fresh Spl DSFT ', 'item_id': 6, 'unit_name': 'Pc', 'tot_item_qty': Decimal('12'), 'unit_price': Decimal('55.00'), 'tot_item_price': Decimal('660.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Flake Insta Fresh', 'item_id': 13, 'unit_name': 'Pc', 'tot_item_qty': Decimal('10'), 'unit_price': Decimal('60.00'), 'tot_item_price': Decimal('600.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'GF Indie Mint ', 'item_id': 17, 'unit_name': 'Pc', 'tot_item_qty': Decimal('20'), 'unit_price': Decimal('115.00'), 'tot_item_price': Decimal('2300.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Navy Cut 10', 'item_id': 19, 'unit_name': 'Pc', 'tot_item_qty': Decimal('37'), 'unit_price': Decimal('129.00'), 'tot_item_price': Decimal('4773.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Classic Ultra Mild 10 (RefT)', 'item_id': 37, 'unit_name': 'Pc', 'tot_item_qty': Decimal('6'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('1332.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'GFK Blue 20 (Light)', 'item_id': 46, 'unit_name': 'Pc', 'tot_item_qty': Decimal('10'), 'unit_price': Decimal('436.00'), 'tot_item_price': Decimal('4360.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'GFK Blue 10 (Light)', 'item_id': 47, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('1110.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'GF Super Star 60 ', 'item_id': 2, 'unit_name': 'Pc', 'tot_item_qty': Decimal('100'), 'unit_price': Decimal('82.00'), 'tot_item_price': Decimal('8200.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Flake Spl DSFT ', 'item_id': 4, 'unit_name': 'Pc', 'tot_item_qty': Decimal('10'), 'unit_price': Decimal('81.00'), 'tot_item_price': Decimal('810.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'GFPRSPLFT10', 'item_id': 12, 'unit_name': 'Pc', 'tot_item_qty': Decimal('33'), 'unit_price': Decimal('81.50'), 'tot_item_price': Decimal('2689.50'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Flake Sky ', 'item_id': 14, 'unit_name': 'Pc', 'tot_item_qty': Decimal('38'), 'unit_price': Decimal('62.00'), 'tot_item_price': Decimal('2356.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'GF Premium', 'item_id': 15, 'unit_name': 'Pc', 'tot_item_qty': Decimal('24'), 'unit_price': Decimal('125.00'), 'tot_item_price': Decimal('3000.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Navy Cut RSFT ', 'item_id': 16, 'unit_name': 'Pc', 'tot_item_qty': Decimal('32'), 'unit_price': Decimal('100.50'), 'tot_item_price': Decimal('3216.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'GF Neo Smart 100 ', 'item_id': 18, 'unit_name': 'Pc', 'tot_item_qty': Decimal('16'), 'unit_price': Decimal('95.00'), 'tot_item_price': Decimal('1520.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Gold Flake Kings Blue Longs (Light)', 'item_id': 25, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('152.00'), 'tot_item_price': Decimal('304.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Classic Regular 20 (RT)', 'item_id': 28, 'unit_name': 'Pc', 'tot_item_qty': Decimal('13'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('5772.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'AC NY COOL SLK ', 'item_id': 61, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('324.00'), 'tot_item_price': Decimal('1620.00'), 'category_name': 'PKSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'AC NY COOL', 'item_id': 67, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('203.50'), 'tot_item_price': Decimal('1017.50'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Classic Regular 10 (RT)', 'item_id': 29, 'unit_name': 'Pc', 'tot_item_qty': Decimal('7'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('1554.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'GFK Red 10', 'item_id': 44, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('444.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Classic Ice Burst 10', 'item_id': 32, 'unit_name': 'Pc', 'tot_item_qty': Decimal('4'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('888.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'GFK Red 20', 'item_id': 45, 'unit_name': 'Pc', 'tot_item_qty': Decimal('1'), 'unit_price': Decimal('436.00'), 'tot_item_price': Decimal('436.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Classic Connect ', 'item_id': 58, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('396.00'), 'tot_item_price': Decimal('792.00'), 'category_name': 'PKSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Classic Ice Burst 20', 'item_id': 31, 'unit_name': 'Pc', 'tot_item_qty': Decimal('1'), 'unit_price': Decimal('435.00'), 'tot_item_price': Decimal('435.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'NP NC RSFT', 'item_id': 69, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('99.70'), 'tot_item_price': Decimal('498.50'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Classic Ultra Mild Longs (RefT)', 'item_id': 23, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('152.00'), 'tot_item_price': Decimal('304.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Classic Low Smell 20', 'item_id': 36, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('888.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}, {'item_name': 'Classic Ultra Mild 20 (RefT)', 'item_id': 30, 'unit_name': 'Pc', 'tot_item_qty': Decimal('1'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('444.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 18), 'from_dt': datetime.date(2026, 11, 18), 'range_dt': '2026-11-18 - 2026-11-18'}]}
+INFO:     103.242.190.63:57441:0 - "POST /v2/admin/productwise_report HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     103.242.190.63:57441:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     103.242.190.63:57441:0 - "OPTIONS /v2/admin/employeewise_report HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-11-18' and '2026-11-18' 
+    and a.br_id = 52
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 52
+    and a.trn_date BETWEEN '2026-11-18' and '2026-11-18' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     103.242.190.63:57441:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     103.242.190.63:57441:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'wdher' 
+INFO:     103.242.190.63:57441:0 - "GET /v2/admin/S_Admin/user_type?user_id=wdher HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     103.242.190.63:57441:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'wdher' 
+INFO:     103.242.190.63:57441:0 - "GET /v2/admin/S_Admin/user_type?user_id=wdher HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     103.242.190.63:57441:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     103.242.190.63:57441:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     152.56.156.224:52448:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK

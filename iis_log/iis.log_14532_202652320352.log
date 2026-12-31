@@ -1,0 +1,40 @@
+INFO:     Started server process [16228]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:10389 (Press CTRL+C to quit)
+INFO:     207.241.173.41:33776:0 - "GET / HTTP/1.1" 200 OK
+INFO:     207.241.173.41:43392:0 - "GET / HTTP/1.1" 200 OK
+INFO:     207.241.173.41:33776:0 - "GET /config/service-account.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:33776:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34452:0 - "GET /secrets.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34614:0 - "GET /config/credentials.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34464:0 - "GET /client_secret.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34544:0 - "GET /firebase-credentials.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34376:0 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34554:0 - "GET /firebase-adminsdk.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34422:0 - "GET /credentials.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34394:0 - "GET /api/.env HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34532:0 - "GET /gcp-service-account.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:33776:0 - "GET /backend/.env HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34588:0 - "GET /application_default_credentials.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34536:0 - "GET /firebase.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34366:0 - "GET /.env.local HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34390:0 - "GET /app/.env HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34430:0 - "GET /serviceAccountKey.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34510:0 - "GET /google-credentials.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34572:0 - "GET /sa-key.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34564:0 - "GET /keyfile.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34358:0 - "GET /api/client_secret.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34402:0 - "GET /.aws/credentials HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34560:0 - "GET /key.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34418:0 - "GET /google-service-account.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34442:0 - "GET /service-account.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34434:0 - "GET /client_secrets.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34436:0 - "GET /firebase-service-account.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34524:0 - "GET /gcp-credentials.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34494:0 - "GET /app/credentials.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34452:0 - "GET / HTTP/1.1" 200 OK
+INFO:     207.241.173.41:34452:0 - "GET /appsettings.Production.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34600:0 - "GET /appsettings.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34480:0 - "GET /appsettings.Development.json HTTP/1.1" 404 Not Found
+INFO:     207.241.173.41:34600:0 - "GET / HTTP/1.1" 200 OK

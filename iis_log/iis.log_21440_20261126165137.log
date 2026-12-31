@@ -1,0 +1,5 @@
+INFO:     Started server process [17712]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:10319 (Press CTRL+C to quit)
+INFO:     20.64.151.97:63299:0 - "POST / HTTP/1.1" 405 Method Not Allowed

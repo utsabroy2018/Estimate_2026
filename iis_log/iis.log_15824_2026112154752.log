@@ -1,0 +1,16 @@
+INFO:     Started server process [17876]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9299 (Press CTRL+C to quit)
+INFO:     71.6.237.172:45686:0 - "GET / HTTP/1.1" 200 OK
+INFO:     71.6.237.172:19454:0 - "GET / HTTP/1.1" 200 OK
+INFO:     45.138.12.45:62856:0 - "HEAD /index.php?option=com_acym&ctrl=frontentityselect&task=loadEntityFront&entity=list&offset=0&perCalls=1&join=none&columns=id,name HTTP/1.1" 404 Not Found
+INFO:     45.138.12.45:62864:0 - "HEAD /index.php?option=com_acym&ctrl=frontentityselect&task=loadEntityFront&entity=list&offset=0&perCalls=1&join=none&columns=id,name HTTP/1.1" 404 Not Found
+INFO:     45.138.12.45:62942:0 - "GET /index.php?option=com_acym&ctrl=frontentityselect&task=loadEntityFront&entity=list&offset=0&perCalls=1&join=none&columns=id,name HTTP/1.1" 404 Not Found
+INFO:     45.138.12.45:62940:0 - "GET /index.php?option=com_acym&ctrl=frontentityselect&task=loadEntityFront&entity=list&offset=0&perCalls=1&join=none&columns=id,name HTTP/1.1" 404 Not Found
+INFO:     45.138.12.45:30940:0 - "HEAD /index.php?option=com_acym&ctrl=frontentityselect&task=loadEntityFront&entity=list&offset=0&perCalls=1&join=none&columns=id,name HTTP/1.1" 404 Not Found
+INFO:     45.138.12.45:30952:0 - "HEAD /index.php?option=com_acym&ctrl=frontentityselect&task=loadEntityFront&entity=list&offset=0&perCalls=1&join=none&columns=id,name HTTP/1.1" 404 Not Found
+INFO:     45.138.12.45:31018:0 - "GET /index.php?option=com_acym&ctrl=frontentityselect&task=loadEntityFront&entity=list&offset=0&perCalls=1&join=none&columns=id,name HTTP/1.1" 404 Not Found
+INFO:     45.138.12.45:31038:0 - "GET /index.php?option=com_acym&ctrl=frontentityselect&task=loadEntityFront&entity=list&offset=0&perCalls=1&join=none&columns=id,name HTTP/1.1" 404 Not Found
+INFO:     71.6.237.172:19804:0 - "GET / HTTP/1.1" 200 OK
+INFO:     71.6.237.172:5818:0 - "GET / HTTP/1.1" 200 OK

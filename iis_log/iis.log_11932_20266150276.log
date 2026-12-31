@@ -1,0 +1,14 @@
+INFO:     Started server process [1136]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:10490 (Press CTRL+C to quit)
+INFO:     35.203.81.247:45816:0 - "GET /wp-json/gravitysmtp/v1/settings HTTP/1.1" 404 Not Found
+INFO:     35.203.81.247:45806:0 - "GET /wp-json/gravitysmtp/v1/config HTTP/1.1" 404 Not Found
+INFO:     35.203.81.247:45770:0 - "GET /wp-json/gravitysmtp/v1/tests/mock-data?page=gravitysmtp-settings HTTP/1.1" 404 Not Found
+INFO:     35.203.81.247:45782:0 - "GET /wp-json/gravitysmtp/v1/tests/mock-data HTTP/1.1" 404 Not Found
+INFO:     35.203.81.247:45794:0 - "GET /wp-json/wp/v2/settings HTTP/1.1" 404 Not Found
+INFO:     35.203.81.247:34682:0 - "GET /wp-json/gravitysmtp/v1/settings HTTP/1.1" 404 Not Found
+INFO:     35.203.81.247:34688:0 - "GET /wp-json/gravitysmtp/v1/config HTTP/1.1" 404 Not Found
+INFO:     35.203.81.247:34678:0 - "GET /wp-json/gravitysmtp/v1/tests/mock-data?page=gravitysmtp-settings HTTP/1.1" 404 Not Found
+INFO:     35.203.81.247:34692:0 - "GET /wp-json/gravitysmtp/v1/tests/mock-data HTTP/1.1" 404 Not Found
+INFO:     35.203.81.247:34708:0 - "GET /wp-json/wp/v2/settings HTTP/1.1" 404 Not Found

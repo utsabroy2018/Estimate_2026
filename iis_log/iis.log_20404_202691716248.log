@@ -1,0 +1,11 @@
+INFO:     Started server process [17080]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9635 (Press CTRL+C to quit)
+INFO:     216.245.140.84:57494:0 - "GET / HTTP/1.1" 200 OK
+INFO:     40.86.204.64:64553:0 - "GET / HTTP/1.1" 200 OK
+INFO:     40.86.204.64:50861:0 - "GET /feed/ HTTP/1.1" 404 Not Found
+INFO:     40.86.204.64:52128:0 - "GET /wp-login.php HTTP/1.1" 404 Not Found
+INFO:     40.86.204.64:53181:0 - "GET /wp-json/ HTTP/1.1" 404 Not Found
+INFO:     40.86.204.64:54327:0 - "GET /xmlrpc.php HTTP/1.1" 404 Not Found
+INFO:     40.86.204.64:57116:0 - "GET /robots.txt HTTP/1.1" 404 Not Found

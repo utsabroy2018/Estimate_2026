@@ -1,0 +1,12 @@
+INFO:     Started server process [16056]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:1450 (Press CTRL+C to quit)
+INFO:     42.108.82.121:27345:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.108.82.121:27345:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.108.82.121:27345:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     42.108.82.121:27345:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.82.121:27345:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     66.132.195.75:21314:0 - "GET / HTTP/1.1" 200 OK
+INFO:     66.132.195.75:20482:0 - "POST /mcp HTTP/1.1" 404 Not Found
+INFO:     66.132.195.75:31692:0 - "POST /jsonrpc HTTP/1.1" 404 Not Found

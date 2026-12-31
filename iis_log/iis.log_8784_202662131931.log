@@ -1,0 +1,32 @@
+INFO:     Started server process [14944]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:32879 (Press CTRL+C to quit)
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:23029:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     122.176.27.53:23029:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     122.176.27.53:23029:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:23029:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     122.176.27.53:7805:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:7805:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     122.176.27.53:7805:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:7805:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:7805:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     122.176.27.53:7805:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:7805:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     122.176.27.53:7805:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:7805:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     122.176.27.53:7805:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK

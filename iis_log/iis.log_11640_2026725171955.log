@@ -1,0 +1,8 @@
+INFO:     Started server process [14328]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:25978 (Press CTRL+C to quit)
+INFO:     45.148.10.120:54154:0 - "GET /aws.env HTTP/1.1" 404 Not Found
+INFO:     45.148.10.120:54164:0 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     45.148.10.120:54136:0 - "GET /.aws/credentials HTTP/1.1" 404 Not Found
+INFO:     45.148.10.120:54148:0 - "GET /.env HTTP/1.1" 404 Not Found

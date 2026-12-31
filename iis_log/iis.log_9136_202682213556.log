@@ -1,0 +1,5 @@
+INFO:     Started server process [11812]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:11983 (Press CTRL+C to quit)
+INFO:     42.110.169.67:3802:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK

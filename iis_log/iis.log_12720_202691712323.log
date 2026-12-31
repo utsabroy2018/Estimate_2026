@@ -1,0 +1,160 @@
+INFO:     Started server process [17168]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:1109 (Press CTRL+C to quit)
+INFO:     42.110.174.146:5953:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5953:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5962:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     93.123.109.208:35668:0 - "GET / HTTP/1.1" 200 OK
+INFO:     93.152.209.3:17720:0 - "GET / HTTP/1.1" 200 OK
+INFO:     102.220.161.89:49298:0 - "GET / HTTP/1.1" 200 OK
+INFO:     93.152.209.4:39344:0 - "GET / HTTP/1.1" 200 OK
+INFO:     157.230.19.140:52750:0 - "GET / HTTP/1.1" 200 OK
+INFO:     206.81.24.74:56392:0 - "GET / HTTP/1.1" 200 OK
+INFO:     206.81.24.74:56408:0 - "GET /console/ HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:52766:0 - "GET /console/ HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:52776:0 - "GET /server HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:57604:0 - "GET /server HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:57616:0 - "POST /_layouts/15/ToolPane.aspx?DisplayMode=Edit&a=/ToolPane.aspx HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:52780:0 - "POST /_layouts/15/ToolPane.aspx?DisplayMode=Edit&a=/ToolPane.aspx HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:57624:0 - "POST /_layouts/15/toolpane.aspx/lkx?DisplayMode=Edit&VMDbnx=/ToolPane.aspx HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:52788:0 - "POST /_layouts/15/toolpane.aspx/lkx?DisplayMode=Edit&VMDbnx=/ToolPane.aspx HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:57632:0 - "GET /_layouts/15/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:52800:0 - "GET /_layouts/15/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:57634:0 - "GET /_layouts/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:52812:0 - "GET /_layouts/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:57644:0 - "GET /_layouts/15/spinstaller.aspx HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:57656:0 - "GET /_layouts/15/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:52822:0 - "GET /_layouts/15/spinstaller.aspx HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:57670:0 - "GET /server-status HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:52832:0 - "GET /_layouts/15/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:52846:0 - "GET /server-status HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:57678:0 - "GET /about HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:52854:0 - "GET /about HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:57690:0 - "GET /login.action HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:52860:0 - "GET /login.action HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:57698:0 - "GET / HTTP/1.1" 200 OK
+INFO:     206.81.24.74:57700:0 - "GET /___proxy_subdomain_whm/login HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:57706:0 - "GET /___proxy_subdomain_cpanel HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:34114:0 - "GET / HTTP/1.1" 200 OK
+INFO:     206.81.24.74:57714:0 - "GET /v2/_catalog HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:34128:0 - "GET /___proxy_subdomain_whm/login HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:34132:0 - "GET /___proxy_subdomain_cpanel HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:57720:0 - "GET /.DS_Store HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:34148:0 - "GET /v2/_catalog HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:60854:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:34150:0 - "GET /.DS_Store HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:34160:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:60860:0 - "GET /ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:34162:0 - "GET /ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:60870:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:60886:0 - "POST /graphql HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:34176:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:60900:0 - "POST /api HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:60908:0 - "POST /api/graphql HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:60922:0 - "POST /graphql/api HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:60930:0 - "POST /api/gql HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:34188:0 - "POST /graphql HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:60932:0 - "GET /s/836313e28383e2033313e28393/_/%3B/META-INF/maven/com.atlassian.jira/jira-webapp-dist/pom.properties HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:34192:0 - "POST /api HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:50506:0 - "POST /api/graphql HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:60936:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:50510:0 - "POST /graphql/api HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:50514:0 - "POST /api/gql HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:50530:0 - "GET /s/836313e28383e2033313e28393/_/%3B/META-INF/maven/com.atlassian.jira/jira-webapp-dist/pom.properties HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:50532:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:60946:0 - "GET /telescope/requests HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:60960:0 - "POST /php-cgi/php-cgi.exe?%ADd+cgi.force_redirect%3D0+%ADd+disable_functions%3D""+%ADd+allow_url_include%3D1+%ADd+auto_prepend_file%3Dphp://input HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:33888:0 - "GET /info.php HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:50536:0 - "GET /telescope/requests HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:33904:0 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:50552:0 - "POST /php-cgi/php-cgi.exe?%ADd+cgi.force_redirect%3D0+%ADd+disable_functions%3D""+%ADd+allow_url_include%3D1+%ADd+auto_prepend_file%3Dphp://input HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:33920:0 - "GET /actuator/env HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:50562:0 - "GET /info.php HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:33922:0 - "GET /trace.axd HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:50568:0 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:33930:0 - "GET /%40vite/env HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:50578:0 - "GET /actuator/env HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:33942:0 - "GET /.vscode/sftp.json HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:50588:0 - "GET /trace.axd HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:33950:0 - "OPTIONS / HTTP/1.1" 405 Method Not Allowed
+INFO:     157.230.19.140:50604:0 - "GET /%40vite/env HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:33962:0 - "GET /?rest_route=/wp/v2/users/ HTTP/1.1" 200 OK
+INFO:     157.230.19.140:38722:0 - "GET /.vscode/sftp.json HTTP/1.1" 404 Not Found
+INFO:     206.81.24.74:33974:0 - "GET /debug/default/view?panel=config HTTP/1.1" 404 Not Found
+INFO:     157.230.19.140:38732:0 - "OPTIONS / HTTP/1.1" 405 Method Not Allowed
+INFO:     157.230.19.140:38736:0 - "GET /?rest_route=/wp/v2/users/ HTTP/1.1" 200 OK
+INFO:     157.230.19.140:38752:0 - "GET /debug/default/view?panel=config HTTP/1.1" 404 Not Found
+INFO:     158.69.55.148:57848:0 - "GET / HTTP/1.1" 200 OK
+INFO:     158.69.117.45:42783:0 - "GET / HTTP/1.1" 200 OK
+INFO:     91.231.89.33:33843:0 - "GET / HTTP/1.1" 200 OK
+INFO:     91.231.89.123:34305:0 - "GET / HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5971:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5971:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5971:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5971:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5971:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5971:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5971:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5971:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5971:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.174.146:5971:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     152.233.51.28:53886:0 - "GET / HTTP/1.1" 200 OK
+INFO:     152.233.51.28:53892:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     45.185.226.168:59166:0 - "GET / HTTP/1.1" 200 OK

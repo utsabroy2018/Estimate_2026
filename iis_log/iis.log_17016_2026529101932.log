@@ -1,0 +1,7 @@
+INFO:     Started server process [9220]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:15910 (Press CTRL+C to quit)
+INFO:     122.176.27.53:44816:0 - "OPTIONS /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:44816:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK

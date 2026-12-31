@@ -1,0 +1,22 @@
+INFO:     Started server process [10844]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:25614 (Press CTRL+C to quit)
+INFO:     20.195.177.9:53291:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     20.195.177.9:53291:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     20.195.177.9:53291:0 - "GET /ah25.php HTTP/1.1" 404 Not Found
+INFO:     20.195.177.9:53291:0 - "GET /awc.php HTTP/1.1" 404 Not Found
+INFO:     20.195.177.9:53291:0 - "GET /d62.php HTTP/1.1" 404 Not Found
+INFO:     20.195.177.9:53291:0 - "GET /shlo.php HTTP/1.1" 404 Not Found
+INFO:     20.195.177.9:53291:0 - "GET /asw.php HTTP/1.1" 404 Not Found
+INFO:     20.195.177.9:53291:0 - "GET /wander.php HTTP/1.1" 404 Not Found
+INFO:     20.195.177.9:53291:0 - "GET /b1ack.php HTTP/1.1" 404 Not Found
+INFO:     20.195.177.9:53291:0 - "GET /ercor.php HTTP/1.1" 404 Not Found
+INFO:     20.195.177.9:53291:0 - "GET /sx.php HTTP/1.1" 404 Not Found
+INFO:     20.195.177.9:53291:0 - "GET /sfcl.php HTTP/1.1" 404 Not Found
+INFO:     20.195.177.9:53291:0 - "GET /st.php HTTP/1.1" 404 Not Found
+INFO:     20.195.177.9:53291:0 - "GET /bh.php HTTP/1.1" 404 Not Found
+INFO:     20.195.177.9:53291:0 - "GET /cimex.php HTTP/1.1" 404 Not Found
+INFO:     20.195.177.9:53291:0 - "GET /xx.php HTTP/1.1" 404 Not Found
+INFO:     20.195.177.9:53291:0 - "GET /wp-link-xt.php HTTP/1.1" 404 Not Found
+INFO:     20.195.177.9:53291:0 - "GET /2.php HTTP/1.1" 404 Not Found

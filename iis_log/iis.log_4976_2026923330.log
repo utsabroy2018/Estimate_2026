@@ -1,0 +1,21 @@
+INFO:     Started server process [19608]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:21444 (Press CTRL+C to quit)
+INFO:     20.151.10.161:58608:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     42.110.175.36:1911:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.110.175.36:1911:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.175.36:1911:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.110.175.36:1911:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.175.36:1911:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.110.175.36:1911:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.110.175.36:1911:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.110.175.36:1911:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.175.36:1911:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.175.36:1911:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.110.175.36:1911:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.110.175.36:1911:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.110.175.36:1911:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.110.175.36:1911:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     35.245.146.99:61338:0 - "GET /media/system/js/core.js HTTP/1.1" 404 Not Found
+INFO:     35.245.146.99:49582:0 - "GET /wp-includes/js/jquery/jquery.js HTTP/1.1" 404 Not Found

@@ -1,0 +1,323 @@
+INFO:     Started server process [4268]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:31395 (Press CTRL+C to quit)
+INFO:     223.191.35.169:35368:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     223.191.35.169:35368:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     49.37.36.183:62578:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     49.37.36.183:62578:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     49.37.36.183:62578:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT a.id, a.comp_id, a.br_id, a.quest_id, q.quest_name, q.quest_type, c.company_name, b.branch_name, a.created_by, a.created_dt FROM md_quest_assignment a LEFT JOIN md_ds_quest q ON a.quest_id = q.quest_id LEFT JOIN md_company c ON a.comp_id = c.id LEFT JOIN md_branch b ON a.br_id = b.id WHERE 1=1 ORDER BY a.id DESC
+INFO:     122.176.27.53:29848:0 - "GET /v2/admin/quest_assignment_list HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     122.176.27.53:29848:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     122.176.27.53:29848:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+INFO:     122.176.27.53:29848:0 - "OPTIONS /v2/admin/user_login HTTP/1.1" 200 OK
+(trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\estimate\backend\web\env\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+I am in user login admin api v2---------------------------------------------
+hahaha SELECT a.id,a.user_name,a.user_type,a.user_id,a.phone_no,a.email_id,a.device_id,a.password,a.active_flag,a.login_flag,a.created_by,a.created_dt,a.modified_by,a.modified_dt,b.id br_id,b.branch_name,b.branch_address,b.location,b.contact_person, c.id comp_id, c.company_name,c.mode,c.address,c.web_portal,c.max_user FROM md_user a, md_branch b, md_company c WHERE a.user_id='admin' AND b.id=a.br_id AND c.id=a.comp_id AND a.active_flag='Y' AND a.user_type!='U' 
+{'suc': 1, 'msg': {'id': 2, 'user_name': 'Admin', 'user_type': 'A', 'user_id': 'admin', 'phone_no': 0, 'email_id': None, 'device_id': '0000000000', 'password': '$2b$12$Q4O7Xo9MUXVX4v7ham1xReNslsDdK5rmqSq/4xqHLJHPf9uwCHndC', 'active_flag': 'Y', 'login_flag': 'N', 'created_by': None, 'created_dt': None, 'modified_by': None, 'modified_dt': None, 'br_id': 1, 'branch_name': 'Estimate Super', 'branch_address': 'NA', 'location': 0, 'contact_person': '', 'comp_id': 1, 'company_name': 'Estimate', 'mode': 'N', 'address': 'Kolkata', 'web_portal': 'N', 'max_user': 1000}} Result USER--------
+INFO:     122.176.27.53:29848:0 - "POST /v2/admin/user_login HTTP/1.1" 200 OK
+INFO:     122.176.27.53:29848:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:29848:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:29848:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     122.176.27.53:29848:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:29848:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     122.176.27.53:29848:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT id,comp_id,branch_name,branch_address,location,contact_person,phone_no,email_id,created_dt,modified_dt FROM md_branch WHERE comp_id=1 ORDER BY created_dt desc
+INFO:     122.176.27.53:29848:0 - "GET /v2/admin/S_Admin/select_outlet?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT weekday_no, is_working_day FROM md_ds_working_day WHERE comp_id = 1 AND br_id = 57 ORDER BY weekday_no ASC
+INFO:     122.176.27.53:56178:0 - "GET /v2/admin/working_day_list?comp_id=1&br_id=57 HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     122.176.27.53:56178:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:56178:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     122.176.27.53:56178:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:56178:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT a.id, a.comp_id, a.br_id, a.quest_id, q.quest_name, q.quest_type, c.company_name, b.branch_name, a.created_by, a.created_dt FROM md_quest_assignment a LEFT JOIN md_ds_quest q ON a.quest_id = q.quest_id LEFT JOIN md_company c ON a.comp_id = c.id LEFT JOIN md_branch b ON a.br_id = b.id WHERE 1=1 ORDER BY a.id DESC
+INFO:     122.176.27.53:56178:0 - "GET /v2/admin/quest_assignment_list HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     122.176.27.53:56178:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     122.176.27.53:56178:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     122.176.27.53:56178:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT id,comp_id,branch_name,branch_address,location,contact_person,phone_no,email_id,created_dt,modified_dt FROM md_branch WHERE comp_id=1 ORDER BY created_dt desc
+INFO:     122.176.27.53:56178:0 - "GET /v2/admin/S_Admin/select_outlet?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     122.176.27.53:30630:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     122.176.27.53:30630:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     49.37.36.183:62592:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     49.37.36.183:62592:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+INFO:     110.224.104.29:43854:0 - "OPTIONS /v2/admin/add_coin_rule HTTP/1.1" 200 OK
+INSERT INTO md_ds_coin_rule (rule_name, item_id, coin_value, calculation_type, start_dt, end_dt, created_by, created_dt) VALUES ('Flake Sky', 14, 1, 'PER_QTY', '2026-05-27', '2026-05-27', 'admin', '2026-05-26 19:56:17')
+INFO:     110.224.104.29:43854:0 - "POST /v2/admin/add_coin_rule HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     110.224.104.29:43854:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK
+UPDATE md_ds_coin_rule SET rule_name='Sell Flake Sky', item_id=14, coin_value=1, calculation_type='PER_QTY', start_dt='2026-05-26', end_dt='2026-05-26', modified_by='admin', modified_dt='2026-05-26 19:56:44' WHERE id = 122
+INFO:     110.224.104.29:43854:0 - "POST /v2/admin/add_coin_rule HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     110.224.104.29:43854:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK
+UPDATE md_ds_coin_rule SET rule_name='Sell Flake Sky', item_id=14, coin_value=1, calculation_type='PER_QTY', start_dt='2026-05-27', end_dt='2026-05-27', modified_by='admin', modified_dt='2026-05-26 19:56:52' WHERE id = 123
+INFO:     110.224.104.29:43854:0 - "POST /v2/admin/add_coin_rule HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     110.224.104.29:43854:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK
+INSERT INTO md_ds_coin_rule (rule_name, item_id, coin_value, calculation_type, start_dt, end_dt, created_by, created_dt) VALUES ('Sell Classic Connect', 58, 2, 'PER_QTY', '2026-05-27', '2026-05-27', 'admin', '2026-05-26 19:57:28')
+INFO:     110.224.104.29:43854:0 - "POST /v2/admin/add_coin_rule HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     110.224.104.29:43854:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK
+INSERT INTO md_ds_coin_rule (rule_name, item_id, coin_value, calculation_type, start_dt, end_dt, created_by, created_dt) VALUES ('Bill a Shop', 0, 1, 'UNIQUE_SHOP', '2026-05-27', '2026-05-27', 'admin', '2026-05-26 19:58:18')
+INFO:     110.224.104.29:43854:0 - "POST /v2/admin/add_coin_rule HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     110.224.104.29:43854:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK
+INSERT INTO md_ds_coin_rule (rule_name, item_id, coin_value, calculation_type, start_dt, end_dt, created_by, created_dt) VALUES ('Power Shop', 10, 2, 'POWER_SHOP', '2026-05-27', '2026-05-27', 'admin', '2026-05-26 19:58:44')
+INFO:     110.224.104.29:43854:0 - "POST /v2/admin/add_coin_rule HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     110.224.104.29:43854:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT a.id, a.comp_id, a.br_id, a.quest_id, q.quest_name, q.quest_type, c.company_name, b.branch_name, a.created_by, a.created_dt FROM md_quest_assignment a LEFT JOIN md_ds_quest q ON a.quest_id = q.quest_id LEFT JOIN md_company c ON a.comp_id = c.id LEFT JOIN md_branch b ON a.br_id = b.id WHERE 1=1 ORDER BY a.id DESC
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/quest_assignment_list HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT id,comp_id,branch_name,branch_address,location,contact_person,phone_no,email_id,created_dt,modified_dt FROM md_branch WHERE comp_id=1 ORDER BY created_dt desc
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/S_Admin/select_outlet?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+INFO:     110.224.104.29:42046:0 - "OPTIONS /v2/admin/add_quest HTTP/1.1" 200 OK
+INSERT INTO md_ds_quest (quest_name, quest_type, item_id, target_qty, reward_coins, start_dt, end_dt, created_by, created_dt) VALUES ('Sell 8 Packets of Classic Ice Burst Optima (Longs)', 'ITEMS', 65, 8, NULL, '2026-05-27', '2026-05-27', 'admin', '2026-05-26 20:00:26')
+INFO:     110.224.104.29:42046:0 - "POST /v2/admin/add_quest HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT a.id, a.comp_id, a.br_id, a.quest_id, q.quest_name, q.quest_type, c.company_name, b.branch_name, a.created_by, a.created_dt FROM md_quest_assignment a LEFT JOIN md_ds_quest q ON a.quest_id = q.quest_id LEFT JOIN md_company c ON a.comp_id = c.id LEFT JOIN md_branch b ON a.br_id = b.id WHERE 1=1 ORDER BY a.id DESC
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/quest_assignment_list HTTP/1.1" 200 OK
+hahaha SELECT id,comp_id,branch_name,branch_address,location,contact_person,phone_no,email_id,created_dt,modified_dt FROM md_branch WHERE comp_id=1 ORDER BY created_dt desc
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/S_Admin/select_outlet?comp_id=1 HTTP/1.1" 200 OK
+INFO:     110.224.104.29:42046:0 - "OPTIONS /v2/admin/assign_quest HTTP/1.1" 200 OK
+INSERT INTO md_quest_assignment (comp_id, br_id, quest_id, created_by, created_dt) VALUES (1, 63, 24, 'admin', '2026-05-26 20:00:41')
+INFO:     110.224.104.29:42046:0 - "POST /v2/admin/assign_quest HTTP/1.1" 200 OK
+hahaha SELECT a.id, a.comp_id, a.br_id, a.quest_id, q.quest_name, q.quest_type, c.company_name, b.branch_name, a.created_by, a.created_dt FROM md_quest_assignment a LEFT JOIN md_ds_quest q ON a.quest_id = q.quest_id LEFT JOIN md_company c ON a.comp_id = c.id LEFT JOIN md_branch b ON a.br_id = b.id WHERE 1=1 ORDER BY a.id DESC
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/quest_assignment_list HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT id,comp_id,branch_name,branch_address,location,contact_person,phone_no,email_id,created_dt,modified_dt FROM md_branch WHERE comp_id=1 ORDER BY created_dt desc
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/S_Admin/select_outlet?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT weekday_no, is_working_day FROM md_ds_working_day WHERE comp_id = 1 AND br_id = 63 ORDER BY weekday_no ASC
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/working_day_list?comp_id=1&br_id=63 HTTP/1.1" 200 OK
+INFO:     110.224.104.29:42046:0 - "OPTIONS /v2/admin/add_working_day HTTP/1.1" 200 OK
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 0, 'Y', 'admin', '2026-05-26 20:01:12')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 1, 'Y', 'admin', '2026-05-26 20:01:12')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 2, 'Y', 'admin', '2026-05-26 20:01:12')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 3, 'Y', 'admin', '2026-05-26 20:01:12')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 4, 'Y', 'admin', '2026-05-26 20:01:12')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 5, 'Y', 'admin', '2026-05-26 20:01:12')
+INSERT INTO md_ds_working_day (comp_id, br_id, weekday_no, is_working_day, created_by, created_dt) VALUES (1, 63, 6, 'N', 'admin', '2026-05-26 20:01:12')
+INFO:     110.224.104.29:42046:0 - "POST /v2/admin/add_working_day HTTP/1.1" 200 OK
+hahaha SELECT weekday_no, is_working_day FROM md_ds_working_day WHERE comp_id = 1 AND br_id = 63 ORDER BY weekday_no ASC
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/working_day_list?comp_id=1&br_id=63 HTTP/1.1" 200 OK
+hahaha SELECT streak_day, reward_coins, created_by, created_dt FROM md_ds_streak_config WHERE 1=1 ORDER BY streak_day ASC
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/streak_config_list?t=1779805878291 HTTP/1.1" 200 OK
+INFO:     110.224.104.29:42046:0 - "OPTIONS /v2/admin/add_streak_config HTTP/1.1" 200 OK
+hahaha SELECT id FROM md_ds_streak_config WHERE streak_day = '1' 
+UPDATE md_ds_streak_config SET reward_coins = 10, modified_by = 'admin', modified_dt = '2026-05-26 20:01:24' WHERE streak_day = '1'
+hahaha SELECT id FROM md_ds_streak_config WHERE streak_day = '2' 
+UPDATE md_ds_streak_config SET reward_coins = 20, modified_by = 'admin', modified_dt = '2026-05-26 20:01:24' WHERE streak_day = '2'
+hahaha SELECT id FROM md_ds_streak_config WHERE streak_day = '3' 
+UPDATE md_ds_streak_config SET reward_coins = 30, modified_by = 'admin', modified_dt = '2026-05-26 20:01:24' WHERE streak_day = '3'
+hahaha SELECT id FROM md_ds_streak_config WHERE streak_day = '4' 
+UPDATE md_ds_streak_config SET reward_coins = 40, modified_by = 'admin', modified_dt = '2026-05-26 20:01:24' WHERE streak_day = '4'
+hahaha SELECT id FROM md_ds_streak_config WHERE streak_day = '5' 
+UPDATE md_ds_streak_config SET reward_coins = 50, modified_by = 'admin', modified_dt = '2026-05-26 20:01:24' WHERE streak_day = '5'
+hahaha SELECT id FROM md_ds_streak_config WHERE streak_day = '6' 
+UPDATE md_ds_streak_config SET reward_coins = 60, modified_by = 'admin', modified_dt = '2026-05-26 20:01:24' WHERE streak_day = '6'
+INFO:     110.224.104.29:42046:0 - "POST /v2/admin/add_streak_config HTTP/1.1" 200 OK
+hahaha SELECT streak_day, reward_coins, created_by, created_dt FROM md_ds_streak_config WHERE 1=1 ORDER BY streak_day ASC
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/streak_config_list?t=1779805884117 HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT id,comp_id,branch_name,branch_address,location,contact_person,phone_no,email_id,created_dt,modified_dt FROM md_branch WHERE comp_id=1 ORDER BY created_dt desc
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/S_Admin/select_outlet?comp_id=1 HTTP/1.1" 200 OK
+INFO:     110.224.104.29:42046:0 - "OPTIONS /v2/admin/admin_leaderboard HTTP/1.1" 200 OK
+hahaha SELECT u.user_id, u.user_name, COALESCE(s.total_coins, 0) as total_earned, COALESCE(s.streak_day, 0) as max_streak FROM md_user u LEFT JOIN td_ds_daily_summary s ON u.user_id COLLATE utf8mb4_general_ci = s.user_id COLLATE utf8mb4_general_ci AND s.trn_date = '2026-05-26' WHERE u.comp_id = 1 AND u.br_id = 63 ORDER BY total_earned DESC, u.user_name ASC
+INFO:     110.224.104.29:42046:0 - "POST /v2/admin/admin_leaderboard HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+hahaha SELECT q.quest_id, q.quest_name, q.quest_type, q.item_id, i.item_name, q.target_qty, q.reward_coins, q.start_dt, q.end_dt, q.created_by, q.created_dt FROM md_ds_quest q LEFT JOIN md_items i ON q.item_id = i.id WHERE 1=1 ORDER BY q.quest_id DESC
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/quest_list HTTP/1.1" 200 OK
+hahaha SELECT r.id, r.rule_name, r.calculation_type, r.coin_value, r.item_id, i.item_name, r.start_dt, r.end_dt, r.created_by, r.created_dt FROM md_ds_coin_rule r LEFT JOIN md_items i ON r.item_id = i.id WHERE 1=1 ORDER BY r.id DESC
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/coin_rule_list HTTP/1.1" 200 OK
+hahaha SELECT a.*, b.* FROM md_items a, md_item_rate b WHERE a.id=b.item_id AND a.comp_id = 1 
+INFO:     110.224.104.29:42046:0 - "GET /v2/admin/S_Admin/item_detail?comp_id=1 HTTP/1.1" 200 OK
+INFO:     47.30.239.199:50336:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:38346:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:38346:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:38346:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:35525:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     122.176.27.53:9931:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     122.176.27.53:9931:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:39846:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     106.219.250.42:40452:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK

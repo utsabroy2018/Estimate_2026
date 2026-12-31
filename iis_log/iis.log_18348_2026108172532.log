@@ -1,0 +1,18 @@
+INFO:     Started server process [18748]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:19904 (Press CTRL+C to quit)
+INFO:     162.243.37.24:41584:0 - "GET / HTTP/1.1" 200 OK
+INFO:     162.243.37.24:41584:0 - "POST /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.1" 404 Not Found
+INFO:     162.243.37.24:41584:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     162.243.37.24:41584:0 - "GET /vendor/laravel-filemanager/js/script.js HTTP/1.1" 404 Not Found
+INFO:     162.243.37.24:41584:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     162.243.37.24:41584:0 - "GET /debug/default/index HTTP/1.1" 404 Not Found
+INFO:     162.243.37.24:41584:0 - "GET /wordpress HTTP/1.1" 404 Not Found
+INFO:     162.243.37.24:41584:0 - "GET /wp HTTP/1.1" 404 Not Found
+INFO:     162.243.37.24:41584:0 - "GET /blog HTTP/1.1" 404 Not Found
+INFO:     162.243.37.24:41584:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     162.243.37.24:41584:0 - "GET /new HTTP/1.1" 404 Not Found
+INFO:     162.243.37.24:41584:0 - "GET /demo HTTP/1.1" 404 Not Found
+INFO:     162.243.37.24:41584:0 - "GET /public/vendor/laravel-filemanager/js/script.js HTTP/1.1" 404 Not Found
+INFO:     162.243.37.24:41584:0 - "GET /_ignition/execute-solution HTTP/1.1" 404 Not Found

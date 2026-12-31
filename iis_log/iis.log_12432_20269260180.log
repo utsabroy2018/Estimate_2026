@@ -1,0 +1,8 @@
+INFO:     Started server process [15776]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:4534 (Press CTRL+C to quit)
+INFO:     93.123.109.101:24108:0 - "GET / HTTP/1.1" 200 OK
+INFO:     93.123.109.101:21068:0 - "GET / HTTP/1.1" 200 OK
+INFO:     93.123.109.101:24112:0 - "GET /rest/api/1.0/application-properties HTTP/1.1" 404 Not Found
+INFO:     93.123.109.101:24124:0 - "GET /.git/HEAD HTTP/1.1" 404 Not Found

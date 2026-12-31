@@ -1,0 +1,29 @@
+INFO:     Started server process [14380]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:1401 (Press CTRL+C to quit)
+INFO:     137.184.184.112:52154:0 - "GET / HTTP/1.1" 200 OK
+INFO:     137.184.184.112:45844:0 - "GET / HTTP/1.1" 200 OK
+INFO:     137.184.184.112:49762:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     42.110.173.72:2697:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     42.110.173.72:2697:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK

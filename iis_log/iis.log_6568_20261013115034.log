@@ -1,0 +1,146 @@
+INFO:     Started server process [14540]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:21514 (Press CTRL+C to quit)
+INFO:     20.211.27.190:36963:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     42.108.80.121:2498:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.80.121:2498:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.108.80.121:2498:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     42.108.80.121:2498:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.80.121:2498:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     20.211.27.190:36963:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /red.php HTTP/1.1" 404 Not Found
+INFO:     42.108.80.121:2498:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.80.121:2498:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.80.121:2498:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.108.80.121:2498:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.80.121:2498:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.80.121:2498:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     20.211.27.190:36963:0 - "GET /av.php HTTP/1.1" 404 Not Found
+INFO:     42.108.80.121:2498:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.80.121:2498:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.80.121:2498:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     42.108.80.121:2498:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     20.211.27.190:36963:0 - "GET /b8.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /wp-content/admin.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /chosen.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /ass.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /wp-css.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /img.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /1.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /txets.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /images.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /dairg.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /choco.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /sf.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /dex.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /wp-admin/js/index.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /wt.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /3PJcpMFsD8B.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /wp_blog_footer.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /w.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /dehnl.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /CAE-2.5.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /BDKR28WP.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /wk/index.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /media.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /radio.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /go.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /aa.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /xie.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /wmore1.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /coffexiumimage.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /marr.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /wp-access.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /robot.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /photo.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /ops.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /ws.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /4PJcpMFsD8B.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /css.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /wp-manager.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /v4on3fxtoo5z5cq0yCdefault.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /xiugai.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /sxxb.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /classwithtostring.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /key.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /mac.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /abcd.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /aaa.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /log.php HTTP/1.1" 404 Not Found
+INFO:     42.108.80.121:2498:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     20.211.27.190:36963:0 - "GET /wp-the.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /baba.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /0.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /pJPoKA.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /wp-login.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /wsd.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /dronishness.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /wp.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /sb.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /or.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /baru.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /a.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /m.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /adminfuns.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /ms-edit.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /wpxml.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /bthil.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /file.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /as.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /new.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /inputs.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /one.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /222.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /tool.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /az.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /133.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /wp-filemannger.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /pfm.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /well.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /a3ampzmbipnkpxeqhqpsanCdefault.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /ccc.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /memberfuns.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /cdc.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /f35.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /c.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /adminan.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /fling.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /ty.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /df.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /av.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /edit.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /11.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /edit.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /robots.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /k.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /blurbs.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /min.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /100.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /kir.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /term.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /f35.update.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /wp-blog-header.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /felnggg.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /reop3.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /CAE-2.5.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /js.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /echkm.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /biufile.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /yawa.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /sym.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /mh.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /cycfruf.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /gecko.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /8.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /amax.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /cilus.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /reviall.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /666.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /xkSudf.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /wp-includes/ID3/about.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /samll.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /ohct.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /kj.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /users.php HTTP/1.1" 404 Not Found
+INFO:     20.211.27.190:36963:0 - "GET /cabs.php HTTP/1.1" 404 Not Found

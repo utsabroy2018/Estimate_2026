@@ -1,0 +1,5 @@
+INFO:     Started server process [4632]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:4291 (Press CTRL+C to quit)
+INFO:     34.46.170.196:59636:0 - "GET /openid_connect/cpanelid HTTP/1.1" 404 Not Found

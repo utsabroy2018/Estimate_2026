@@ -1,0 +1,5 @@
+INFO:     Started server process [8440]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:11255 (Press CTRL+C to quit)
+INFO:     20.220.161.127:49332:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found

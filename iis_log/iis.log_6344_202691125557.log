@@ -1,0 +1,27 @@
+INFO:     Started server process [1848]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:13439 (Press CTRL+C to quit)
+INFO:     66.132.195.51:39900:0 - "GET / HTTP/1.1" 200 OK
+INFO:     66.132.195.51:32948:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     66.132.195.51:56464:0 - "POST /mcp HTTP/1.1" 404 Not Found
+INFO:     66.132.195.51:35420:0 - "POST /jsonrpc HTTP/1.1" 404 Not Found
+INFO:     66.132.195.51:44412:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     66.132.172.133:22122:0 - "GET / HTTP/1.1" 200 OK
+INFO:     66.132.172.133:64994:0 - "POST /mcp HTTP/1.1" 404 Not Found
+INFO:     66.132.172.133:1026:0 - "POST /jsonrpc HTTP/1.1" 404 Not Found
+INFO:     66.132.172.133:1042:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     42.105.142.234:7705:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.234:7705:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.105.142.234:7705:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.234:7705:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.105.142.234:7705:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.105.142.234:7705:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.105.142.234:7705:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.234:7705:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.234:7705:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.105.142.234:7705:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.105.142.234:7705:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.105.142.234:7705:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.105.142.234:7705:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.105.142.234:7705:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK

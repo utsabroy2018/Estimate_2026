@@ -1,0 +1,14 @@
+INFO:     Started server process [7820]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:19044 (Press CTRL+C to quit)
+INFO:     106.63.26.131:11508:0 - "GET / HTTP/1.1" 200 OK
+INFO:     106.63.26.132:44650:0 - "GET / HTTP/1.1" 200 OK
+INFO:     106.63.26.8:56950:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     106.63.26.14:54775:0 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     106.63.26.147:26560:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     106.63.26.15:51290:0 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     106.63.26.15:51317:0 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     106.63.26.13:65348:0 - "GET /mcp-sse HTTP/1.1" 404 Not Found
+INFO:     106.63.26.14:56410:0 - "GET / HTTP/1.1" 200 OK
+INFO:     106.63.26.21:23128:0 - "GET / HTTP/1.1" 200 OK

@@ -1,0 +1,23 @@
+INFO:     Started server process [8032]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:12049 (Press CTRL+C to quit)
+INFO:     106.196.1.189:57916:0 - "OPTIONS /v2/admin/unit_list HTTP/1.1" 200 OK
+INFO:     106.196.1.189:57916:0 - "OPTIONS /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     106.196.1.189:57916:0 - "OPTIONS /v2/admin/item_details HTTP/1.1" 200 OK
+INFO:     106.196.1.189:57916:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     106.196.1.189:57916:0 - "OPTIONS /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     106.196.1.189:57916:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     106.196.1.189:57916:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     106.196.1.189:57916:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.196.1.189:57916:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     106.196.1.189:57916:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     106.196.1.189:57916:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     106.196.1.189:57916:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK

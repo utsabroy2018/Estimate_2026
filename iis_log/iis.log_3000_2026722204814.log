@@ -1,0 +1,32 @@
+INFO:     Started server process [5972]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:6788 (Press CTRL+C to quit)
+INFO:     20.220.225.223:55746:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /b3.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /help1.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /ww.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /bthil.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /fpwch.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /new.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /num.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /403.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /afodf.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /csa.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /ee.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /xyn.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /file1.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /red.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /link.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /wp-wpbak.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /nux.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /wp-Blogs.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /ingfo.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /sixxis.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /bsend.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /cddlr.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /celjc.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /byp7.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /prosell2.php HTTP/1.1" 404 Not Found
+INFO:     20.220.225.223:55746:0 - "GET /pros.php HTTP/1.1" 404 Not Found

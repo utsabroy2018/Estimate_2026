@@ -1,0 +1,6 @@
+INFO:     Started server process [7300]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:20926 (Press CTRL+C to quit)
+INFO:     158.178.232.154:59278:0 - "GET /file-manager/initialize HTTP/1.1" 404 Not Found
+INFO:     158.178.232.154:59468:0 - "GET /file-manager/initialize HTTP/1.1" 404 Not Found

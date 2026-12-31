@@ -1,0 +1,9 @@
+INFO:     Started server process [5772]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:22001 (Press CTRL+C to quit)
+INFO:     104.196.175.107:43638:0 - "GET /storage/logs/laravel.log HTTP/1.1" 404 Not Found
+INFO:     104.196.175.107:43676:0 - "GET /wp-config.php~ HTTP/1.1" 404 Not Found
+INFO:     104.196.175.107:43654:0 - "GET /crusader-404-probe HTTP/1.1" 404 Not Found
+INFO:     104.196.175.107:43618:0 - "GET /wp-config.php.bak HTTP/1.1" 404 Not Found
+INFO:     104.196.175.107:43702:0 - "GET /.env.prod HTTP/1.1" 404 Not Found

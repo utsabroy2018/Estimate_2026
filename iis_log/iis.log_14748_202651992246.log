@@ -1,0 +1,11 @@
+INFO:     Started server process [14928]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:1375 (Press CTRL+C to quit)
+INFO:     106.196.6.193:42590:0 - "OPTIONS /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     106.196.6.193:42590:0 - "OPTIONS /v2/admin/unit_list HTTP/1.1" 200 OK
+INFO:     106.196.6.193:42590:0 - "OPTIONS /v2/admin/item_details HTTP/1.1" 200 OK
+INFO:     106.196.6.193:42590:0 - "OPTIONS /v2/admin/category_list HTTP/1.1" 200 OK
+INFO:     106.196.6.193:42590:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     106.196.6.193:42590:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK

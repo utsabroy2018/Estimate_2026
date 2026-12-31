@@ -1,0 +1,26 @@
+INFO:     Started server process [19816]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:32981 (Press CTRL+C to quit)
+INFO:     100.24.96.96:62700:0 - "GET /.well-known/agentcensus-control-probe-should-404.json HTTP/1.1" 404 Not Found
+INFO:     100.24.96.96:51816:0 - "GET /llms.txt HTTP/1.1" 404 Not Found
+INFO:     44.217.127.22:50835:0 - "GET /llms-full.txt HTTP/1.1" 404 Not Found
+INFO:     44.217.127.22:10969:0 - "GET /agents.txt HTTP/1.1" 404 Not Found
+INFO:     44.217.127.22:63279:0 - "GET /mcp HTTP/1.1" 404 Not Found
+INFO:     100.24.96.96:54478:0 - "GET /.well-known/agents-index.json HTTP/1.1" 404 Not Found
+INFO:     44.217.127.22:57115:0 - "GET /.well-known/ai-catalog.json HTTP/1.1" 404 Not Found
+INFO:     100.24.96.96:50516:0 - "GET /.well-known/ard.json HTTP/1.1" 404 Not Found
+INFO:     44.217.127.22:49853:0 - "GET /.well-known/agent.json HTTP/1.1" 404 Not Found
+INFO:     100.24.96.96:31135:0 - "GET /.well-known/agents.json HTTP/1.1" 404 Not Found
+C:\estimate\backend\web\env\Lib\site-packages\pydantic\json_schema.py:2442: PydanticJsonSchemaWarning: Default value <function File at 0x00000141D72DD760> is not JSON serializable; excluding default from JSON schema [non-serializable-default]
+  warnings.warn(message, PydanticJsonSchemaWarning)
+C:\estimate\backend\web\env\Lib\site-packages\fastapi\openapi\utils.py:242: UserWarning: Duplicate Operation ID active_inactive_user_v2_admin_S_Admin_active_inactive_user_post for function active_inactive_user at C:\estimate\backend\web\V2\admin\superadmin.py
+  warnings.warn(message, stacklevel=1)
+INFO:     44.217.127.22:36992:0 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     44.217.127.22:5038:0 - "GET /.well-known/did.json HTTP/1.1" 404 Not Found
+INFO:     100.24.96.96:32199:0 - "GET /.well-known/mcp.json HTTP/1.1" 404 Not Found
+INFO:     100.24.96.96:8770:0 - "GET /.well-known/mcp-server HTTP/1.1" 404 Not Found
+INFO:     100.24.96.96:23508:0 - "GET /.well-known/mcp/server-card.json HTTP/1.1" 404 Not Found
+INFO:     44.217.127.22:57829:0 - "GET /.well-known/agent-card.json HTTP/1.1" 404 Not Found
+INFO:     100.24.96.96:55366:0 - "GET /.well-known/api-catalog HTTP/1.1" 404 Not Found
+INFO:     100.24.96.96:27989:0 - "GET /.well-known/oauth-protected-resource HTTP/1.1" 404 Not Found

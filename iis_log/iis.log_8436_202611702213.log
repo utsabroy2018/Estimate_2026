@@ -1,0 +1,87 @@
+INFO:     Started server process [19172]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:26246 (Press CTRL+C to quit)
+INFO:     66.132.159.121:21308:0 - "GET / HTTP/1.1" 200 OK
+INFO:     66.132.159.121:34046:0 - "POST /mcp HTTP/1.1" 404 Not Found
+INFO:     66.132.159.121:40440:0 - "POST /jsonrpc HTTP/1.1" 404 Not Found
+INFO:     66.132.159.121:40476:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     66.132.195.88:26842:0 - "GET / HTTP/1.1" 200 OK
+INFO:     66.132.195.88:46026:0 - "POST /mcp HTTP/1.1" 404 Not Found
+INFO:     66.132.195.88:20448:0 - "POST /jsonrpc HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:42312:0 - "GET / HTTP/1.1" 200 OK
+INFO:     143.110.217.244:48390:0 - "GET / HTTP/1.1" 200 OK
+INFO:     207.154.212.47:59848:0 - "GET /console/ HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:48406:0 - "GET /console/ HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:59864:0 - "GET /server HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:48410:0 - "GET /server HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:59866:0 - "POST /_layouts/15/ToolPane.aspx?DisplayMode=Edit&a=/ToolPane.aspx HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:59872:0 - "POST /_layouts/15/toolpane.aspx/lkx?DisplayMode=Edit&VMDbnx=/ToolPane.aspx HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:48420:0 - "POST /_layouts/15/ToolPane.aspx?DisplayMode=Edit&a=/ToolPane.aspx HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:59888:0 - "GET /_layouts/15/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:48430:0 - "POST /_layouts/15/toolpane.aspx/lkx?DisplayMode=Edit&VMDbnx=/ToolPane.aspx HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:59892:0 - "GET /_layouts/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:59906:0 - "GET /_layouts/15/spinstaller.aspx HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:59918:0 - "GET /_layouts/15/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:48436:0 - "GET /_layouts/15/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:59928:0 - "GET /server-status HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:48440:0 - "GET /_layouts/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:59940:0 - "GET /about HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:51628:0 - "GET /_layouts/15/spinstaller.aspx HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:51632:0 - "GET /_layouts/15/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:51644:0 - "GET /server-status HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:59956:0 - "GET /login.action HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:51646:0 - "GET /about HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:59964:0 - "GET / HTTP/1.1" 200 OK
+INFO:     207.154.212.47:43238:0 - "GET /___proxy_subdomain_whm/login HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:43246:0 - "GET /___proxy_subdomain_cpanel HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:51656:0 - "GET /login.action HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:43250:0 - "GET /v2/_catalog HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:51670:0 - "GET / HTTP/1.1" 200 OK
+INFO:     207.154.212.47:43258:0 - "GET /.DS_Store HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:51674:0 - "GET /___proxy_subdomain_whm/login HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:51686:0 - "GET /___proxy_subdomain_cpanel HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:43270:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:51698:0 - "GET /v2/_catalog HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:55996:0 - "GET /.DS_Store HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:43272:0 - "GET /ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:56008:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:43278:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:56022:0 - "GET /ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:43288:0 - "POST /graphql HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:51750:0 - "POST /api HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:51758:0 - "POST /api/graphql HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:56024:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:51772:0 - "POST /graphql/api HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:51788:0 - "POST /api/gql HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:56034:0 - "POST /graphql HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:56040:0 - "POST /api HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:51802:0 - "GET /s/836313e28383e2033313e28393/_/%3B/META-INF/maven/com.atlassian.jira/jira-webapp-dist/pom.properties HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:56046:0 - "POST /api/graphql HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:51806:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:56058:0 - "POST /graphql/api HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:56064:0 - "POST /api/gql HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:51808:0 - "GET /telescope/requests HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:51822:0 - "POST /php-cgi/php-cgi.exe?%ADd+cgi.force_redirect%3D0+%ADd+disable_functions%3D""+%ADd+allow_url_include%3D1+%ADd+auto_prepend_file%3Dphp://input HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:57152:0 - "GET /s/836313e28383e2033313e28393/_/%3B/META-INF/maven/com.atlassian.jira/jira-webapp-dist/pom.properties HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:51832:0 - "GET /info.php HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:57158:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:51836:0 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:51844:0 - "GET /actuator/env HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:57168:0 - "GET /telescope/requests HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:57184:0 - "POST /php-cgi/php-cgi.exe?%ADd+cgi.force_redirect%3D0+%ADd+disable_functions%3D""+%ADd+allow_url_include%3D1+%ADd+auto_prepend_file%3Dphp://input HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:51058:0 - "GET /trace.axd HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:57198:0 - "GET /info.php HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:51068:0 - "GET /%40vite/env HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:57200:0 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:51074:0 - "GET /.vscode/sftp.json HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:57212:0 - "GET /actuator/env HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:51076:0 - "OPTIONS / HTTP/1.1" 405 Method Not Allowed
+INFO:     207.154.212.47:51078:0 - "GET /?rest_route=/wp/v2/users/ HTTP/1.1" 200 OK
+INFO:     143.110.217.244:57220:0 - "GET /trace.axd HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:57230:0 - "GET /%40vite/env HTTP/1.1" 404 Not Found
+INFO:     207.154.212.47:51082:0 - "GET /debug/default/view?panel=config HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:49482:0 - "GET /.vscode/sftp.json HTTP/1.1" 404 Not Found
+INFO:     143.110.217.244:49490:0 - "OPTIONS / HTTP/1.1" 405 Method Not Allowed
+INFO:     143.110.217.244:49494:0 - "GET /?rest_route=/wp/v2/users/ HTTP/1.1" 200 OK
+INFO:     143.110.217.244:49508:0 - "GET /debug/default/view?panel=config HTTP/1.1" 404 Not Found

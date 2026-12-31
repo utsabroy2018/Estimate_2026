@@ -1,0 +1,74 @@
+INFO:     Started server process [4712]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:27410 (Press CTRL+C to quit)
+INFO:     49.37.36.195:56105:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     49.37.36.195:56105:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     49.37.36.195:56105:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     49.37.36.195:56105:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     49.37.36.195:56105:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     49.37.36.195:56105:0 - "OPTIONS /v2/admin/pio_report HTTP/1.1" 200 OK
+SELECT b.id as store_id,b.branch_name as store_name,t.trn_date,t.created_by as user_id,n.user_name,rt.price,rt.mrp,c.category_name,s.receipt_no as invoice_no,s.item_id,IF(t.pay_mode='C','Cash',IF(t.pay_mode='U','UPI',IF(t.pay_mode='D','Card','Credit'))) pay_mode,i.item_name,(s.qty * rt.price)net_amt,t.trn_date,s.qty from md_branch b,md_item_rate rt,td_item_sale s,md_items i,td_receipt t,md_category c,md_user n where s.br_id=b.id and s.item_id=i.id and s.receipt_no=t.receipt_no and i.catg_id=c.sl_no and n.user_id=t.created_by and rt.item_id=i.id and t.comp_id = 1 and t.trn_date BETWEEN '2026-05-04' and '2026-05-04' and s.receipt_no In (select receipt_no from td_item_sale where cancel_flag = 0) order by t.trn_date,b.id
+INFO:     49.37.36.195:56105:0 - "POST /v2/admin/pio_report HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     49.37.36.195:56105:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     49.37.36.195:56105:0 - "OPTIONS /v2/admin/productwise_report HTTP/1.1" 200 OK
+hahaha SELECT b.item_name,a.item_id,'Pc' unit_name,SUM(a.qty)as tot_item_qty,c.price as unit_price,sum(a.price*a.qty)as tot_item_price,catg.category_name, max(a.trn_date) to_dt,min(a.trn_date) from_dt, concat(min(a.trn_date),' - ',max(a.trn_date)) as range_dt FROM td_item_sale a, md_items b, md_item_rate c,md_category catg WHERE b.catg_id=catg.sl_no and a.item_id = b.id and a.item_id=c.item_id and a.comp_id = 1 and a.trn_date BETWEEN '2026-05-04' and '2026-05-04' and a.cancel_flag = 0 group by b.item_name,a.item_id,c.price,catg.category_name
+{'suc': 1, 'msg': [{'item_name': 'Silk Cut Blue Spl DSFT ', 'item_id': 1, 'unit_name': 'Pc', 'tot_item_qty': Decimal('36'), 'unit_price': Decimal('55.00'), 'tot_item_price': Decimal('1980.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'GF Super Star 60 ', 'item_id': 2, 'unit_name': 'Pc', 'tot_item_qty': Decimal('108'), 'unit_price': Decimal('64.50'), 'tot_item_price': Decimal('6966.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'Silk Cut Spl DSFT ', 'item_id': 3, 'unit_name': 'Pc', 'tot_item_qty': Decimal('20'), 'unit_price': Decimal('64.50'), 'tot_item_price': Decimal('1290.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'Flake Spl DSFT ', 'item_id': 4, 'unit_name': 'Pc', 'tot_item_qty': Decimal('42'), 'unit_price': Decimal('72.00'), 'tot_item_price': Decimal('3024.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'GF Premium', 'item_id': 15, 'unit_name': 'Pc', 'tot_item_qty': Decimal('52'), 'unit_price': Decimal('105.00'), 'tot_item_price': Decimal('5460.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'Navy Cut RSFT ', 'item_id': 16, 'unit_name': 'Pc', 'tot_item_qty': Decimal('35'), 'unit_price': Decimal('91.00'), 'tot_item_price': Decimal('3185.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'GF Indie Mint ', 'item_id': 17, 'unit_name': 'Pc', 'tot_item_qty': Decimal('20'), 'unit_price': Decimal('105.00'), 'tot_item_price': Decimal('2100.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'Navy Cut 10', 'item_id': 19, 'unit_name': 'Pc', 'tot_item_qty': Decimal('13'), 'unit_price': Decimal('129.00'), 'tot_item_price': Decimal('1677.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'Gold Flake Kings Blue Longs ', 'item_id': 25, 'unit_name': 'Pc', 'tot_item_qty': Decimal('8'), 'unit_price': Decimal('162.00'), 'tot_item_price': Decimal('1296.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'Classic RT 20', 'item_id': 28, 'unit_name': 'Pc', 'tot_item_qty': Decimal('4'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('1776.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'Classic Ice Burst 20', 'item_id': 31, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('888.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'Classic Ice Burst 10', 'item_id': 32, 'unit_name': 'Pc', 'tot_item_qty': Decimal('4'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('888.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'Classic Double Burst 10', 'item_id': 34, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('444.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'Classic RefT 10', 'item_id': 37, 'unit_name': 'Pc', 'tot_item_qty': Decimal('4'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('888.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'Classic BT 10', 'item_id': 39, 'unit_name': 'Pc', 'tot_item_qty': Decimal('7'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('1554.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'Classic Verve ', 'item_id': 42, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('288.00'), 'tot_item_price': Decimal('1440.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'GFK Red 20', 'item_id': 45, 'unit_name': 'Pc', 'tot_item_qty': Decimal('1'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('444.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'GFK Blue 20', 'item_id': 46, 'unit_name': 'Pc', 'tot_item_qty': Decimal('4'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('1776.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'GFK Blue 10', 'item_id': 47, 'unit_name': 'Pc', 'tot_item_qty': Decimal('9'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('1998.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}, {'item_name': 'Classic Connect ', 'item_id': 58, 'unit_name': 'Pc', 'tot_item_qty': Decimal('6'), 'unit_price': Decimal('360.00'), 'tot_item_price': Decimal('2160.00'), 'category_name': 'PKSFT', 'to_dt': datetime.date(2026, 5, 4), 'from_dt': datetime.date(2026, 5, 4), 'range_dt': '2026-05-04 - 2026-05-04'}]}
+INFO:     49.37.36.195:56105:0 - "POST /v2/admin/productwise_report HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     49.37.36.195:56105:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     49.37.36.195:56105:0 - "OPTIONS /v2/admin/employeewise_report HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-05-04' and '2026-05-04' 
+    and a.pay_mode in ('C','U')
+    and b.receipt_no In (select receipt_no from td_item_sale where cancel_flag = 0) 
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-05-04' and '2026-05-04' 
+    and a.pay_mode = 'R'
+    and b.receipt_no In (select receipt_no from td_item_sale where cancel_flag = 0) 
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     49.37.36.195:56105:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK

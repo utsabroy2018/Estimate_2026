@@ -1,0 +1,31 @@
+INFO:     Started server process [16716]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:16394 (Press CTRL+C to quit)
+hahaha SELECT 
+            a.item_id,
+            b.item_name,
+            b.sticks_per_packet,
+            a.prev_closing_packet,
+            a.prev_closing_total_sticks,
+            a.issued_packet,
+            a.issued_total_sticks,
+            a.billed_packet,
+            a.billed_total_sticks,
+            a.returned_packet,
+            a.returned_total_sticks,
+            a.opening_packet,
+            a.opening_total_sticks,
+            a.closing_packet,
+            a.closing_total_sticks,
+            u.user_name,
+            u.user_id
+         FROM 
+            td_ds_daily_inventory a
+            JOIN md_user u on u.user_id = a.user_id
+            JOIN md_items b ON a.item_id = b.id
+         WHERE 
+            u.br_id = '63'
+            AND a.date = '2026-06-04'
+         
+INFO:     122.176.27.53:39191:0 - "GET /v2/admin/stock/daily-summary?br_id=63&date=2026-06-04 HTTP/1.1" 200 OK

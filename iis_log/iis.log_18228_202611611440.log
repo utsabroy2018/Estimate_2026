@@ -1,0 +1,117 @@
+INFO:     Started server process [13844]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8757 (Press CTRL+C to quit)
+INFO:     202.8.113.202:50776:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     202.8.113.202:50776:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     202.8.113.202:50776:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     42.110.171.188:10322:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     202.8.113.202:60343:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     202.8.113.202:60343:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     202.8.113.202:60343:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     202.8.113.202:60343:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     202.8.113.202:60343:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     202.8.113.202:60343:0 - "OPTIONS /v2/admin/employeewise_report HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-11-01' and '2026-11-05' 
+    and a.br_id = 53
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 53
+    and a.trn_date BETWEEN '2026-11-01' and '2026-11-05' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     202.8.113.202:60343:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK

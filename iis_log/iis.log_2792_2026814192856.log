@@ -1,0 +1,33 @@
+INFO:     Started server process [17424]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:25314 (Press CTRL+C to quit)
+INFO:     20.220.217.108:13825:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /aa.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /av.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /media.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /images.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /admin.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /222.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /mac.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /ops.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /8.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /biufile.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /coffexium.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /1.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /coffee.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /classwithtostring.php?p= HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /wp-ws68.php?p= HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /yj09.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /scxy.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /3PJcpMFsD8B.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /BDKR28WP.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /4PJcpMFsD8B.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /1xmomo.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /blurbs.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /bajah.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /domvf.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /fpwch.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /sf.php HTTP/1.1" 404 Not Found
+INFO:     20.220.217.108:13825:0 - "GET /xx.php HTTP/1.1" 404 Not Found

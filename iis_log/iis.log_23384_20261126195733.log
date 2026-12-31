@@ -1,0 +1,6 @@
+INFO:     Started server process [6236]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:13981 (Press CTRL+C to quit)
+INFO:     34.70.52.231:61646:0 - "GET /media/system/js/core.js HTTP/1.1" 404 Not Found
+INFO:     34.70.52.231:52310:0 - "GET /wp-includes/js/jquery/jquery.js HTTP/1.1" 404 Not Found

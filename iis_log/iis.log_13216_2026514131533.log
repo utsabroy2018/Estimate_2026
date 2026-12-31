@@ -1,0 +1,10 @@
+INFO:     Started server process [12736]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:12511 (Press CTRL+C to quit)
+INFO:     42.108.83.10:26063:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     49.37.36.195:49839:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     49.37.36.195:49839:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     49.37.36.195:49839:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK

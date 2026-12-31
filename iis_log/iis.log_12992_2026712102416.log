@@ -1,0 +1,64 @@
+INFO:     Started server process [3632]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:12191 (Press CTRL+C to quit)
+INFO:     104.28.211.187:16664:0 - "GET / HTTP/1.1" 200 OK
+INFO:     104.28.211.187:16664:0 - "GET /z9x8c7v6b5-debug-trigger-estimateapi.opentech4u.co.in HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /api/config HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /settings.json HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /api/v1/settings HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /env.js HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /wp-json HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /rclone.conf HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /firebase-config.json HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /__/firebase/init.json HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /api/settings HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /config.js HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "POST /graphql HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /runtime-config.js HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /api/openapi.json HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /api/env HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /api/v2/config HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /manifest.webmanifest HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /api/account HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /api/health HTTP/1.1" 404 Not Found
+C:\estimate\backend\web\env\Lib\site-packages\pydantic\json_schema.py:2442: PydanticJsonSchemaWarning: Default value <function File at 0x0000019DAF9BD760> is not JSON serializable; excluding default from JSON schema [non-serializable-default]
+  warnings.warn(message, PydanticJsonSchemaWarning)
+C:\estimate\backend\web\env\Lib\site-packages\fastapi\openapi\utils.py:242: UserWarning: Duplicate Operation ID active_inactive_user_v2_admin_S_Admin_active_inactive_user_post for function active_inactive_user at C:\estimate\backend\web\V2\admin\superadmin.py
+  warnings.warn(message, stacklevel=1)
+INFO:     104.28.211.187:16664:0 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     104.28.211.187:16664:0 - "GET /api/v2/settings HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /api/v1/config HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /env.json HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "POST /api/graphql HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /health HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /.well-known/jwks.json HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /app-config.json HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "POST /v1/graphql HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /actuator HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /api/graphql HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /actuator/configprops HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /graphql/console HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /graphql HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /v1/graphql HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /api/v1/env HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /sw.js HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /ngsw.json HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /swagger.json HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /service-worker.js HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /__env.js HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /i.php HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /app_dev.php HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /_ignition/health-check HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /_profiler/open HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /pi.php HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /phpinfo.php HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /test.php HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /_profiler/latest HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /info.php HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /app_dev.php/_profiler HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /actuator/mappings HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /telescope/requests HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /nginx_status HTTP/1.1" 404 Not Found
+INFO:     104.28.211.187:16664:0 - "GET /server-info HTTP/1.1" 404 Not Found

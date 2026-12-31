@@ -1,0 +1,24 @@
+INFO:     Started server process [18712]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:14798 (Press CTRL+C to quit)
+INFO:     20.204.42.136:45151:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /wpxml.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /cns.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /wp-content/about.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /w1px.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /ded.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /zoo2.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /un.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /a11.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /ebkid.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /resp.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /cae2.3.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /bgmlktrf.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /pep.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /wo.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /gix.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /faze.php HTTP/1.1" 404 Not Found
+INFO:     20.204.42.136:45151:0 - "GET /n30n.php HTTP/1.1" 404 Not Found
+INFO:     205.210.31.41:59578:0 - "GET / HTTP/1.1" 200 OK

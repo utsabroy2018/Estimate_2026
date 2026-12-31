@@ -1,0 +1,38 @@
+INFO:     Started server process [16976]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8259 (Press CTRL+C to quit)
+INFO:     195.178.110.72:57664:0 - "GET / HTTP/1.1" 200 OK
+INFO:     195.178.110.72:57702:0 - "GET /wp-login.php HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:57712:0 - "GET /wp-json/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:57716:0 - "GET / HTTP/1.1" 200 OK
+INFO:     195.178.110.72:57720:0 - "GET /blog/wp-login.php HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:57734:0 - "GET /blog/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:57746:0 - "GET /blog/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:57758:0 - "GET /wordpress/wp-login.php HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:3492:0 - "GET /wordpress/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:3508:0 - "GET /wordpress/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:3524:0 - "GET /wp/wp-login.php HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:3532:0 - "GET /wp/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:3538:0 - "GET /wp/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:3550:0 - "GET /cms/wp-login.php HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:3566:0 - "GET /cms/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:3582:0 - "GET /cms/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:3588:0 - "GET /site/wp-login.php HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:38560:0 - "GET /site/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:38572:0 - "GET /site/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:38586:0 - "GET /main/wp-login.php HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:38590:0 - "GET /main/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:38602:0 - "GET /main/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:38612:0 - "GET /new/wp-login.php HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:38616:0 - "GET /new/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:38622:0 - "GET /new/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:21602:0 - "GET /wp-login.php HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:21614:0 - "GET /wp-json/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:44512:0 - "GET / HTTP/1.1" 200 OK
+INFO:     195.178.110.72:44526:0 - "GET /blog/wp-login.php HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:44532:0 - "GET /blog/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:44544:0 - "GET /blog/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:44550:0 - "GET /wordpress/wp-login.php HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:44564:0 - "GET /wordpress/wp-json/ HTTP/1.1" 404 Not Found
+INFO:     195.178.110.72:44568:0 - "GET /wordpress/ HTTP/1.1" 404 Not Found

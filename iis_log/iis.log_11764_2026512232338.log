@@ -1,0 +1,22 @@
+INFO:     Started server process [10664]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:26115 (Press CTRL+C to quit)
+INFO:     208.84.102.199:22804:0 - "GET / HTTP/1.1" 200 OK
+INFO:     208.84.102.199:51688:0 - "GET / HTTP/1.1" 200 OK
+INFO:     208.84.102.199:51688:0 - "GET /secrets.json HTTP/1.1" 404 Not Found
+INFO:     208.84.102.199:51688:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     208.84.102.199:51688:0 - "GET /.env.local HTTP/1.1" 404 Not Found
+INFO:     208.84.102.199:10922:0 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     208.84.102.199:10946:0 - "GET /app/.env HTTP/1.1" 404 Not Found
+INFO:     208.84.102.199:11012:0 - "GET /serviceAccountKey.json HTTP/1.1" 404 Not Found
+INFO:     208.84.102.199:10930:0 - "GET /api/.env HTTP/1.1" 404 Not Found
+INFO:     208.84.102.199:10982:0 - "GET /.aws/credentials HTTP/1.1" 404 Not Found
+INFO:     208.84.102.199:10966:0 - "GET /backend/.env HTTP/1.1" 404 Not Found
+INFO:     208.84.102.199:10964:0 - "GET /credentials.json HTTP/1.1" 404 Not Found
+INFO:     208.84.102.199:51688:0 - "GET / HTTP/1.1" 200 OK
+INFO:     208.84.102.199:51688:0 - "GET /appsettings.Production.json HTTP/1.1" 404 Not Found
+INFO:     208.84.102.199:10948:0 - "GET /appsettings.json HTTP/1.1" 404 Not Found
+INFO:     208.84.102.199:10996:0 - "GET /appsettings.Development.json HTTP/1.1" 404 Not Found
+INFO:     208.84.102.199:10996:0 - "GET / HTTP/1.1" 200 OK
+INFO:     83.140.244.254:47481:0 - "GET / HTTP/1.1" 200 OK

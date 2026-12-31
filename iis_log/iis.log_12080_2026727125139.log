@@ -1,0 +1,34 @@
+INFO:     Started server process [16632]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:13419 (Press CTRL+C to quit)
+INFO:     42.110.172.38:7101:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     42.110.172.38:7101:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     178.63.73.169:57508:0 - "GET / HTTP/1.1" 200 OK
+INFO:     34.96.39.68:3770:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     34.96.32.88:60042:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     34.96.32.88:27464:0 - "GET /exchangetopicservices/ HTTP/1.1" 404 Not Found
+INFO:     34.96.32.88:52119:0 - "GET /HelpTheme/ HTTP/1.1" 404 Not Found
+INFO:     34.96.32.88:6869:0 - "GET /topics/ HTTP/1.1" 404 Not Found
+INFO:     34.96.32.88:23574:0 - "GET /owa/auth/HelpList/ HTTP/1.1" 404 Not Found
+INFO:     34.96.32.88:52902:0 - "GET /wmidd/ HTTP/1.1" 404 Not Found
+INFO:     34.96.32.88:47475:0 - "GET /access/ HTTP/1.1" 404 Not Found

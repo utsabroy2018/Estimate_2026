@@ -1,0 +1,42 @@
+INFO:     Started server process [21744]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:9395 (Press CTRL+C to quit)
+INFO:     152.58.183.112:23204:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     152.58.183.112:23204:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     152.58.183.112:23204:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     152.58.183.112:23204:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     91.92.47.5:17450:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /mesha.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /pri.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /ppp.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /s.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /rapid.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /300_n.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /300_n_full.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /sid.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /llw.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /gg.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /brea.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /pvde.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /wp-se.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /gjbyv.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /alfajm.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /nm.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /czq.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /lann.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /tjocmvaf.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /frr.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /gjbyv.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /bolt.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /Mr_V12.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /GRU.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /ocuwxqts.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /41.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /krs.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /aduh.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /rjbfnj.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /bless241.php HTTP/1.1" 404 Not Found
+INFO:     172.213.26.234:8074:0 - "GET /bots.php HTTP/1.1" 404 Not Found

@@ -1,0 +1,20 @@
+INFO:     Started server process [8048]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:4451 (Press CTRL+C to quit)
+hahaha SELECT user_type FROM md_user WHERE user_id = 'super' 
+INFO:     122.176.27.53:27036:0 - "GET /v2/admin/S_Admin/user_type?user_id=super HTTP/1.1" 200 OK
+INFO:     122.176.27.53:27036:0 - "OPTIONS /v2/admin/S_Admin/dashboard_data/ HTTP/1.1" 200 OK
+INFO:     122.176.27.53:27036:0 - "OPTIONS /v2/admin/user_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'super' 
+INFO:     122.176.27.53:27036:0 - "GET /v2/admin/S_Admin/user_type?user_id=super HTTP/1.1" 200 OK
+INFO:     122.176.27.53:27036:0 - "POST /v2/admin/S_Admin/dashboard_data/ HTTP/1.1" 404 Not Found
+hahaha SELECT a.*,b.branch_name FROM md_user a, md_branch b WHERE a.br_id=b.id and a.comp_id = 1  and a.user_type!='A' 
+INFO:     122.176.27.53:27036:0 - "POST /v2/admin/user_list HTTP/1.1" 200 OK
+hahaha SELECT id,company_name,mode,address,location,contact_person,phone_no,email_id,web_portal,active_flag,max_user FROM md_company  
+INFO:     122.176.27.53:27036:0 - "GET /v2/admin/S_Admin/select_shop?id=0 HTTP/1.1" 200 OK
+hahaha SELECT id,comp_id,branch_name,branch_address,location,contact_person,phone_no,email_id,created_dt,modified_dt FROM md_branch WHERE comp_id=1 ORDER BY created_dt desc
+INFO:     122.176.27.53:27036:0 - "GET /v2/admin/S_Admin/select_outlet?comp_id=1 HTTP/1.1" 200 OK
+INFO:     122.176.27.53:27036:0 - "OPTIONS /v2/admin/S_Admin/user_report HTTP/1.1" 200 OK
+hahaha SELECT u.id,u.user_name,u.user_id,u.device_id,u.active_flag,u.created_dt,b.branch_name,b.created_dt as branch_created_dt FROM md_user u join md_branch b on u.br_id=b.id WHERE u.br_id=63 and u.created_dt is not null order by u.created_dt desc
+INFO:     122.176.27.53:27036:0 - "POST /v2/admin/S_Admin/user_report HTTP/1.1" 200 OK

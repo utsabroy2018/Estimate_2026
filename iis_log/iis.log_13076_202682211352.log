@@ -1,0 +1,27 @@
+INFO:     Started server process [3872]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:2457 (Press CTRL+C to quit)
+INFO:     34.129.114.226:37384:0 - "GET /actuator/env HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:37420:0 - "GET /_ignition/health-check HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:37348:0 - "GET /.env.old HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:52662:0 - "GET /.env.example HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:52660:0 - "GET /.env.backup HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:37308:0 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:37436:0 - "GET /wp-config.php.bak HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:37378:0 - "GET /.env.save HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:37358:0 - "GET /.env.dev HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:37354:0 - "GET /.env.bak HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:52712:0 - "GET /crusader-404-probe HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:52744:0 - "GET /.env.bak HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:52624:0 - "GET /wp-config.php~ HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:37394:0 - "GET /.env.example HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:37454:0 - "GET /wp-config.php~ HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:37410:0 - "GET /actuator/configprops HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:37392:0 - "GET /env HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:37336:0 - "GET /.env.prod HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:37324:0 - "GET /.env.backup HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:37446:0 - "GET /crusader-404-probe HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:37364:0 - "GET /.env.local HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:37462:0 - "GET /wp-config.php.swp HTTP/1.1" 404 Not Found
+INFO:     34.129.114.226:37460:0 - "GET /storage/logs/laravel.log HTTP/1.1" 404 Not Found

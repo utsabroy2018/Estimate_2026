@@ -1,0 +1,12 @@
+INFO:     Started server process [14840]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:22099 (Press CTRL+C to quit)
+INFO:     139.59.89.169:52898:0 - "GET / HTTP/1.1" 200 OK
+INFO:     139.59.89.169:39070:0 - "GET / HTTP/1.1" 200 OK
+INFO:     139.59.89.169:52988:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     216.25.90.5:62956:0 - "GET /webshell.aspx HTTP/1.1" 404 Not Found
+INFO:     205.210.31.59:61062:0 - "GET /shell.aspx HTTP/1.1" 404 Not Found
+INFO:     205.210.31.165:63024:0 - "GET /shell HTTP/1.1" 404 Not Found
+INFO:     216.25.90.27:58150:0 - "GET /shell.asp HTTP/1.1" 404 Not Found
+INFO:     198.235.24.245:65490:0 - "GET /webshell HTTP/1.1" 404 Not Found

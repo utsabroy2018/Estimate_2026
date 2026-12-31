@@ -1,0 +1,56 @@
+INFO:     Started server process [3120]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:19106 (Press CTRL+C to quit)
+INFO:     152.86.156.30:43370:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     152.86.156.30:43554:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /.env.local HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /.env.development HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /.env.production HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /.env.staging HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /.env.backup HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /.env.bak HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /.env.development HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /.env.old HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /.env.staging HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /.env.example HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /.env.backup HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /.env.save HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /.env.bak HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /core/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /.env.old HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /api/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /.env.example HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /backend/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /.env.save HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /laravel/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /app/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /core/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /web/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /api/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /backend/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /src/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /laravel/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /server/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /app/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /config/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /web/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /src/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /shared/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /public/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /server/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /_next/static/env.js HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /.vercel/.env.production.local HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /config/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /shared/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /actuator/env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /public/.env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:44908:0 - "GET /debug/default/view HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /_next/static/env.js HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /.vercel/.env.production.local HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /actuator/env HTTP/1.1" 404 Not Found
+INFO:     152.86.156.30:43554:0 - "GET /debug/default/view HTTP/1.1" 404 Not Found

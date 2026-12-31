@@ -1,0 +1,5 @@
+INFO:     Started server process [12048]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:20952 (Press CTRL+C to quit)
+INFO:     193.32.162.157:56914:0 - "GET /.svn/wc.db HTTP/1.1" 404 Not Found

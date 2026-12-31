@@ -1,0 +1,407 @@
+INFO:     Started server process [10872]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:24254 (Press CTRL+C to quit)
+INFO:     42.110.173.15:7627:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7627:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7627:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7627:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7627:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7627:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7627:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7627:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7627:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7627:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7627:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7627:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7627:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7627:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7653:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7653:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7653:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7653:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7653:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7653:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7653:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7653:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7653:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.110.173.15:7653:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     54.234.120.76:8790:0 - "POST / HTTP/1.1" 405 Method Not Allowed
+INFO:     42.108.80.24:9271:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9271:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9271:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9271:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9271:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9271:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9271:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9271:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9271:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9271:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9271:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9271:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9271:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9271:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     187.77.202.114:43944:0 - "GET / HTTP/1.1" 200 OK
+INFO:     64.227.70.2:35448:0 - "GET / HTTP/1.1" 200 OK
+INFO:     209.38.248.17:39806:0 - "GET / HTTP/1.1" 200 OK
+INFO:     64.227.70.2:35450:0 - "GET /console/ HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:39816:0 - "GET /console/ HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:35456:0 - "GET /server HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:39828:0 - "GET /server HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:35462:0 - "POST /_layouts/15/ToolPane.aspx?DisplayMode=Edit&a=/ToolPane.aspx HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:39842:0 - "POST /_layouts/15/ToolPane.aspx?DisplayMode=Edit&a=/ToolPane.aspx HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:35470:0 - "POST /_layouts/15/toolpane.aspx/lkx?DisplayMode=Edit&VMDbnx=/ToolPane.aspx HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:39850:0 - "POST /_layouts/15/toolpane.aspx/lkx?DisplayMode=Edit&VMDbnx=/ToolPane.aspx HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:35482:0 - "GET /_layouts/15/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:56638:0 - "GET /_layouts/15/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:35484:0 - "GET /_layouts/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:56654:0 - "GET /_layouts/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:35488:0 - "GET /_layouts/15/spinstaller.aspx HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:35490:0 - "GET /_layouts/15/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:56666:0 - "GET /_layouts/15/spinstaller.aspx HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:35506:0 - "GET /server-status HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:56682:0 - "GET /_layouts/15/spinstall0.aspx HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:56686:0 - "GET /server-status HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:35512:0 - "GET /about HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:56702:0 - "GET /about HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:55206:0 - "GET /login.action HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:56706:0 - "GET /login.action HTTP/1.1" 404 Not Found
+INFO:     152.58.179.72:44042:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     64.227.70.2:55210:0 - "GET / HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     64.227.70.2:55218:0 - "GET /___proxy_subdomain_whm/login HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:56708:0 - "GET / HTTP/1.1" 200 OK
+INFO:     64.227.70.2:55230:0 - "GET /___proxy_subdomain_cpanel HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:55236:0 - "GET /v2/_catalog HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:56722:0 - "GET /___proxy_subdomain_whm/login HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:56736:0 - "GET /___proxy_subdomain_cpanel HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:56744:0 - "GET /v2/_catalog HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:55248:0 - "GET /.DS_Store HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:56752:0 - "GET /.DS_Store HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:55250:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     87.58.197.202:14224:0 - "GET / HTTP/1.1" 200 OK
+INFO:     209.38.248.17:56756:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:55260:0 - "GET /ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:50180:0 - "GET /ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application HTTP/1.1" 404 Not Found
+INFO:     152.58.179.72:44042:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     152.58.179.72:44042:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     64.227.70.2:55272:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:55284:0 - "POST /graphql HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:50184:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:55286:0 - "POST /api HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:55302:0 - "POST /api/graphql HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:56550:0 - "POST /graphql/api HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:50188:0 - "POST /graphql HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:56560:0 - "POST /api/gql HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:50202:0 - "POST /api HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:56574:0 - "GET /s/836313e28383e2033313e28393/_/%3B/META-INF/maven/com.atlassian.jira/jira-webapp-dist/pom.properties HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:50216:0 - "POST /api/graphql HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:50218:0 - "POST /graphql/api HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:56580:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:50226:0 - "POST /api/gql HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:50242:0 - "GET /s/836313e28383e2033313e28393/_/%3B/META-INF/maven/com.atlassian.jira/jira-webapp-dist/pom.properties HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:50244:0 - "GET /config.json HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:56586:0 - "GET /telescope/requests HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:56588:0 - "POST /php-cgi/php-cgi.exe?%ADd+cgi.force_redirect%3D0+%ADd+disable_functions%3D""+%ADd+allow_url_include%3D1+%ADd+auto_prepend_file%3Dphp://input HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:56598:0 - "GET /info.php HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:50252:0 - "GET /telescope/requests HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:34906:0 - "POST /php-cgi/php-cgi.exe?%ADd+cgi.force_redirect%3D0+%ADd+disable_functions%3D""+%ADd+allow_url_include%3D1+%ADd+auto_prepend_file%3Dphp://input HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:56600:0 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:34908:0 - "GET /info.php HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:56612:0 - "GET /actuator/env HTTP/1.1" 404 Not Found
+INFO:     87.58.197.201:41410:0 - "GET / HTTP/1.1" 200 OK
+INFO:     209.38.248.17:34910:0 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:56624:0 - "GET /trace.axd HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:34912:0 - "GET /actuator/env HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:56638:0 - "GET /%40vite/env HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:34914:0 - "GET /trace.axd HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:52378:0 - "GET /.vscode/sftp.json HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:34930:0 - "GET /%40vite/env HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:52386:0 - "OPTIONS / HTTP/1.1" 405 Method Not Allowed
+INFO:     209.38.248.17:34934:0 - "GET /.vscode/sftp.json HTTP/1.1" 404 Not Found
+INFO:     64.227.70.2:52388:0 - "GET /?rest_route=/wp/v2/users/ HTTP/1.1" 200 OK
+INFO:     209.38.248.17:34940:0 - "OPTIONS / HTTP/1.1" 405 Method Not Allowed
+INFO:     64.227.70.2:52404:0 - "GET /debug/default/view?panel=config HTTP/1.1" 404 Not Found
+INFO:     209.38.248.17:34956:0 - "GET /?rest_route=/wp/v2/users/ HTTP/1.1" 200 OK
+INFO:     209.38.248.17:34968:0 - "GET /debug/default/view?panel=config HTTP/1.1" 404 Not Found
+INFO:     104.197.69.115:38257:0 - "GET / HTTP/1.1" 200 OK
+INFO:     205.169.39.20:24937:0 - "GET / HTTP/1.1" 200 OK
+INFO:     46.250.235.169:33468:0 - "GET / HTTP/1.1" 200 OK
+INFO:     46.250.235.169:53140:0 - "GET / HTTP/1.1" 200 OK
+INFO:     158.69.117.45:14271:0 - "GET / HTTP/1.1" 200 OK
+INFO:     158.69.55.82:21635:0 - "GET / HTTP/1.1" 200 OK
+INFO:     46.250.235.169:44502:0 - "GET /v3/api-docs HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:44564:0 - "GET /swagger/v2/swagger.json HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:44514:0 - "GET /swagger.yaml HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:44566:0 - "GET /api-docs HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:44552:0 - "GET /swagger/v1/swagger.json HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:44582:0 - "GET /v2/api-docs HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:44530:0 - "GET /swagger.json HTTP/1.1" 404 Not Found
+C:\estimate\backend\web\env\Lib\site-packages\pydantic\json_schema.py:2442: PydanticJsonSchemaWarning: Default value <function File at 0x000002B83AEBD760> is not JSON serializable; excluding default from JSON schema [non-serializable-default]
+  warnings.warn(message, PydanticJsonSchemaWarning)
+C:\estimate\backend\web\env\Lib\site-packages\fastapi\openapi\utils.py:242: UserWarning: Duplicate Operation ID active_inactive_user_v2_admin_S_Admin_active_inactive_user_post for function active_inactive_user at C:\estimate\backend\web\V2\admin\superadmin.py
+  warnings.warn(message, stacklevel=1)
+INFO:     46.250.235.169:44538:0 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     46.250.235.169:44586:0 - "GET /openapi.yaml HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:44596:0 - "GET /swagger-ui/ HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:44612:0 - "GET /redoc HTTP/1.1" 200 OK
+INFO:     46.250.235.169:44624:0 - "GET /redoc/ HTTP/1.1" 307 Temporary Redirect
+INFO:     46.250.235.169:44598:0 - "GET /swagger-ui.html HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:44608:0 - "GET /swagger-ui/index.html HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:44612:0 - "GET /apidocs/ HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:44624:0 - "GET /redoc HTTP/1.1" 200 OK
+INFO:     46.250.235.169:44624:0 - "GET /docs HTTP/1.1" 200 OK
+INFO:     46.250.235.169:44624:0 - "GET /apidocs HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:51654:0 - "GET /props HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:51696:0 - "GET /v1/internal/model/info HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:51686:0 - "GET /metrics HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:51666:0 - "GET /info HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:51678:0 - "GET /api/tags HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:51672:0 - "GET / HTTP/1.1" 200 OK
+INFO:     46.250.235.169:51672:0 - "GET / HTTP/1.1" 200 OK
+INFO:     46.250.235.169:51654:0 - "GET /.well-known/mcp/manifest.json HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:51686:0 - "GET /v1/backend/monitor HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:51696:0 - "GET /sse HTTP/1.1" 404 Not Found
+INFO:     46.250.235.169:51678:0 - "GET / HTTP/1.1" 200 OK
+INFO:     46.250.235.169:51666:0 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     91.230.168.30:34873:0 - "GET / HTTP/1.1" 200 OK
+INFO:     91.230.168.16:43393:0 - "GET / HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9263:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9263:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9263:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9263:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9263:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.80.24:9263:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     85.137.57.233:30244:0 - "GET / HTTP/1.1" 200 OK
+INFO:     85.137.57.233:30250:0 - "GET / HTTP/1.1" 200 OK
+INFO:     85.137.57.233:50794:0 - "GET / HTTP/1.1" 200 OK
+INFO:     85.137.57.233:50842:0 - "GET / HTTP/1.1" 200 OK
+INFO:     152.58.179.99:50992:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.179.99:50992:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.179.99:50992:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.179.99:50992:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.179.99:50992:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.179.99:50992:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.179.99:50992:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     152.58.179.99:50992:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.179.99:50992:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.179.99:50992:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     47.30.55.219:50644:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:41919:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:41919:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:41919:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:41919:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:41919:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:41919:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:41919:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:41919:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:41919:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:41919:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:41919:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:41919:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:41919:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:41919:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1353:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1353:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1353:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1353:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1353:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1353:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1354:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1354:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1354:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1354:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1354:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1354:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1354:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1354:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1354:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1354:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.85.146:15306:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     74.7.228.11:37724:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     74.7.227.20:51756:0 - "GET / HTTP/1.1" 200 OK
+INFO:     47.30.52.104:53268:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:53268:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.52.104:53268:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:53268:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.52.104:53268:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.52.104:53268:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.52.104:53268:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:53268:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:53268:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:53268:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     168.100.9.46:51152:0 - "GET / HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     47.30.52.104:41450:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     42.108.80.192:25297:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     110.224.25.175:1355:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     152.58.178.119:9910:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     157.34.200.60:49780:0 - "OPTIONS /v2/admin/user_login HTTP/1.1" 200 OK
+(trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\estimate\backend\web\env\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+I am in user login admin api v2---------------------------------------------
+hahaha SELECT a.id,a.user_name,a.user_type,a.user_id,a.phone_no,a.email_id,a.device_id,a.password,a.active_flag,a.login_flag,a.created_by,a.created_dt,a.modified_by,a.modified_dt,b.id br_id,b.branch_name,b.branch_address,b.location,b.contact_person, c.id comp_id, c.company_name,c.mode,c.address,c.web_portal,c.max_user FROM md_user a, md_branch b, md_company c WHERE a.user_id='Admin' AND b.id=a.br_id AND c.id=a.comp_id AND a.active_flag='Y' AND a.user_type!='U' 
+{'suc': 1, 'msg': {'id': 2, 'user_name': 'Admin', 'user_type': 'A', 'user_id': 'admin', 'phone_no': 0, 'email_id': None, 'device_id': '0000000000', 'password': '$2b$12$Q4O7Xo9MUXVX4v7ham1xReNslsDdK5rmqSq/4xqHLJHPf9uwCHndC', 'active_flag': 'Y', 'login_flag': 'N', 'created_by': None, 'created_dt': None, 'modified_by': None, 'modified_dt': None, 'br_id': 1, 'branch_name': 'Estimate Super', 'branch_address': 'NA', 'location': 0, 'contact_person': '', 'comp_id': 1, 'company_name': 'Estimate', 'mode': 'N', 'address': 'Kolkata', 'web_portal': 'N', 'max_user': 1000}} Result USER--------
+INFO:     157.34.200.60:49780:0 - "POST /v2/admin/user_login HTTP/1.1" 200 OK
+I am in user login admin api v2---------------------------------------------
+hahaha SELECT a.id,a.user_name,a.user_type,a.user_id,a.phone_no,a.email_id,a.device_id,a.password,a.active_flag,a.login_flag,a.created_by,a.created_dt,a.modified_by,a.modified_dt,b.id br_id,b.branch_name,b.branch_address,b.location,b.contact_person, c.id comp_id, c.company_name,c.mode,c.address,c.web_portal,c.max_user FROM md_user a, md_branch b, md_company c WHERE a.user_id='Admin' AND b.id=a.br_id AND c.id=a.comp_id AND a.active_flag='Y' AND a.user_type!='U' 
+{'suc': 1, 'msg': {'id': 2, 'user_name': 'Admin', 'user_type': 'A', 'user_id': 'admin', 'phone_no': 0, 'email_id': None, 'device_id': '0000000000', 'password': '$2b$12$Q4O7Xo9MUXVX4v7ham1xReNslsDdK5rmqSq/4xqHLJHPf9uwCHndC', 'active_flag': 'Y', 'login_flag': 'N', 'created_by': None, 'created_dt': None, 'modified_by': None, 'modified_dt': None, 'br_id': 1, 'branch_name': 'Estimate Super', 'branch_address': 'NA', 'location': 0, 'contact_person': '', 'comp_id': 1, 'company_name': 'Estimate', 'mode': 'N', 'address': 'Kolkata', 'web_portal': 'N', 'max_user': 1000}} Result USER--------
+INFO:     157.34.200.60:49780:0 - "POST /v2/admin/user_login HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     157.34.200.60:49780:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'Admin' 
+INFO:     157.34.200.60:49780:0 - "GET /v2/admin/S_Admin/user_type?user_id=Admin HTTP/1.1" 200 OK
+INFO:     157.34.200.60:49780:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     157.34.200.60:49780:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     157.34.200.60:49780:0 - "OPTIONS /v2/admin/pio_report HTTP/1.1" 200 OK
+SELECT b.id as store_id,b.branch_name as store_name,t.trn_date,substring(t.created_dt,12) as time,t.cust_name as shop,t.created_by as user_id,n.user_name,s.price,c.category_name,s.receipt_no,s.item_id,IF(t.pay_mode='C','Cash',IF(t.pay_mode='U','UPI',IF(t.pay_mode='D','Card','Credit'))) pay_mode,i.item_name,(s.qty * s.price)net_amt,t.trn_date,s.qty from md_branch b,md_item_rate rt,td_item_sale s,md_items i,td_receipt t,md_category c,md_user n where s.br_id=b.id and s.item_id=i.id and s.receipt_no=t.receipt_no and i.catg_id=c.sl_no and n.user_id=t.created_by and rt.item_id=i.id and t.comp_id = 1 and t.trn_date BETWEEN '2026-09-01' and '2026-09-04' and s.receipt_no In (select receipt_no from td_item_sale where cancel_flag = 0) order by t.trn_date,b.id
+INFO:     157.34.200.60:49780:0 - "POST /v2/admin/pio_report HTTP/1.1" 200 OK
+INFO:     47.30.53.56:49046:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     47.30.53.56:49046:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     47.30.53.56:49046:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     47.30.53.56:49046:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     47.30.53.56:49046:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     47.30.53.56:49046:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK

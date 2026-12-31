@@ -1,0 +1,24 @@
+INFO:     Started server process [3780]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:32816 (Press CTRL+C to quit)
+INFO:     194.102.104.29:56847:0 - "GET /.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:51351:0 - "GET /conf/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:58777:0 - "GET /wp-content/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:57069:0 - "GET /wp-admin/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:58824:0 - "GET /library/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:63069:0 - "GET /new/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:63079:0 - "GET /vendor/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:56993:0 - "GET /old/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:59979:0 - "GET /local/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:60038:0 - "GET /api/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:60017:0 - "GET /blog/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:60097:0 - "GET /crm/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:59889:0 - "GET /admin/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:61226:0 - "GET /laravel/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:60213:0 - "GET /app/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:59207:0 - "GET /app/config/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:61714:0 - "GET /apps/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:60856:0 - "GET /audio/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:57032:0 - "GET /cgi-bin/.env HTTP/1.1" 404 Not Found
+INFO:     194.102.104.29:61501:0 - "GET /backend/.env HTTP/1.1" 404 Not Found

@@ -1,0 +1,47 @@
+INFO:     Started server process [8196]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:28009 (Press CTRL+C to quit)
+INFO:     129.150.46.46:65394:0 - "GET /wp-login.php HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-admin/ HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET / HTTP/1.1" 200 OK
+INFO:     129.150.46.46:65394:0 - "GET /wp-admin/admin-ajax.php HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-admin/load-scripts.php HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-admin/load-styles.php HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-includes/js/jquery/jquery.js HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-includes/css/dashicons.css HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-content/themes/ HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-content/plugins/ HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-includes/version.php HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-includes/functions.php HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-includes/class-wp.php HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-includes/option.php HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-includes/post.php HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-includes/user.php HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-json/ HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-json/wp/v2/ HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-json/oembed/1.0/embed HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /?rest_route=/ HTTP/1.1" 200 OK
+INFO:     129.150.46.46:65394:0 - "GET /wp-json/wp/v2/posts HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-json/wp/v2/pages HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-json/wp/v2/media HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-json/wp/v2/categories HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-json/wp/v2/tags HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET / HTTP/1.1" 200 OK
+INFO:     129.150.46.46:65394:0 - "GET /wp-content/uploads/ HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-content/themes/twentytwenty/ HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-content/themes/twentytwentyone/ HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-content/themes/twentytwentytwo/ HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-content/themes/twentytwentythree/ HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-content/plugins/hello.php HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-content/plugins/akismet/ HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /wp-includes/images/w-logo-blue.png HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /robots.txt HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /sitemap.xml HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /feed/ HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /feed/rss/ HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /feed/rss2/ HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /feed/atom/ HTTP/1.1" 404 Not Found
+INFO:     129.150.46.46:65394:0 - "GET /?feed=rss2 HTTP/1.1" 200 OK
+INFO:     129.150.46.46:65394:0 - "GET /?feed=rss HTTP/1.1" 200 OK
+INFO:     129.150.46.46:65394:0 - "GET /?feed=atom HTTP/1.1" 200 OK

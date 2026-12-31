@@ -1,0 +1,6 @@
+INFO:     Started server process [18632]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:28627 (Press CTRL+C to quit)
+INFO:     169.40.142.224:50562:0 - "GET /api/session/properties HTTP/1.1" 404 Not Found
+INFO:     169.40.142.224:30978:0 - "GET /api/session/properties HTTP/1.1" 404 Not Found

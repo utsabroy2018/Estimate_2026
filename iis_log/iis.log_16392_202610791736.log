@@ -1,0 +1,66 @@
+INFO:     Started server process [8304]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:2603 (Press CTRL+C to quit)
+INFO:     42.110.174.110:10862:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     20.219.14.152:29524:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /3PJcpMFsD8B.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /aa.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /z70.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /adminfuns.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /av.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /chosen.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /1.php?p= HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /radio.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /blacks.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /alfa.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /wp_blog_footer.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /b8.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /wsd.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /BDKR28WP.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /wmore1.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /z60.php?p= HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /xxw.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /ebkid.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /133.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /x33.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /cae.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /txets.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /177.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /ccc.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /sallu.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /xwpg.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /0.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /opsh.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /drttewyh.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /sh.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /groud1.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /bro.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /zoo2.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /gulu.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /dh9u7.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /wordfence-waf.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /Components.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /zv.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /sd.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /x2.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /gali.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /wp-includes/blocks/post-author-biography/ HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /wp-includes/blocks/freeform/ HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /admins.php HTTP/1.1" 404 Not Found
+INFO:     20.219.14.152:29524:0 - "GET /reop3.php?p= HTTP/1.1" 404 Not Found
+INFO:     42.108.82.212:18977:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.82.212:18977:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.212:18977:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.108.82.212:18977:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.108.82.212:18977:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.212:18977:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.108.82.212:18977:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.82.212:18977:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.82.212:18977:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.212:18977:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.212:18977:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.82.212:18977:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.82.212:18977:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.108.82.212:18977:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK

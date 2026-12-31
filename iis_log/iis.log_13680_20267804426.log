@@ -1,0 +1,10 @@
+INFO:     Started server process [15204]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:15181 (Press CTRL+C to quit)
+INFO:     23.180.120.135:21212:0 - "GET / HTTP/1.1" 200 OK
+INFO:     23.180.120.135:21212:0 - "GET /core/CHANGELOG.txt HTTP/1.1" 404 Not Found
+INFO:     23.180.120.135:21212:0 - "GET /CHANGELOG.txt HTTP/1.1" 404 Not Found
+INFO:     23.180.120.135:21212:0 - "GET /api/v1/health HTTP/1.1" 404 Not Found
+INFO:     23.180.120.135:21212:0 - "GET /api/v1/version HTTP/1.1" 404 Not Found
+INFO:     23.180.120.135:21212:0 - "GET /health HTTP/1.1" 404 Not Found

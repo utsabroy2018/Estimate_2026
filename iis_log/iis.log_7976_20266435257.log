@@ -1,0 +1,6 @@
+INFO:     Started server process [3892]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:27409 (Press CTRL+C to quit)
+INFO:     152.58.177.174:59062:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.177.174:59062:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK

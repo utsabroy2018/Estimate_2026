@@ -1,0 +1,89 @@
+INFO:     Started server process [15284]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:33116 (Press CTRL+C to quit)
+INFO:     42.105.142.79:21821:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21821:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21775:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21775:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21775:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21775:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21775:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21775:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21775:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21775:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21775:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.105.142.79:21775:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     72.146.2.52:64007:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /669092/index.php?p= HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /3PJcpMFsD8B.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /av.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /images.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /ops.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /coffexium.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /BDKR28WP.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /sf.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /k.php?p= HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /82.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /dex.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /inso.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /aa.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /img.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /222.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /key.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /chosen.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /wpxml.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /file1221.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /nox.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /akismet.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /admin.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /ajax.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /atomlib.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /1.php?p= HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /samll.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /she11.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /kerang.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /hg.php?p= HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /m.php?p= HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /new.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /baopkpan.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /fling.php?p= HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /new2.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /new4.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /btyuio.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /1b7e06/index.php?p= HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /2ff83958/index.php?p= HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /3fa375/index.php?p= HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /5ad7f4/index.php?p= HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /774f72/index.php?p= HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /a0148f/index.php?p= HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /a4a968/index.php?p= HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /bfae90/index.php?p= HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /ce57bd/index.php?p= HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /dehnl.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /234717/index.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /zoo2.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /zoo1.php?p= HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /radio.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /hoket.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /one.php HTTP/1.1" 404 Not Found
+INFO:     72.146.2.52:64007:0 - "GET /bxroot.php HTTP/1.1" 404 Not Found

@@ -1,0 +1,33 @@
+INFO:     Started server process [9552]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:26144 (Press CTRL+C to quit)
+INFO:     209.99.190.99:46712:0 - "GET /terraform.tfstate HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /terraform.tfstate.backup HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /.terraform/terraform.tfstate HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /infrastructure/terraform.tfstate HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /infra/terraform.tfstate HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /deploy/terraform.tfstate HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /terraform/terraform.tfstate HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /helm/values.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /helm/values.production.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /helm/values.prod.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /k8s/secrets.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /kubernetes/secrets.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /kube/config HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /.kube/config HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /k8s/configmap.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /kubernetes/configmap.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /charts/values.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /charts/values.production.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /deployment/values.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /ops/values.yaml HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /.vault-token HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /vault/config.json HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /secrets/config.json HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /config/secrets.json HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /ecs/task-definition.json HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /task-definition.json HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /deploy/config.json HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /.aws/config HTTP/1.1" 404 Not Found
+INFO:     209.99.190.99:46712:0 - "GET /cloud-init/user-data HTTP/1.1" 404 Not Found

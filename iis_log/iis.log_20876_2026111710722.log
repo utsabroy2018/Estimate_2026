@@ -1,0 +1,441 @@
+INFO:     Started server process [18628]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:13238 (Press CTRL+C to quit)
+INFO:     152.58.182.215:59306:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/NP_NC_RSFT.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     152.58.182.215:59306:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     106.202.15.162:49552:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'wdher' 
+INFO:     106.202.15.162:49552:0 - "GET /v2/admin/S_Admin/user_type?user_id=wdher HTTP/1.1" 200 OK
+INFO:     106.202.15.162:49552:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.15.162:49552:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.14.162:54458:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     106.202.14.162:54458:0 - "OPTIONS /v2/admin/employeewise_report HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-11-17' and '2026-11-17' 
+    and a.br_id = 52
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 52
+    and a.trn_date BETWEEN '2026-11-17' and '2026-11-17' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     106.202.14.162:54458:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-11-17' and '2026-11-17' 
+    and a.br_id = 52
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 52
+    and a.trn_date BETWEEN '2026-11-17' and '2026-11-17' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     106.202.14.162:46932:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.14.162:46932:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     106.202.14.162:46932:0 - "OPTIONS /v2/admin/productwise_report HTTP/1.1" 200 OK
+hahaha SELECT b.item_name,a.item_id,'Pc' unit_name,SUM(a.qty)as tot_item_qty,a.price as unit_price,sum(a.price*a.qty)as tot_item_price,catg.category_name, max(a.trn_date) to_dt,min(a.trn_date) from_dt, concat(min(a.trn_date),' - ',max(a.trn_date)) as range_dt FROM td_item_sale a, md_items b, md_category catg WHERE b.catg_id=catg.sl_no and a.item_id = b.id and a.comp_id = 1 and a.br_id = 52 and a.trn_date BETWEEN '2026-11-17' and '2026-11-17' and a.cancel_flag = 0 group by b.item_name,a.item_id,a.price,catg.category_name
+{'suc': 1, 'msg': [{'item_name': 'Silk Cut Blue Spl ', 'item_id': 1, 'unit_name': 'Pc', 'tot_item_qty': Decimal('250'), 'unit_price': Decimal('64.40'), 'tot_item_price': Decimal('16100.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'GF Super Star 60 ', 'item_id': 2, 'unit_name': 'Pc', 'tot_item_qty': Decimal('315'), 'unit_price': Decimal('82.00'), 'tot_item_price': Decimal('25830.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Flake Sky ', 'item_id': 14, 'unit_name': 'Pc', 'tot_item_qty': Decimal('40'), 'unit_price': Decimal('62.00'), 'tot_item_price': Decimal('2480.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Navy Cut RSFT ', 'item_id': 16, 'unit_name': 'Pc', 'tot_item_qty': Decimal('123'), 'unit_price': Decimal('100.50'), 'tot_item_price': Decimal('12361.50'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'GF Indie Mint ', 'item_id': 17, 'unit_name': 'Pc', 'tot_item_qty': Decimal('50'), 'unit_price': Decimal('115.00'), 'tot_item_price': Decimal('5750.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Silk Cut Virginia ', 'item_id': 5, 'unit_name': 'Pc', 'tot_item_qty': Decimal('80'), 'unit_price': Decimal('50.50'), 'tot_item_price': Decimal('4040.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'WAVE COOL Mint Deluxe', 'item_id': 8, 'unit_name': 'Pc', 'tot_item_qty': Decimal('30'), 'unit_price': Decimal('54.00'), 'tot_item_price': Decimal('1620.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Flake Spl DSFT ', 'item_id': 4, 'unit_name': 'Pc', 'tot_item_qty': Decimal('115'), 'unit_price': Decimal('81.00'), 'tot_item_price': Decimal('9315.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Flake Insta Fresh', 'item_id': 13, 'unit_name': 'Pc', 'tot_item_qty': Decimal('20'), 'unit_price': Decimal('60.00'), 'tot_item_price': Decimal('1200.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'GF Premium', 'item_id': 15, 'unit_name': 'Pc', 'tot_item_qty': Decimal('72'), 'unit_price': Decimal('125.00'), 'tot_item_price': Decimal('9000.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Gold Flake Kings Blue Longs (Light)', 'item_id': 25, 'unit_name': 'Pc', 'tot_item_qty': Decimal('42'), 'unit_price': Decimal('152.00'), 'tot_item_price': Decimal('6384.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Classic Regular 20 (RT)', 'item_id': 28, 'unit_name': 'Pc', 'tot_item_qty': Decimal('28'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('12432.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Silk Cut Spl DSFT ', 'item_id': 3, 'unit_name': 'Pc', 'tot_item_qty': Decimal('29'), 'unit_price': Decimal('64.50'), 'tot_item_price': Decimal('1870.50'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Navy Cut 10', 'item_id': 19, 'unit_name': 'Pc', 'tot_item_qty': Decimal('69'), 'unit_price': Decimal('129.00'), 'tot_item_price': Decimal('8901.00'), 'category_name': 'LONGS', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Classic Double Burst 10', 'item_id': 34, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('1110.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'GFK Blue 10 (Light)', 'item_id': 47, 'unit_name': 'Pc', 'tot_item_qty': Decimal('11'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('2442.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Flake Fresh Spl DSFT ', 'item_id': 6, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('55.00'), 'tot_item_price': Decimal('275.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'GF Neo Smart 100 ', 'item_id': 18, 'unit_name': 'Pc', 'tot_item_qty': Decimal('20'), 'unit_price': Decimal('95.00'), 'tot_item_price': Decimal('1900.00'), 'category_name': 'RSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'GFK Blue 20 (Light)', 'item_id': 46, 'unit_name': 'Pc', 'tot_item_qty': Decimal('11'), 'unit_price': Decimal('436.00'), 'tot_item_price': Decimal('4796.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'GFK SLK Sleek ', 'item_id': 48, 'unit_name': 'Pc', 'tot_item_qty': Decimal('12'), 'unit_price': Decimal('288.00'), 'tot_item_price': Decimal('3456.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Classic Connect ', 'item_id': 58, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('396.00'), 'tot_item_price': Decimal('1980.00'), 'category_name': 'PKSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Classic Ice Burst 20', 'item_id': 31, 'unit_name': 'Pc', 'tot_item_qty': Decimal('1'), 'unit_price': Decimal('435.00'), 'tot_item_price': Decimal('435.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Classic Ice Burst 10', 'item_id': 32, 'unit_name': 'Pc', 'tot_item_qty': Decimal('9'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('1998.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'IK Rich Gold 20', 'item_id': 26, 'unit_name': 'Pc', 'tot_item_qty': Decimal('15'), 'unit_price': Decimal('454.00'), 'tot_item_price': Decimal('6810.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'GFK Red 10', 'item_id': 44, 'unit_name': 'Pc', 'tot_item_qty': Decimal('10'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('2220.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'GF INDIE SPL', 'item_id': 11, 'unit_name': 'Pc', 'tot_item_qty': Decimal('10'), 'unit_price': Decimal('81.50'), 'tot_item_price': Decimal('815.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'GFPRSPLFT10', 'item_id': 12, 'unit_name': 'Pc', 'tot_item_qty': Decimal('80'), 'unit_price': Decimal('81.50'), 'tot_item_price': Decimal('6520.00'), 'category_name': 'DSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Classic Mild 10 (BT)', 'item_id': 39, 'unit_name': 'Pc', 'tot_item_qty': Decimal('7'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('1554.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Classic Ultra Mild 10 (RefT)', 'item_id': 37, 'unit_name': 'Pc', 'tot_item_qty': Decimal('8'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('1776.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Classic Ultra Mild 20 (RefT)', 'item_id': 30, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('2220.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Benson Red', 'item_id': 52, 'unit_name': 'Pc', 'tot_item_qty': Decimal('5'), 'unit_price': Decimal('444.00'), 'tot_item_price': Decimal('2220.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Classic Regular 10 (RT)', 'item_id': 29, 'unit_name': 'Pc', 'tot_item_qty': Decimal('4'), 'unit_price': Decimal('222.00'), 'tot_item_price': Decimal('888.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}, {'item_name': 'Classic Verve ', 'item_id': 42, 'unit_name': 'Pc', 'tot_item_qty': Decimal('2'), 'unit_price': Decimal('288.00'), 'tot_item_price': Decimal('576.00'), 'category_name': 'KSFT', 'to_dt': datetime.date(2026, 11, 17), 'from_dt': datetime.date(2026, 11, 17), 'range_dt': '2026-11-17 - 2026-11-17'}]}
+INFO:     106.202.14.162:46932:0 - "POST /v2/admin/productwise_report HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.14.162:46932:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+select created_by,user_name,branch_name,
+    sum(receipt_no),
+    SUM(customer_count) customer_count,
+sum(Quantity)Quantity,
+(sum(cash_gross_sale) + sum(credit_gross_sale))gross_sale,
+(sum(cash_round_off)  + sum(credit_round_off))round_off,
+(sum(cash_net_sale)   + sum(credit_net_sale))net_sale,
+sum(cash_net_sale) cash_sale,
+sum(credit_net_sale)credit_sale
+from (
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+    COUNT(DISTINCT a.cust_id) customer_count,
+    sum(distinct a.amount)as cash_gross_sale,
+    sum(a.round_off) as cash_round_off,
+    sum(distinct a.net_amt) cash_net_sale,
+    0 credit_gross_sale,
+    0 credit_round_off,
+    0 credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.trn_date BETWEEN '2026-11-17' and '2026-11-17' 
+    and a.br_id = 52
+    and a.pay_mode in ('C','U')
+    group by a.created_by,c.user_name,d.branch_name
+    UNION
+    SELECT a.created_by,c.user_name,d.branch_name,
+    count(distinct a.receipt_no) receipt_no,
+     COUNT(DISTINCT a.cust_id) customer_count,
+    0 cash_gross_sale,
+    0 cash_round_off,
+    0 cash_net_sale,
+    sum(distinct a.amount)as credit_gross_sale,
+    sum(a.round_off) as credit_round_off,
+    sum(distinct a.net_amt) credit_net_sale,
+    sum(b.qty)Quantity
+    FROM  td_receipt a,td_item_sale b,md_user c,md_branch d
+    where a.receipt_no = b.receipt_no
+    and   a.created_by = c.user_id
+    and   a.br_id = d.id
+    and a.comp_id = 1 
+    and a.br_id = 52
+    and a.trn_date BETWEEN '2026-11-17' and '2026-11-17' 
+    and a.pay_mode = 'R'
+    group by a.created_by,c.user_name,d.branch_name)a
+group by created_by,user_name,branch_name
+   
+INFO:     106.202.14.162:46932:0 - "POST /v2/admin/employeewise_report HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.14.162:46932:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'wdher' 
+INFO:     106.202.14.162:46932:0 - "GET /v2/admin/S_Admin/user_type?user_id=wdher HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     106.202.14.162:46932:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     106.202.14.162:46932:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     13.75.1.8:19394:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /rezor.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /uploads/bypass.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /index/function.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /Cachex.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-includes/blocks/social-link/index.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wso2.5.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-mailcek.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-mode.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /dosya.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /h.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /i.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /adm.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /j.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /dbx.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /Wop.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /con7ext.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wibu.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /60.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /o.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /q.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /bj.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /xccc.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /w.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /f0x.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /3.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /crnpwfiu.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wpupex.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-admin/install.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-admin/js/index.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /mt/byp.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-content/plugins/admin.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /first.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-admin/halo.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /CasperSecurity.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /bibil.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /spip.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /about.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /xp.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /dsa.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /nacc-min.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /rk2.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /tp.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /hei.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /meta-box.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /gule.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /hp2.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /white.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-activate.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-class-db.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /xroot2.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /blue.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /get.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /rty.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /filter.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /fff.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /fileupload.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /0.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /codehu.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /aaa.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /class-wp-wolf-widget.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /ana.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /bom.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /rawr.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /freedom-5.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /goods.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /ein.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-conflg.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /122.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-about.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /n.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /1.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /file.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /naxc.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /block-patterns-set.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /sx.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /alfa-rex.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /ms-site.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /rest-api.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /fb.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /gi.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /mariju.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /az.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-includes/js/codemirror/about.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /tgrs.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /jga.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /166.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /ee.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /we.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-links.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /alfa-rex.php7 HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /ty.php?p= HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /manager.php?p= HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /makeasmtp.php?p= HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /fm.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /atomlib.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /mah.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /tfm.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /nij.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /1.php?p= HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /0x.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /ak.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /asd.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /themes.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /to.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-trackback.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /readme.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /radio.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /xor_create.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /z.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /bolt.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /33.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /new.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /size.php?p= HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /style.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /chosen.php?p= HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-config.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-info.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /fthdhf.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /as.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /bay.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /all.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /all2.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /s.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /index1.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /about.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-trackback.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-admin/css/colors/blue/index.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /abcd.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-content/index.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /ccou.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-content/index.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wso.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /classwithtostring.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /ar.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /ant.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /warm.PhP7 HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /k.php?p= HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /b.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /akcc.php?p= HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /inputs.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /222.php?p= HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /admin.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /zfile.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /docs.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /css.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /el.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /atomlib.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /moon.php?p= HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /simple.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /404.php?fm=true HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /xmrlpc.php?p= HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /123.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /ioxi-o.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /gdn.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /xx.php?p= HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /num.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /lv.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /11.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-login.php?action=register HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /goods HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /gtc.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /z60.php?p= HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /install.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wsd.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /vx.php?p= HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /dapa.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-includes/certificates/index.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-content/uploads/gravity_forms/g/e/e/a/Casper.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /spip.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /scripts/wpup.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wordpress/update/wpupex.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /ho/wpup.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp-admin/maint/ HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /wp/wp-content/plugins/classic-editor/js/geido.php HTTP/1.1" 404 Not Found
+INFO:     13.75.1.8:19394:0 - "GET /myy.php HTTP/1.1" 404 Not Found
+INFO:     152.58.182.111:56928:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     152.58.182.111:56928:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     152.58.182.111:56928:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     152.58.182.111:56928:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     152.58.182.111:56928:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     152.58.182.111:56928:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     152.58.182.229:18849:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/clexpconn.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     42.108.82.219:13877:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK

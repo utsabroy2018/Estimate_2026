@@ -1,0 +1,12 @@
+INFO:     Started server process [7480]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:12218 (Press CTRL+C to quit)
+INFO:     85.203.46.90:20137:0 - "GET /xmlrpc.php HTTP/1.1" 404 Not Found
+INFO:     85.203.46.90:20137:0 - "GET /wordpress/xmlrpc.php HTTP/1.1" 404 Not Found
+INFO:     85.203.46.90:20137:0 - "GET /blog/xmlrpc.php HTTP/1.1" 404 Not Found
+INFO:     85.203.46.90:20137:0 - "GET /wp/xmlrpc.php HTTP/1.1" 404 Not Found
+INFO:     85.203.46.90:45159:0 - "GET /xmlrpc.php HTTP/1.1" 404 Not Found
+INFO:     85.203.46.90:57361:0 - "GET /wp/xmlrpc.php HTTP/1.1" 404 Not Found
+INFO:     85.203.46.90:22681:0 - "GET /blog/xmlrpc.php HTTP/1.1" 404 Not Found
+INFO:     85.203.46.90:52199:0 - "GET /wordpress/xmlrpc.php HTTP/1.1" 404 Not Found

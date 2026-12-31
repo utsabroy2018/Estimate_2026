@@ -1,0 +1,5 @@
+INFO:     Started server process [3920]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:32937 (Press CTRL+C to quit)
+INFO:     42.108.82.112:11474:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK

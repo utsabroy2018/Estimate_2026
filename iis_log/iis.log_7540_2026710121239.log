@@ -1,0 +1,896 @@
+INFO:     Started server process [15228]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:26191 (Press CTRL+C to quit)
+INFO:     42.108.82.96:14289:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.82.96:14289:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     122.176.27.53:45954:0 - "OPTIONS /v2/admin/unit_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:45954:0 - "OPTIONS /v2/admin/item_details HTTP/1.1" 200 OK
+INFO:     122.176.27.53:45954:0 - "OPTIONS /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:45954:0 - "OPTIONS /v2/admin/category_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:45954:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:45954:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 45 
+INFO:     122.176.27.53:45954:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:45954:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:45954:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:45954:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:45954:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:57760:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     122.176.27.53:5677:0 - "OPTIONS /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:5677:0 - "OPTIONS /v2/admin/unit_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:5677:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     122.176.27.53:5677:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+INFO:     122.176.27.53:5677:0 - "OPTIONS /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:5677:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+INFO:     122.176.27.53:5677:0 - "OPTIONS /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:22996:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+item_id=2
+ppppppp
+I am inside item_id>0
+UPDATE md_items SET item_name ='GF Super Star 60 ' , catg_id = 1, brand_id = 11, unit_id = 1, bill_name = 'GF SuperStar', sticks_per_packet = 10, modified_by = 'admin', modified_dt = '2026-07-10 17:53:17' WHERE id = 2
+UPDATE md_item_rate SET price = 73.0, mrp = 73.0,new_ptr=73.0, modified_by = 'admin', modified_dt = '2026-07-10 17:53:17' WHERE item_id = 2
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+INFO:     122.176.27.53:5677:0 - "OPTIONS /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 1 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+INFO:     122.176.27.53:22996:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+item_id=2
+ppppppp
+I am inside item_id>0
+UPDATE md_items SET item_name ='GF Super Star 60 ' , catg_id = 1, brand_id = 11, unit_id = 1, bill_name = 'GF SuperStar', sticks_per_packet = 10, modified_by = 'admin', modified_dt = '2026-07-10 17:53:32' WHERE id = 2
+UPDATE md_item_rate SET price = 73.0, mrp = 73.0,new_ptr=74.0, modified_by = 'admin', modified_dt = '2026-07-10 17:53:32' WHERE item_id = 2
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:5677:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+item_id=1
+ppppppp
+I am inside item_id>0
+UPDATE md_items SET item_name ='Silk Cut Blue Spl ' , catg_id = 1, brand_id = 0, unit_id = 0, bill_name = 'SC Blue', sticks_per_packet = 10, modified_by = 'admin', modified_dt = '2026-07-10 17:56:39' WHERE id = 1
+UPDATE md_item_rate SET price = 55.0, mrp = 60.0,new_ptr=60.0, modified_by = 'admin', modified_dt = '2026-07-10 17:56:39' WHERE item_id = 1
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+item_id=2
+ppppppp
+I am inside item_id>0
+UPDATE md_items SET item_name ='GF Super Star 60 ' , catg_id = 1, brand_id = 11, unit_id = 1, bill_name = 'GF SuperStar', sticks_per_packet = 10, modified_by = 'admin', modified_dt = '2026-07-10 17:56:52' WHERE id = 2
+UPDATE md_item_rate SET price = 73.0, mrp = 73.0,new_ptr=73.0, modified_by = 'admin', modified_dt = '2026-07-10 17:56:52' WHERE item_id = 2
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 2 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 3 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:21987:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+item_id=3
+ppppppp
+I am inside item_id>0
+UPDATE md_items SET item_name ='Silk Cut Spl DSFT ' , catg_id = 1, brand_id = 0, unit_id = 0, bill_name = 'SC Red', sticks_per_packet = 10, modified_by = 'admin', modified_dt = '2026-07-10 17:57:13' WHERE id = 3
+UPDATE md_item_rate SET price = 64.5, mrp = 70.0,new_ptr=70.0, modified_by = 'admin', modified_dt = '2026-07-10 17:57:13' WHERE item_id = 3
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 3 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 3 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 3 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 4 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+INFO:     122.176.27.53:21987:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+item_id=4
+ppppppp
+I am inside item_id>0
+UPDATE md_items SET item_name ='Flake Spl DSFT ' , catg_id = 1, brand_id = 0, unit_id = 0, bill_name = 'Flake Spl', sticks_per_packet = 10, modified_by = 'admin', modified_dt = '2026-07-10 17:57:36' WHERE id = 4
+UPDATE md_item_rate SET price = 81.0, mrp = 88.0,new_ptr=88.0, modified_by = 'admin', modified_dt = '2026-07-10 17:57:36' WHERE item_id = 4
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 4 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 4 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 4 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 5 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:21987:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+item_id=5
+ppppppp
+I am inside item_id>0
+UPDATE md_items SET item_name ='Silk Cut Virginia ' , catg_id = 1, brand_id = 0, unit_id = 0, bill_name = 'SC Virginia', sticks_per_packet = 10, modified_by = 'admin', modified_dt = '2026-07-10 17:57:51' WHERE id = 5
+UPDATE md_item_rate SET price = 50.5, mrp = 55.0,new_ptr=55.0, modified_by = 'admin', modified_dt = '2026-07-10 17:57:51' WHERE item_id = 5
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 5 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 5 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 5 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 8 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+INFO:     122.176.27.53:21987:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+item_id=1
+ppppppp
+I am inside item_id>0
+UPDATE md_items SET item_name ='Silk Cut Blue Spl ' , catg_id = 1, brand_id = 0, unit_id = 0, bill_name = 'SC Blue', sticks_per_packet = 10, modified_by = 'admin', modified_dt = '2026-07-10 17:59:09' WHERE id = 1
+UPDATE md_item_rate SET price = 55.0, mrp = 60.0,new_ptr=60.0, modified_by = 'admin', modified_dt = '2026-07-10 17:59:09' WHERE item_id = 1
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 5 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:11452:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:2496:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:2496:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:2496:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:2496:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:2496:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 3 
+INFO:     122.176.27.53:2496:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:2496:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:42835:0 - "OPTIONS /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:42835:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:42835:0 - "OPTIONS /v2/admin/category_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:42835:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:42835:0 - "OPTIONS /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:42835:0 - "OPTIONS /v2/admin/unit_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:42835:0 - "OPTIONS /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:42835:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:42835:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 14 
+INFO:     122.176.27.53:42835:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:42835:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:42835:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:42835:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:50659:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 14 
+INFO:     122.176.27.53:42835:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+item_id=14
+ppppppp
+I am inside item_id>0
+UPDATE md_items SET item_name ='Flake Sky ' , catg_id = 1, brand_id = 0, unit_id = 0, bill_name = 'Flake Sky', sticks_per_packet = 10, modified_by = 'admin', modified_dt = '2026-07-10 18:05:06' WHERE id = 14
+UPDATE md_item_rate SET price = 60.0, mrp = 60.0,new_ptr=60.0, modified_by = 'admin', modified_dt = '2026-07-10 18:05:06' WHERE item_id = 14
+INFO:     122.176.27.53:42835:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 14 
+INFO:     122.176.27.53:42835:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:42835:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:23991:0 - "OPTIONS /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:23991:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:23991:0 - "OPTIONS /v2/admin/unit_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:23991:0 - "OPTIONS /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:23991:0 - "OPTIONS /v2/admin/category_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:23991:0 - "OPTIONS /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 15 
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:62234:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+item_id=15
+ppppppp
+I am inside item_id>0
+UPDATE md_items SET item_name ='GF Premium' , catg_id = 2, brand_id = 0, unit_id = 0, bill_name = 'GF Premium', sticks_per_packet = 10, modified_by = 'admin', modified_dt = '2026-07-10 18:13:22' WHERE id = 15
+UPDATE md_item_rate SET price = 115.0, mrp = 115.0,new_ptr=112.0, modified_by = 'admin', modified_dt = '2026-07-10 18:13:22' WHERE item_id = 15
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 15 
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 15 
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 15 
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 15 
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+item_id=15
+ppppppp
+I am inside item_id>0
+UPDATE md_items SET item_name ='GF Premium' , catg_id = 2, brand_id = 0, unit_id = 0, bill_name = 'GF Premium', sticks_per_packet = 10, modified_by = 'admin', modified_dt = '2026-07-10 18:13:42' WHERE id = 15
+UPDATE md_item_rate SET price = 115.0, mrp = 115.0,new_ptr=114.0, modified_by = 'admin', modified_dt = '2026-07-10 18:13:42' WHERE item_id = 15
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 15 
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:23991:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 4 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:39162:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     122.176.27.53:3635:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:3635:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 4 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 4 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 4 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     122.176.27.53:3635:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:3635:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 4 
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:3635:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 4 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 4 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+item_id=4
+ppppppp
+I am inside item_id>0
+UPDATE md_items SET item_name ='Flake Spl DSFT ' , catg_id = 1, brand_id = 0, unit_id = 0, bill_name = 'Flake Spl', sticks_per_packet = 10, modified_by = 'admin', modified_dt = '2026-07-10 18:21:13' WHERE id = 4
+UPDATE md_item_rate SET price = 81.0, mrp = 81.0,new_ptr=81.0, modified_by = 'admin', modified_dt = '2026-07-10 18:21:13' WHERE item_id = 4
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 4 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 41 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:40875:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 41 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+item_id=41
+ppppppp
+I am inside item_id>0
+UPDATE md_items SET item_name ='AC Clove Mint ' , catg_id = 4, brand_id = 0, unit_id = 0, bill_name = 'AC Clove', sticks_per_packet = 10, modified_by = 'admin', modified_dt = '2026-07-10 18:22:37' WHERE id = 41
+UPDATE md_item_rate SET price = 176.0, mrp = 176.0,new_ptr=176.0, modified_by = 'admin', modified_dt = '2026-07-10 18:22:37' WHERE item_id = 41
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 41 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 41 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:41315:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:33944:0 - "OPTIONS /v2/admin/category_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:33944:0 - "OPTIONS /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:33944:0 - "OPTIONS /v2/admin/item_details HTTP/1.1" 200 OK
+INFO:     122.176.27.53:33944:0 - "OPTIONS /v2/admin/unit_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:33944:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 68 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:2586:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 422 Unprocessable Entity
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 68 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:33944:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     122.176.27.53:33944:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 68 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 422 Unprocessable Entity
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 68 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     122.176.27.53:33944:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:33944:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 68 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:33944:0 - "OPTIONS /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 68 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+item_id=68
+ppppppp
+I am inside item_id>0
+UPDATE md_items SET item_name ='CL DB Longs' , catg_id = 3, brand_id = 0, unit_id = 0, bill_name = 'CL DB LONGS', sticks_per_packet = 10, modified_by = 'admin', modified_dt = '2026-07-10 18:41:18' WHERE id = 68
+UPDATE md_item_rate SET price = 162.0, mrp = 162.0,new_ptr=162.0, modified_by = 'admin', modified_dt = '2026-07-10 18:41:18' WHERE item_id = 68
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 68 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 68 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 68 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 67 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:17508:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+item_id=67
+ppppppp
+I am inside item_id>0
+UPDATE md_items SET item_name ='AC NY COOL' , catg_id = 3, brand_id = 0, unit_id = 0, bill_name = 'AC NY COOL', sticks_per_packet = 10, modified_by = 'admin', modified_dt = '2026-07-10 18:42:36' WHERE id = 67
+UPDATE md_item_rate SET price = 203.5, mrp = 203.5,new_ptr=203.5, modified_by = 'admin', modified_dt = '2026-07-10 18:42:36' WHERE item_id = 67
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/add_edit_items HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 67 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 67 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 67 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:33944:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:39692:0 - "OPTIONS /v2/admin/unit_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:39692:0 - "OPTIONS /v2/admin/outlet_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:39692:0 - "OPTIONS /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:39692:0 - "OPTIONS /v2/admin/category_list HTTP/1.1" 200 OK
+INFO:     122.176.27.53:39692:0 - "OPTIONS /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT sl_no,category_name,catg_picture FROM md_category WHERE comp_id = 1 
+INFO:     122.176.27.53:39692:0 - "POST /v2/admin/category_list HTTP/1.1" 200 OK
+hahaha SELECT a.bill_name,a.sticks_per_packet,a.id,a.comp_id,a.catg_id,a.brand_id,a.item_name,a.item_img,a.unit_id,b.price,b.mrp,b.discount,b.cgst,b.sgst,b.new_ptr FROM md_items a , md_item_rate b WHERE a.id = b.item_id AND a.id = 67 
+INFO:     122.176.27.53:39692:0 - "POST /v2/admin/item_details HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:39692:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+hahaha SELECT sl_no,unit_name,created_by,created_at, modified_by,modified_at FROM md_unit WHERE comp_id=1 
+INFO:     122.176.27.53:39692:0 - "POST /v2/admin/unit_list HTTP/1.1" 200 OK
+hahaha SELECT id,branch_name,branch_address,location,contact_person,phone_no,email_id FROM md_branch WHERE comp_id = 1 
+INFO:     122.176.27.53:39692:0 - "POST /v2/admin/outlet_list HTTP/1.1" 200 OK
+hahaha SELECT brand_id, brand_name FROM md_brand  
+INFO:     122.176.27.53:39692:0 - "POST /v2/admin/brand_dtls HTTP/1.1" 200 OK
+INFO:     122.176.27.53:42333:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     122.176.27.53:39692:0 - "OPTIONS /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:39692:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT i.id,i.catg_id,i.brand_id,i.hsn_code, i.item_name,i.item_img,i.unit_id,i.description,i.bar_code,i.created_dt,i.created_by,i.modified_dt,i.modified_by,MAX(r.price) AS price,MAX(r.mrp) AS mrp,MAX(r.discount) AS discount,MAX(r.cgst) AS cgst,MAX(r.sgst) AS sgst  FROM md_items i, md_item_rate r WHERE i.comp_id = 1 and i.id=r.item_id GROUP BY i.id, i.catg_id, i.brand_id, i.hsn_code, i.item_name, i.item_img, i.unit_id, i.description, i.bar_code, i.created_dt, i.created_by, i.modified_dt, i.modified_by 
+INFO:     122.176.27.53:48464:0 - "POST /v2/admin/item_rate_list HTTP/1.1" 200 OK
+hahaha SELECT user_type FROM md_user WHERE user_id = 'admin' 
+INFO:     122.176.27.53:48464:0 - "GET /v2/admin/S_Admin/user_type?user_id=admin HTTP/1.1" 200 OK
+hahaha SELECT stock_flag FROM md_company  
+INFO:     122.176.27.53:48464:0 - "GET /v2/admin/stock_flag HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/GF_PREMIUM.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/NC_RSFT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/GF_Indie_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/GF_Neo_Smart_100.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/willsclove.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     42.108.82.247:26333:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK

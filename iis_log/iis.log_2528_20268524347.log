@@ -1,0 +1,217 @@
+INFO:     Started server process [13308]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8800 (Press CTRL+C to quit)
+INFO:     35.194.144.208:36330:0 - "GET /backend/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:36372:0 - "GET /public/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:36382:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:36342:0 - "GET /site/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:36302:0 - "GET /src/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:36358:0 - "GET /html/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:36314:0 - "GET /www/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:36340:0 - "GET /htdocs/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:36290:0 - "GET /wordpress/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:36334:0 - "GET /api/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:36326:0 - "GET /var/www/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:36376:0 - "GET /app/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:50336:0 - "GET /public/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:50320:0 - "GET /.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:50342:0 - "GET /backend/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:50346:0 - "GET /src/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:50348:0 - "GET /site/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:50362:0 - "GET /wordpress/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:50378:0 - "GET /htdocs/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:50384:0 - "GET /api/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:50360:0 - "GET /www/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:50408:0 - "GET /app/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:50398:0 - "GET /var/www/.git/config HTTP/1.1" 404 Not Found
+INFO:     35.194.144.208:50420:0 - "GET /html/.git/config HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/plugins/hellopress/wp_filemanager.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /this_is_a_new_hello_world.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/plugins/not/includes/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/plugins/simple/simple.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/plugins/wp-theme-editor/include.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/themes/aahana/json.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/plugins/awesome-coming-soon/come.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/plugins/wp-conflg.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /berlin.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-includes/Requests/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-includes/style-engine/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-includes/rest-api/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-includes/SimplePie/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/banners/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /.well-known/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-includes/Text/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-includes/ID3/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /img/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/languages/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-includes/customize/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-includes.bak/html-api/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-includes/widgets/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-includes/IXR/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/js/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /.well-known/pki-validation/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-includes/pomo/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-includes/block-patterns/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/updraft/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/upgrade-temp-backup/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/themes/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/includes/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /images/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/blogs.dir/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-includes/images/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-includes/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /cgi-bin/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/gallery/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-includes/blocks/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/css/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/images/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /.well-known/pki-validation/cloud.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /.well-known/acme-challenge/cloud.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/network/cloud.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /cloud.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /cgi-bin/cloud.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/updates.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /css/cloud.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/user/cloud.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /img/cloud.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/css/colors/coffee/cloud.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/images/cloud.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /avaa.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /images/cloud.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/js/widgets/cloud.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-includes/Requests/Text/admin.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/css/colors/cloud.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/includes/cloud.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/css/colors/blue/cloud.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/cloud.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /updates.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /libraries/legacy/updates.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /libraries/phpmailer/updates.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /libraries/vendor/updates.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /alfa-rex.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /alfanew.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/plugins/Cache/Cache.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/js/widgets/about.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-p.php7 HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/repeater.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-includes/repeater.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/repeater.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wsoyanz.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /yanz.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/plugins/seoo/wsoyanz.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/plugins/seoo/wsoyanz1.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /cache-compat.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /ajax-actions.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/ajax-actions.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-consar.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /repeater.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /admin-post.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/maint/maint/ajax-actions.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/dropdown.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/css/index.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /adminfuns.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /ebs.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /ws.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /alfanew2.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /alfa-rex2.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/images/index.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/css/colors/index.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/themes/pridmag/db.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/themes/seotheme/mar.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/plugins/linkpreview/db.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/themes/seotheme/db.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/plugins/seoplugins/db.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/plugins/seoplugins/mar.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /.well-known/pki-validation/xmrlpc.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /.well-known/acme-challenge/xmrlpc.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/network/xmrlpc.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /cgi-bin/xmrlpc.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /css/xmrlpc.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/user/xmrlpc.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /img/xmrlpc.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/css/colors/coffee/xmrlpc.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/images/xmrlpc.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /images/xmrlpc.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/js/widgets/xmrlpc.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/css/colors/xmrlpc.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/includes/xmrlpc.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/css/colors/blue/xmrlpc.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-admin/xmrlpc.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /css.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /simple.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /log.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /mail.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /bak.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /content.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /upfile.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-conflg.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /bypass.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /404.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /radio.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /ae.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /moon.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /blog.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /themes.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /ini.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /as.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /dropdown.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /makeasmtp.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-sigunq.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wso112233.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /fw.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-login.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-content/plugins/google-seo-rank/module.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /classsmtps.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-blog-header.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-trackback.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-signup.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-comments-post.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-cron.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-load.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-mail.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /edit.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-activate.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /plugins.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /post.php HTTP/1.1" 404 Not Found
+INFO:     20.203.208.53:56115:0 - "GET /wp-2019.php HTTP/1.1" 404 Not Found
+INFO:     157.40.78.174:39002:0 - "GET /uploads/acnycoollongs.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/AC_Clove_Mint.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/AC_NY_COOL_SLK.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/B%26HKGB.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/cldblongs.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/B%26HSPL.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Classic_Blue_Leaf.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Classic_Clove.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Classic_Connect.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Classic_Double_Burst.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Classic_Ice_Burst.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/classiciceburstoptima.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Classic_BT.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Classic_Low_Smell.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Classic_Alphatec.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Classic_Balanced_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Classic_RT.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Classic_RefT.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Classic_Rich_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Classic_Reft.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Classic_RefT_Sleeks.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Classic_Verve.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Classic_Refined_Taste_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/GFK_Blue.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/mixpodopti.jpeg HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/GFK_Red.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/GFK_Mix_Pod.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/GFK_SLK_Sleek.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/GFK_Social_Red.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Classic_Verve_BT.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/GFK_Social_2POD.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Gold_Flake_Kings_Blue_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/GFK_Twin_Pod.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Gold_Flake_Kings_Red_Longs.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/IKRICH20.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Insignia.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/Navy_Cut.png HTTP/1.1" 200 OK
+INFO:     157.40.78.174:39004:0 - "GET /uploads/IKGOLD20.png HTTP/1.1" 200 OK

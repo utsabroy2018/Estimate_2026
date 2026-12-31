@@ -1,0 +1,5 @@
+INFO:     Started server process [13396]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8860 (Press CTRL+C to quit)
+INFO:     64.225.46.8:56872:0 - "GET /wp-login.php HTTP/1.1" 404 Not Found

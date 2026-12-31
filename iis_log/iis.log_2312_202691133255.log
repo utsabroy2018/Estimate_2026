@@ -1,0 +1,23 @@
+INFO:     Started server process [7488]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:4838 (Press CTRL+C to quit)
+INFO:     42.110.173.87:7348:0 - "GET /uploads/Flake_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.173.87:7348:0 - "GET /uploads/flake_insta.png HTTP/1.1" 200 OK
+INFO:     42.110.173.87:7348:0 - "GET /uploads/GFINDIESPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.110.173.87:7348:0 - "GET /uploads/Flake_Sky.png HTTP/1.1" 200 OK
+INFO:     42.110.173.87:7348:0 - "GET /uploads/gf_super_start_60.png HTTP/1.1" 200 OK
+INFO:     42.110.173.87:7348:0 - "GET /uploads/Silk_Cut_Blue_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.173.87:7348:0 - "GET /uploads/GFPRSPLFT10.png HTTP/1.1" 200 OK
+INFO:     42.110.173.87:7348:0 - "GET /uploads/NC_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.110.173.87:7348:0 - "GET /uploads/Silk_Cut_Virginia.png HTTP/1.1" 200 OK
+INFO:     42.110.173.87:7348:0 - "GET /uploads/Silk_Cut_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     42.110.173.87:7348:0 - "GET /uploads/wave_cool_mint.png HTTP/1.1" 200 OK
+INFO:     42.110.173.87:7348:0 - "GET /uploads/wave_boss.png HTTP/1.1" 200 OK
+INFO:     42.110.173.87:7348:0 - "GET /uploads/wave_fruit_mint.png HTTP/1.1" 200 OK
+INFO:     42.110.173.87:7348:0 - "GET /uploads/Flake_Fresh_Spl_DSFT.png HTTP/1.1" 200 OK
+INFO:     66.132.195.107:62510:0 - "GET / HTTP/1.1" 200 OK
+INFO:     66.132.195.107:62536:0 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     66.132.195.107:16376:0 - "POST /mcp HTTP/1.1" 404 Not Found
+INFO:     66.132.195.107:16390:0 - "POST /jsonrpc HTTP/1.1" 404 Not Found
+INFO:     66.132.195.107:16404:0 - "POST / HTTP/1.1" 405 Method Not Allowed

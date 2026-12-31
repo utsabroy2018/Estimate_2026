@@ -1,0 +1,5 @@
+INFO:     Started server process [12628]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:27260 (Press CTRL+C to quit)
+INFO:     198.235.24.237:58544:0 - "GET /.well-known/security.txt HTTP/1.1" 404 Not Found

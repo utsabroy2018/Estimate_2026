@@ -1,0 +1,5 @@
+INFO:     Started server process [6280]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:21135 (Press CTRL+C to quit)
+INFO:     195.178.110.15:62392:0 - "GET /api/fs/read?allowOutsideWorkspace=true&path=/etc/passwd HTTP/1.1" 404 Not Found
