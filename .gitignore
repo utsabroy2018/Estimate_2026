@@ -12,6 +12,7 @@ env
 # Google Cloud credentials
 key.json
 **/key.json
+/iis_log
 
 # Environment and secret files
 .env
